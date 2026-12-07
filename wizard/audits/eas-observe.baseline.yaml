@@ -1,0 +1,342 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:61a52606aa2b5cbf8b3578abedad2dc864795f9338261d73cc967a27df152b91
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:18d5bb40ad3f3b41caae6b4316468777ca306192c5fd63fc6b57580387815436
+  rule_id: RP1
+  file: agents/openai.yaml
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:65a8ff706632c70583ca3fd5ff58397d2244a354f8874cada4465489c8f18fc2
+  rule_id: RP1
+  file: references/library-integrations.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:a163e9f137f352641517ab64344f8732a98f5a030bd16027d94c9cbb8445ae63
+  rule_id: RP1
+  file: references/library-integrations.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:1f6c1390154d8f91776390b19c110ece826b4822bec7d563d9735257d93c7ad0
+  rule_id: RP1
+  file: references/library-integrations.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:b796fa09d5c6648ac0feb6a28f1d9037c18300e3caf5f05d253be3da53a693d9
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:2a6db054079a45dbaa5389bbe421c7ae1c6841f2f5c5afea3ffcb2f95677edae
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:0fc3beb6fab3f1ee9334000f22c311439d3ce77a1c9784fbc2ff16787b697969
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:9f83e809cd0480f0fef3324db13fc4798548b5ed537489727eeaa3033ed87c18
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:79ed974a09511020c40fee31432df8c1a828ac265455d2c4e790d87049453a22
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:82820b912440ef8acf62c2f1d1c4de1ca5d7d15fa286959ea67f8dbe52a624da
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:aee6e2b0950c06c9948b1d82966eb200a16ba9bcd8bcfc1472ff832a5fdac074
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:754bee81ac301a8b20339259720bf3001fdd0e7f29ced9eb183ee2830846f284
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:ee3c9b6299e96e41595a022f6d371d2d0be5a71e4147ae03b36ccfd1cb845a09
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:700a65fc138254114e474f8ed0374b90f478ff001cd213480e59827b5309aa81
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:0bde599527c4a16c41f2e1dc47ed4c3aa3db1fc3f3b0bff9cd26785a6cd5f910
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:5f23ef6834171bda96a69caf2fde5d72cf64d2b018d69e982eaa128d321be77d
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:920ac55e696ce082e40dac39e5534755b77c72f077f62dc9df4f56b334d32984
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:d20a97f4c44b1596b04835ad287a36b0b8c7c732d06671db5bd3fee5aa12c007
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:09885e2f7d46b5d03bcd92472cfb985efa12035395c0d23916cceea41aaa40d1
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:7ca6818d4ef87aacb2888e01d8cac2c520cf52a45f405b754212dcedc6fb276f
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:e719b1275447d3c48640f369cb3c070bc929c277e7909eb8870048f899807e73
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:70d6185d3806e5856f06142fab21cfb302e3ccfccec6c9e57b91e8ef763907fd
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:6c9189957e74fcc97762076006509f7b7627bf07b01b42c3606e7905f3d31b7e
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:270ce17437cea045d41e100ddd6b77fcea81506ce78d38f69c4bb191c2f2a18d
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:6b0d4d558b063186277c1f1c7e7d29e49af578139d5ffa32f84af09ab4b25b94
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:727e53728bd7f645255ee723d9524e2aac7a1ff29ed75224b693119dfafebff5
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:77a8472b9db77a163554afadf13112f1751797fd5e4be31b1fa6bddeb7c3db0a
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:a116afb697c8b7aa79ac684262a80152e690d4e364ab75cb50a2bc7278f677c6
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:2c5f0a53cf29d842d9f4fe15d1c5b9927980af8122c6b249fedb6cba6957a6d0
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:1a79e7ca2a359f109be9200812e2e44ac817c354ee195959dde9a3f07395aa71
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:f5a57fd3e1681a57f44bb65361063ea147bdd09fa58c8bf079e2ec9717a91f59
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:9581cab5f441b649201fc8edcc1d11fb63502ba2f3307fd3b68abd9ea703cf21
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:b31457c957d54ca72ecb1584ba214a66e89effb85b39d5f423bb8eb4c8e963d8
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:2191eb256b90b6eb13d57ffae67c355142414822c27037e4639f35dbf0f8f8fe
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:482813a53bc87b8f99f3a3109910ba7483ff26f4e9df326d15dddec8c032d4ad
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:8d48b5e8b87e140167d16eb6b9df9e1e01ce73d9723f4cc838749bb39c78fcdc
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:bd68abe28ef762b949206e1bb25c43adcd351495a70191f26ced1a5b644bed06
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:2b665cf9d8612371c45b70e3429209eedaca5b93c6f3fa9ebdc6a8a6c8c6bd5a
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:6df2c8669bd50f1408e2968cce5fe1694002bae658d726d3a58cdafd7d4230a4
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:47fac0a32eccf00a69b622634988c44873cbcd30c960884341ff45086d9451f0
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:11e97b6f617531e54b4d3fa81d6602ce23ea222bc0d32f4188ad24d7bd0cae16
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:5edc2ea11342280baa2cf61203baf61f8e9dae339520e59750a2a846951dc945
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:0dba421b7746cc02dae4b0148b59f7aff183cbcc143b7908f0c95a30687bb635
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:fdd8018b85a4ea99ef8d8aef5b720decac8c3c511f7fc48106c1afcc343d7f9c
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:352b1306ddaac6986c6187f5722f520923a264015d703d19cbdb6958bd91c3dc
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:8871133a4d518b95c62d12f109ec84a2fcb9c5dfe8b4ae1144ab9a49aa2a3665
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:b4e25e5c6929e643dfd0b2ac51383704c8c8d56c8bfe6076089d17c07409146f
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:321768432994ca56c9e56329a89bfdd8edc698dbe22b3ffc4eceb236db923cf9
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:7550065289bd6908263fb43e2cfaefcbe68b78fa95239007203e512adddcb2b4
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:6a2ed943d270ec977c10874db75a7901301abeb455f8e7ff9003ace845ffffba
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:deab786a1a274c111aad3bf79f167df0c3cd8f1780131c92f68c05fa908295a8
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:2da595f9878e5effd4ed16db4a3bf0a66df7ca3875bee4bc5b57e3998964441f
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:5270f1c4b03845db54253ddd4576f384c90e89e95d43ddfb6c4b6d2e4bf18ad9
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:f50d1daabb471d285ed6fbb4c4f1ed18658cd3a14626cd6dd4f6c4965f61da5f
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:8404a25ce251c295797846bd45a11d55e34edb5a388be2cfcb5fc37eb588cbcb
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:ca10020ea7fbe96025f2157a6401df68d218a0fff232b5be9f029713d4da9024
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:ef30d65928c8c29bf6e3ef17a0cc0da40f3b97ec7c3775e0633d912c9dbb54a4
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:63c336780a34fb13e59460f2814824e48914a7a0a1625a860655ad55be3a0e05
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:39688627e1dfad31ccce70c09b8a98f4e32a684b689db9c3cd0c7dffed3d2652
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:711919b1366c62533178387ea89421a4f7cb9e68d1ec3318fdaab98b31da5a9d
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:b9b9fd9e895d4c01ac34dd9be607bb046312f6954ef855e500c7bd03cfd608c7
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:db3e7a6c54a863204ab3f04d2070c283871ef94a1c91315855dc10d60eeea978
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:7a6b262f0753d41a0edf30b42477b28547d6d02b465ab68c1951e7d76ad38f98
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:7fb84a3b0f3c1649a874e6f9f68f1715e6afac00040c4efcf05fb5e9a3af6944
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:3fea5964018c9b6eccd35d267f6b62f2dfb929c6838145702f8235feaf4ab4c0
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:71f7d9f63871e8309a1fb00ef5346d6b43d39bee11588e473fe36f4845aa9c3e
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:5ea764028f71f91d4ca70789a7e0060cfcde11a888325a7617f27512c1273362
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:6dcbc07f97dfc428c82a1bb7b97059bb7ef753dc5d169c2612a4ad63362fae63
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:3934d5904657e828e9894f59f79f246d509d4d14f4863bd22274847cc65a144a
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:0ffbf6a147d3f4ebaafdee4097295228de5b8e9b13334c133d3fff732fbfa228
+  rule_id: RP1
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:7a9f8adf6cff954fb54256aab9eb1c1cea01e3581ac6f637a039b008e51b5cba
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:1a4ad63f59efadf7cd300928c78659b472e996fff8bb3d37cdc704469eb32d43
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:17d181d088120bb711611f42afb661a4dbbd9c6ef772fcaadb97a309054a3ea7
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:0e9e0418e5a90a00e443bfbabdcd57df0642e119d7a7f434a21980f8503d0c11
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:77b24b4ade0720a78fe161cdbedbc8c91ce0c326b94b222d54b6f6cb6dcfa5d2
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:4385633aaf34f126571600d28f1ed05bb9d1c8bcd54bc57f5226d071d2e4f6a9
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:9320db1c2a346a9d3f4c8d1f07cfa721ce23f0fa9b1b1a6fc6d2cb14f08d7ff3
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:4f41fd72d4e358f8b80d46ceb743b63725fe7310c4ea356240bb5659842ab3f0
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:9fcabb2a93393c4f468c25665f022fb58beb87a81e1093c87b6b75bafcb730a0
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:8b764eb86a23653173aaae9580291f56c815a9b247a0e3fb066e67f48714796f
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:5c703e14fd5103d6d20427cfa0aa5077111c00be2345f756e834257510287815
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:286439203c80b8f72a8463172a4cbf35f8d491a4453df271324737622c4921e4
+  rule_id: RP1
+  file: references/setup.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'
+- hash: sha256:68224d8cb557c326383cdc83967eca2b11b4c91ab75898959aee7b9ef7ad6cbc
+  rule_id: PE3
+  file: references/queries.md
+  reason: 'Read 2026-11-28: ''access token'' documents EAS auth for queries; nothing is read or sent elsewhere.'

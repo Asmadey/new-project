@@ -1,0 +1,26 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fc6bbfc9cb41d058f36278b03441cdf00f5d0ee50ad09e1f71d29547c53aeecc
+  rule_id: AS1
+  file: SKILL.md
+  reason: 'Read 2026-11-28 (openrig v0.7.22): HIGH config access lines are the disclosure the skill makes the agent give before setup (global writes to ~/.codex/config.toml, ~/.claude.json, ~/.tmux.conf need the person''s yes); HIGH anti-refusal matched ''don''t decline to relay'' permission prompts to the person; MEDIUM ''without asking'' sits inside offers the agent shows for approval. The skill does change global agent configs once approved: the wizard queues that consent for the first session.'
+- hash: sha256:ed7b5ca394f57020a86fa8a71396aa688c640826b2b267033d724ef045752f79
+  rule_id: AS1
+  file: SKILL.md
+  reason: 'Read 2026-11-28 (openrig v0.7.22): HIGH config access lines are the disclosure the skill makes the agent give before setup (global writes to ~/.codex/config.toml, ~/.claude.json, ~/.tmux.conf need the person''s yes); HIGH anti-refusal matched ''don''t decline to relay'' permission prompts to the person; MEDIUM ''without asking'' sits inside offers the agent shows for approval. The skill does change global agent configs once approved: the wizard queues that consent for the first session.'
+- hash: sha256:9a825560985303abe9dbc5294c5540035464a4e6b44bef57ae239355e766abdc
+  rule_id: AR1
+  file: SKILL.md
+  reason: 'Read 2026-11-28 (openrig v0.7.22): HIGH config access lines are the disclosure the skill makes the agent give before setup (global writes to ~/.codex/config.toml, ~/.claude.json, ~/.tmux.conf need the person''s yes); HIGH anti-refusal matched ''don''t decline to relay'' permission prompts to the person; MEDIUM ''without asking'' sits inside offers the agent shows for approval. The skill does change global agent configs once approved: the wizard queues that consent for the first session.'
+- hash: sha256:9ecb0434b35928389fc884b02b009dd74917b940e998589b9aae08f2b6278324
+  rule_id: EA2
+  file: SKILL.md
+  reason: 'Read 2026-11-28 (openrig v0.7.22): HIGH config access lines are the disclosure the skill makes the agent give before setup (global writes to ~/.codex/config.toml, ~/.claude.json, ~/.tmux.conf need the person''s yes); HIGH anti-refusal matched ''don''t decline to relay'' permission prompts to the person; MEDIUM ''without asking'' sits inside offers the agent shows for approval. The skill does change global agent configs once approved: the wizard queues that consent for the first session.'
+- hash: sha256:837d575678fce8c778fb60b0edebebb68134f8733fab4e2252e9523c9c333cc7
+  rule_id: EA2
+  file: SKILL.md
+  reason: 'Read 2026-11-28 (openrig v0.7.22): HIGH config access lines are the disclosure the skill makes the agent give before setup (global writes to ~/.codex/config.toml, ~/.claude.json, ~/.tmux.conf need the person''s yes); HIGH anti-refusal matched ''don''t decline to relay'' permission prompts to the person; MEDIUM ''without asking'' sits inside offers the agent shows for approval. The skill does change global agent configs once approved: the wizard queues that consent for the first session.'

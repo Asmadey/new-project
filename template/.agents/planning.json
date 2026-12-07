@@ -1,0 +1,16 @@
+{
+  "about": "Контракт планирования: где лежат спецификация, бэклог и планы и какими командами с ними работать. Пишет визард установки (шаг «Планирование»); из него же раздел «Каркас планирования» в AGENTS.md. /kickoff, /next, /ship и ворота (harness/ci.py) берут пути и команды отсюда. Навыки называют значения встроенного каркаса; при другом каркасе главнее этот файл. Пустая строка: у каркаса такого нет.",
+  "framework": "builtin",
+  "spec": "docs/SPEC.md",
+  "roadmap": "docs/ROADMAP.md",
+  "plans": "docs/PLAN.md",
+  "progress": "docs/PROGRESS.md",
+  "backlog": "docs/tasks.json",
+  "add": "python3 .agents/scripts/tasks.py add",
+  "next": "python3 .agents/scripts/tasks.py next",
+  "start": "python3 .agents/scripts/tasks.py set <id> status=doing",
+  "review": "python3 .agents/scripts/tasks.py set <id> status=review pr=<url>",
+  "done": "python3 .agents/scripts/tasks.py set <id> status=done",
+  "validate": "python3 .agents/scripts/tasks.py validate",
+  "rules": []
+}

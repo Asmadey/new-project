@@ -1,0 +1,118 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:8a6c8aa6e8434347f92febf79611d495512ead3a704b8e82d35a66de16ba34d7
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1ef4765e6d518eace9176cea465ec9b59488157f80eba0dedb2f926863c2ec6e
+  rule_id: EA3
+  file: kit/brands/LICENSE-CRYPTO-FLAT.txt
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0f0cffe458b502b2dbb18546b229448e3fa26a3c6d906268f139ed6bbb00b1de
+  rule_id: EA3
+  file: kit/brands/LICENSE-SIMPLE-ICONS.txt
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:50f0725ef64de6dd0e6fa89daee7a740687b554b328f534f5ee93c5d56e600e8
+  rule_id: MP2
+  file: examples/ai-cards/index.tsx
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:93e7b63a45e6efb6874855173c0834d777b6147bd5701d3b66742aa66df7e192
+  rule_id: MP3
+  file: references/motion.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:96b85ff9af9610a7641b992aef6995699f22c7350b47090fd7cd4bbdb696bb5a
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:4f46725ed66dcdf0f73f423a11d160e9178a7806c6de85a41e4a4122a360b560
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:703fa554d7aa7e01d7031f7589e419dbf17fa3282f6d188e59e953d33fbc38ec
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:33162cfc13ed0a356f81e166d1031bdcfeebf84392ee83a6b64be8ec1b9fa37c
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:33cb5a3e1935655d96edb6057a8fc30cee991d905a1f0fe208a9886e1e8ff725
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:12148ac0884feb098ec1873373e264c32578c9996b9bf996a31e5317b3355de6
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e8b3253184ae535e273fc8492a99b3ae174f0ad2c54facb41d1379bf77e7b09d
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:bb3d59ca153236ec84f379efb7b5946609160622840a3fa32c1b0e4f39b811cc
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:471b2790f68d45d96e56d5e6cac9ee8327be52ec878e303e21a0bd41ee8942c6
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6e1f9c9ce671aeb4d32b0e2b64484bc02da41aa70e699650ff7d2185cec46be0
+  rule_id: P6
+  file: references/motion.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:03405830dd0fa3486910d7777cbfda13ea4116e8c3061a44b6685c2e8109cce8
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0babadba7bba68fca6470b704a2dc4cfacc14db39a668a659654cb5a94408cef
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:662e16910cecf7af1f27abcf3ae6d1cb259a655efffa59ab4d880a34fc836b30
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1eb7ad2dbfcc7cb7e36388adb103d52e6ff35cf9e8313a8ef128432dd162d47b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:97485f76bbdc59fa60ac939706ff18a9f4fc222859fa7dd158100679396c8db0
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0ae8ee26335dbdb61d29a6e827a1b87bee698b001721b7d339ba058ec01ecfb0
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8098eef8cb8e8c694a2227a23cc3b1955aafcf4c1049e16de879563d59ce0474
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e93414936e0ba19c2ac0ee13f4cc73fe001fbb80f783d1ed5d639bcc4a48290b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:cd82adf0087401e68a9eb3df64fc626027f90aef3f17c59e1eb4b2f7c32e0078
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2bd9acbf7a457e7939ed8e43ed3e0ec2df462cd50b3b6ee999b279c6ddee21ae
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2d681fc682acc690d5c54aa2371dbc3337670ec6ced8fd3a4004b6eb8822a8e3
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:4fad569353a23e1dbaa25bd5d099fe043102aeecf92cb402308b1f8dd65dce0b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:167376c62f12c095f1617e015e33f662ead9de8c6da7799dd3290c3ae273e8dc
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of motion/kit/rehearse references; print rule / clear state are animation-code terms; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

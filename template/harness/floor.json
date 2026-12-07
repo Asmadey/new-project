@@ -1,0 +1,4 @@
+{
+  "_what_this_is": "THE RATCHET. Observed counts must be >= these numbers. Set them EQUAL to what the gate observes (zero slack) in the same human commit that adds tests. Protected by .agents/protected-paths.json so an agent cannot lower a floor to make a deletion pass.",
+  "unit_tests": 0
+}

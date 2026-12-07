@@ -1,0 +1,226 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:8f6d4035389661e3faada72635694f8e86ba254083f16b765bed09c20b6c9212
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a14e44725fdf99000e5d97d30ecca1b0d1f043d006c3f05bb527621fcdb63be9
+  rule_id: RP1
+  file: references/gate.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:50b8506dcd69460a8a56f2168da46960c628ae29e5d5fa52e0cbf08eab00c4ec
+  rule_id: P2
+  file: assets/backgrounds/demo.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:88e123a2ada53e51639a74c96f80c6c7926677a9a45a5e65e9c4160ce3255772
+  rule_id: P2
+  file: assets/backgrounds/demo.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5ad490875b9b32ce112c655e68eecd78bf5d931488bec27ec640a9dd7d1a94f9
+  rule_id: P2
+  file: assets/moments/_demo/in-page-service.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:edebd148c1d7554f563dff335885b1d6d723d02ebbd40a398c1d3bf0f833fee3
+  rule_id: P2
+  file: assets/moments/_demo/in-page.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1714944054e39b939e282b202d8eff5c24b15a29b4ea5f96852676215a652152
+  rule_id: P2
+  file: assets/objects/_print-core/README.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:19dfce841ac757de2beaa183b70a4c330bcbc5a6423ca4d90779cf23ab9a7a1b
+  rule_id: P2
+  file: assets/objects/_print-core/make-fallbacks.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:bc166e5f887a4c4f7705ff50ace9ec49987c2d50a21b3ab816fde071759c1760
+  rule_id: P2
+  file: assets/objects/_scenes/README.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a9ca5550c8f987eb4c54404a464f975f82c80e3172f21c0bbbee6543f8ffa4f3
+  rule_id: P2
+  file: assets/objects/index.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:95bddba24c5f34670130528c0361295474c0b68db891f9b357c33b73a3b8ecd6
+  rule_id: P2
+  file: assets/objects/product-render/make-posters.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:52cb2f7817557011ec46f98b061a8cea1e29e4d8fd0139210fe45162436948c1
+  rule_id: P2
+  file: assets/objects/product-render/views.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e87b75f7282351130c9c905ff97e1034a8a284a793e9b34b496f890e16981bd8
+  rule_id: P9
+  file: assets/scenes/object-through-giant-type/scene.js
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9b1209fbf9cb03ec53ef4a58e1e02c92efcee89526fb400308a5e2293717e3b8
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2a7ec635cbe60d8cba12605ab4177212301fd7787a5edeb0ecf7b3e8730c0b52
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:74e8dc667f2f5e5c79d54c497ff56fa3442dc87371db0b1017910c4eae2bb919
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b90acbb0f9137e9f62e29046fc3a529c7ca91ef350c3c39982a49b20e11f9343
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9800e9210a778734d5422bb0ac1a245ba84523c0db73113c955686a19eb3cdc0
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:54bffc0dccdb327e4fd3375a72c84cb4a79e299e1c8e482695329b1329c22af1
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:fa995acb57e959bbfc71f8ba582ed21cc160204d4ac5ed637cdde03300cef7d6
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9760b00211d6abf068ba90bfc957340c3aefa66083b2c4e079c8492e2ddb5292
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f02e082bfa52fb1442b5edb6b6b9505eb27b36f56f3aad3cf7a62a7c8205c2a7
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:62498c0c87150fe0c49f950c0fbbaf74b9df2315ee8ff46361339677143a430f
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8b145ddb2141c9adaf3e8ca22cf8cb7e99b422acb5782d990ee1790f66658342
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f5a4f6a2068c06024953833881a8dfe6908f64f30a36dc4355b6db49c4082223
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:97a3b3c36b3793a1277d1556a004139d65f225e184ea6337dacdab6cea9e0519
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:c342b6c18dade43aa99efd9174888ce96834e6aee03f1a94c52f006d91a2f77c
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:fbd180194edf946cae6a41097956b953d17d272eb0bbcfad9eb9cf4d2d1753bf
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ab2b252317a001ac5cf2fd9358660f5eb865455138933566939b7d0de3645cbb
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:446c163da191279b869456844b0860da927b41cc8d7a878b65d3a1a7619f3a99
+  rule_id: P2
+  file: assets/starter.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:abf31649c10ee3f2b1f066bcbd9b14070d6a664cf78a904c18b1326ea4e34235
+  rule_id: P2
+  file: assets/ui/cards.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:33e6787bc17ac9c2afb9e8a16775bbeecde34d51d982e4942343f6b904624de0
+  rule_id: P2
+  file: assets/ui/cards.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:edc6073421262183cf7d63c94b645b7280df1270ac8ee687a187955db19745a3
+  rule_id: P2
+  file: assets/ui/cards.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:cc2d8ecd2804c6d676e1331b3c22bfcb8065134b7a8d3be94c1fb6bddeddb9d5
+  rule_id: P2
+  file: references/sections-library.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:44b34183026accf27a2cf315f1500f1a9cb291e53705dec4ef3fb445121fb0b5
+  rule_id: P2
+  file: scripts/consistency.mjs
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:70fa33d77f81bef16643da34404a437c24572bb4347a8c75dc42105a5b3558f3
+  rule_id: P2
+  file: scripts/fx-gallery.template.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9256e475401a1bbf489cdb1c0424dea39fd737fc620caf86eb167c3a3b0406b1
+  rule_id: P2
+  file: scripts/fx-gallery.template.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2fa438d2a7a341507356781b6cec76a931c170f5e3d4512742d37269cf73a929
+  rule_id: P2
+  file: scripts/start.mjs
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:d6372f2347d29aa48d192c97c183406bd84134a60fb0d09de1b9e1345f0bc31a
+  rule_id: P6
+  file: references/copy.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:3efafd6069e6242fc372c79c50ea50f5860f3fa31a081dd9fc2ca777720d6299
+  rule_id: YR4
+  file: assets/ui/cards.html
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ea43a4f88be54ad0a45568d0e812645ec4e867d14fca02cfa8bafe6c5eacd9e1
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:cab981efd9f0f742c110354082cae9e331f34b336b85eb2fbc17a04e53f2bf71
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ade5bc13534614b31f707bc1e18cd6da6dc4053ce40adf6c4cba1b9e25ccbb2c
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:809922e78de17ea93eeaa4ee3f55b0395fb3dd977163a96ebf7a5d4c69d98006
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e8a2dfd3d76c42273eb8fdd05e355a222d142909a30a8d84ad13d7b0239afe54
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:59c9109f7c402dae1c1cc6e3d9260e4a1de4593c73d96b19f61acffa8bf38075
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:82fd5defd41d021e60ec1053346a402f332d6269e535fe3a379bfb86747c2b2c
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:14402087671aead90dc872324c063cf2cd52a0b558ac2af00edf783fa8a4a1b2
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7077f551d9594e027f5735398e79b9b4126f4aeb7f25f028d57f8927c30336e0
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:c9e1f7775471773934437c45a633aa0a88ccd19a21ad846322778c6b0c36c735
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:84901403c59c0c0761f3b78d1dd1cec0913a0c86d027c1f188c61fc7a27d7a0b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:26a633c3bab81a8da633ee8b3886c5ce624748fbae48ee0afe20e4d4dd90eee0
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:484cdb4d8eb2e11262de6b87d5c6dbce727e2eba9eb515e45f282fc0faaf520c
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5e4cd3a62a85262801b268598691bc4695035ee86b275fdaab176b6da51d837d
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:35fc53f7a59e7fa4d80d5e5e8148ebff9265b0a7edf1ba560df87b0472af477d
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction hits are HTML comments in demo/asset pages; ngrok is an icon label; partial analysis of references; the Stop hook in its frontmatter (scripts/gate.mjs, headless Chrome) runs only while the skill is active; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

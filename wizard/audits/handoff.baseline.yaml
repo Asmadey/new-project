@@ -1,0 +1,16 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fb5296fc2be70abe0b618db6e0f25af3f82c618959874f15337cbe5e7fb1c504
+  rule_id: E4
+  file: SKILL.md
+  reason: 'Read 2026-11-29: SKILL.md:10 HIGH context leakage matched ''Capture the
+    context a fresh agent needs'', the purpose line of a handoff note. The skill writes
+    the note to $TMPDIR (or HANDOFF.md in the repo on request), tells the agent to
+    redact keys, tokens, passwords and PII, sends nothing anywhere and runs no commands;
+    manual-only (disable-model-invocation, allow_implicit_invocation false). Checked
+    by hand for curl|sh, rm -rf, injection phrases, hidden Unicode, base64/eval, ~/.ssh,
+    external hosts - none.'

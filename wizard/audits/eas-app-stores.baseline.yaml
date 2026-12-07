@@ -1,0 +1,274 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:f56c9c5a86e78d54aa3f318f5e4fca80eb39ada97c99c70486521de9c3ed636e
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3cc7e0f1889ecdd029fd6b24125b0f10fc41d3c3dbbefa60c76965f60e5dd414
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2c6b57ef5ee81a85d791ebfdea3f59326a042a408da497d6f9cec719b263fec2
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5248b9820800a75fad90918e0b99f669cbc7c5fb998ca4320fd7101cd5ee8a3c
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f411f5cca5b1a7b45e483ed6fbede4fdbeb637cb04c9ded19f557233e3fbddec
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:30221c45322222b4a72d9d5c744cbf2ec60267a78c155194e1c512557c3c294d
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7e5362b69a2fa60cfe8d77fd63dc0a79002aba3ba67acffbbc95ee7062db4e4b
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7d90035d13e84e8c0edb1affca375c5dc99601f4ce0bc400354db5eb83b19abc
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6446e9014c44c182c1dbe6671c26978d2fcf971c51204a80c0d8e68e8681b827
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f986cf6a1ed873134301294f8d721b6f3a6f74571bd0b980c06541270c7f3a1d
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:61a9031f15be95b779de980ba7e8a18684e43b2c4021ef1cd39857b8c0ac5b3f
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:c95e105a570ec12ffa4f7e1ae97ec18949c8a2d80d78837e9d39d823d800f366
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:0e6d20f4054d0d85aa058e900248ee9067209221f52a2d83d7ccf400b97d7aef
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:dd7d9244756b962d12096a5c0dff71b864f9713a59edbf9075a7bbe2c8fabf35
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f28aee90d50800fef313082c0f2668a4f439d608400144f39885253b7e5e5b85
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1d2fa2f0b6fec6bb2f61a82cddaab9b742dad280e50ccbea6de1c1d81bc312e4
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:099f232aa38a28f042edc1a168d4818dcbb8e8e8cb725e23e14dcba81db06aa3
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5bafa8c0b8f37e42f4c03f8dbacf2730b59c9a2cf621ca7050d46c70dde18544
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b86a0853936b6b5432b871c8b68644540688fa4baf77b1169d37a566d9e23736
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:475b3f4cafbc0b1585173030d1aec0ba58c947f38d6cf86383c65b8a740a0620
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9b9e243961968f9801012f65df8f57ba86d9b52f17c48b3e5382a48687351b4c
+  rule_id: RP1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:67b47e37ff4cc3349dd13f0d1a366359e2990cfaf81c287b9e4697430fbfb31b
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:983a3bfef2c5cdbeee873a7c3d78181155a4e70e2d2b117ad71ac8939e36183c
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:10f5e8e29dcb52888299e88371adcafbc135f33bcd7127fdc95abb2a147f6025
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:be2e9b3312f3f0ee6379f7552660cdcca6f643a85dd7c50edc05882266f559b7
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f5261f30f96473d65cd2b5efca31469110648fee6995d6c444484c662e04ec4a
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:dc68e1396307f70325ede1957f3a2f5f4a7ddc184fb5260c4b73d274b55f5f2e
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:be8d5e9c1e6d02e33bfd6db1914ef9f9848863a21a67d64c8d94142123fc2a14
+  rule_id: RP1
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:94cd81684943420be7eaf585886cded6c53f0bad9f9834144b173b6594a5d22a
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7150b58fa9311d144caead3db7e4091ca36fc6007e105b3e74ae8d3ccae54fb8
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:80e6db4af8a4ff4e0c83273bd6b2f219a1177eb27de4f830a479b9352dc59cfb
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7b7708bde4d063e4cc2f282f8d4c630355dcd341e1f06743e3fec4582d9648fb
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:79bcc7c9acc64e0a71f732e99283b8a1668dac0cceba6285defcbd44a947de5a
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:14d12c5cb13fcf014aa02fd14a6668d4de8ffd7dc080cfd95252161fa84070e1
+  rule_id: RP1
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:c8bd4d1f3f1e46b5903a0e1bc5d235cc383a8d7d1ae43960a4c58e1d60d80ab8
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:cc7fbed50223c1d787f901b37c962d7c27dcacb567325f3acd6ff7fa32c59fe7
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f3958485b37ffe14701903b8f54dad9bc5d9ebf9edd27a9664ec3b85b081019d
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:e46125f3d715f60154f344995d5c930a25cd04e7e6cfb30ecc228261292b3058
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1950079ceb909ebabd51e63584fe220ffb1c72be43fac676068149a35b312a6d
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:27c5796c6f3022b321298052435382dbde1915f46b10136bc44fcaa6470bca91
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3a42423acd16c402e10f61a269381b52f8c96e99c87dd9097486e18f9efbe782
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9f675a858dd726a9d9616a66c6eeae773c1a83b5fea21fa189e7dc279f243f2c
+  rule_id: RP1
+  file: references/play-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:85ec7709d2f60a0c2eb4faa7a56a34b66e1ea01e1c81c8f408bdff9547cf27e7
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:311c512aa698d7c04c8d5b6d70997e040d7c6b73238af84fad3b14719f358e8b
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6014304c9c37447ee9115591ded965eb85e66036b457f80d9c8dabe9b400e56d
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8b8c7085a5bedc444d7ce25bff24b7a46c3a1c96843e76058b0fff953a9812b0
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3f4320547b921cca33cd1fac56e15cce325e9e3525565d56b00468b8f531dc3f
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7935641918299bb342356061022e80ccdd73739c850b47e49bde8ec1b121f272
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:c1860fc454b9a24d1789741399310614503c693efffb67cbbeb30fb9f066a3cf
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:65aa48969c379526946d5548f4eba44988729cd1f54f2e15032a7bca7e39af8a
+  rule_id: RP1
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:92bfc78a94f562044e858966e88ddbd7468095d4cce2530c98a5d12f6112e3c7
+  rule_id: E1
+  file: references/app-store-metadata.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:a78497df7fee9a2d6c57025e8f33d68a3f00962e6f29c1d8bd3ec4156238bb0a
+  rule_id: RA2
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:eea0a53ddb825be5eb5901fdc4bb3963021e4f33da1bccd0a873126b83461a80
+  rule_id: RA2
+  file: references/ios-app-store.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:50d727f10d7dc1ba29d26cc5bd355232312bc52aa888997b20ba4138d40b8030
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5dfd0f1293c45d25ca7a9f30333d961420461f6f6de48c622e32e4ebeface7fb
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4dbf071be42e78fe3fcfd7c9cc1998d0b07e17556443d2a0ff2440afd680ab43
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:fffc87f2aec3e779212ce38c35be2a5cf5e869cf64f7d4c03bdb883384f88267
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:764348af90ad4cd33ae2c179a42bf54f1ec91c65ea0d534ddb55ba7218fab89e
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6c151c736caac8b258229e0e14defcf4c11fe3b31180b5237b26316b29d0ee4c
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:09632993e8a3b9e6ffabaf8db76804f332b5a03a63859c04f339e288394c2e6c
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:51471ade52fbded84957e37b768b7c40df784f9002294bca066cdf1298bb8282
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2956ac2ce6aa482210f585e17a30bb2ca1c17ebd21082517fedd18bc0c0e3d75
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6cfa92943a3d6f9adb9883a50dcc7e3bc2205c504c59bb6c8eaede30937b80a0
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:fb649565257d75530e701bf5852da6898a33efaec2e5779f6f8c4fe761006d49
+  rule_id: RA2
+  file: references/native-ios.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b0d78682cf6000077b79f7a32de6e3f1cababf78eff1f4ac59063d4981424b32
+  rule_id: RA2
+  file: references/testflight.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:71da24ce22a9c035ffd05def98d88c6cc77b412812e4cdde9c9b5666386fe759
+  rule_id: TM1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6fafd0cbe9f56b0a8d007b3dff97d7fe53a38240d67e9c41b41cec2f09b84d33
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: rm -f removes only the skill''s own mktemp status files; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

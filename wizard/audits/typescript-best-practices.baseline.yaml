@@ -1,0 +1,10 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:2fa3c14e50b64c6266bbca7ad4a50703bbec4ba46194caaede403bd49ed63c1e
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

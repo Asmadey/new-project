@@ -1,0 +1,566 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:dade155df6d4cd258343ff8bb264f1b659d466b91f6a3fb8860798e36eda823c
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ea3717e4b645d44ba4d08bf4a38c81881f20aea1523e149395c52ed1d6b931fc
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:05b35f68763f573602c35a07b9f3907935be415d7475e710a6795f2306e902d1
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6baadaddbaa81228418eba5025b8ff0ecb3036024ed91a99778a28f4f9b8bf75
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:c991f7229a8c534cfbc1c03cefca44e375623dd79d1eef0a82bd31ceae1a1d7f
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7e4183d6c94eea432594d688688d3fe3de18b3bb8cdfc5e07e7a8dcae89ed49e
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:32f09ceb4f639be4a9322b83753f76f0f4c6051e763b50320f66f7f2145a389d
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b2e334bcc1023233e0fd41c428cafba66a1f8e923980485fe3cbac765c5d0a79
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:e6480a1811d4df420883280d95d61996b0c9be9188e329ec71dcab93a6b6a955
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3630ecd9f29943ddca123a93aecfad5b6f42ab436db07dd55ab1b4d5bff86fad
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:13a9d4f5d07e86b84245223aa4f2d39b8a859d380ad954c99588b8170baa0b7a
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:cd01db07ac2de667ac73c0b1bfbac27b088ac5e82fb20f46b1cb6e63dd73d615
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7f8a8879cb4624d6d616be2d74320a7e8e0950da4f1943425b02e39e50258132
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9bd3fe0c445c53a8915ffa7ec5872c1f84d1727d2bf07fc30bcf350562e040a4
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7cb508619d7717e853337c89289a521ece08b412d8c98bc56fc659654c0f31d1
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4192a481cffd948a4dc5c70a472fae1cb9e7af1fb3bfc47c509f7089136a4aa3
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3e365a711e0e797382e83ce7f80b8638f2831ba07d0fde80168c5f065a1cea5a
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b1a996ab6b0e58306dcc72cfbb4d561d31a71f8f76214bbc96c4c91d323b46a3
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:07859a6576a711742dc35555fbd2dd1099efa3dd6ae5f2701bdc36647b353b3a
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:514f1cab45af3d83737667d7dbb05954274f8f8c895180d2e1f7bd66789e8cf5
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5afb2784df6680e01bd176061b74269908b7102dbc9c74b1294c73172e7505e7
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:02e0fbc54e7fea66ab3aedfe0393e1aac1a5db97a58762e6a94195b6ffac1380
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:e2f1c00a8598f2a0930be672a2ba6fda946f01c24acf9109a47cdb7c349eb734
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:d9e5e3bcad1b23aa3995213624e820f4785bf965e4a2dddebc289e1f3c37a498
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:abe62c7cd9bc93de4882cded9c67b21ee791619e1c36d6d025dcc2aeb36d5c1d
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:85a55b31abcd52105efabe72ac9068ea894eb407055ac2085086a685f92c9a57
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1510ebf1c59bbdeac59f5b8bd6eb6bead02a4e9d59d85244683f731274db65b3
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:18e694dda977c706285824c1d8213bf356fd1626bbfbdf8377e75194b09a207c
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:be72ab2b46956a5001f66e62d3d2bdb6d80ba624ac144f7ed655ac2cb44c17db
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:767ebdba4302442293f678c3449999af799d76ad5925b6a097a2c2db8600044c
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:05d44ed20b8711b28da145df44bb364da3538a630f68e2c885d489600fc1d503
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:68bbce159b7257ab0822e16dfbb31266210a4c7ca01e4c98b4a5bc2559668fb9
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:61090a3a90eccfcd972561bfe8995bb439583945163dce8dc2441339d4d35acf
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:e894e467a273fc784c9b583af25e258878f4ba7b04e86c6ab1c0cc13b82eb321
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:d57700953b9e847e1191d9e7168dfbaf2b6074eaba8a7fae7f98ff698910216f
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:c12e455f5fd08553b525440e2e418e1a18462a5dffbad1deb652321a01cfbd21
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4dfd1a2d41c4f750c3beda69a66fd111cac9a34a03735a8830b33855d78767ec
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:0b9add492ff979da941b945c6df756bae9ca478c65174120be3cbe421febeb3e
+  rule_id: RP1
+  file: references/commands.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:bc27300044b115567bc4912826ce884e0fdb6eebc8028dcf0442245f5d406e4b
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:00b43a0841eb51143cf63765e52f338b5f71c8fd486a47e16065e82ba82e983c
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:d7db7fd6b4a142ef0c1349c8053897906f6b0c972f588615049ad09bad1daf35
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b6d0d5b9b965fd9e8301b28172ed4f0b60f7e70b378d78b29508c6e574466cfa
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6e3b07941e4cfcf1ead7a97a0a3de025da08899a546dab284adf66f46dfcdc6b
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:47f10aa28d6c131bd5b596e9e8ae4b7fb3e9b22038bbf7aed13850543dc439df
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:41abc248055b5d779cef989296c2b57a517d83d4f2c9095747e9f69b0fa1e16c
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:a020457a94c467d0ac75286ce08727582795fad94c9ad16c8fb6ced16b46edd9
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:23f50f055fa093200d676d9ef75e5a5b0c30559978d66e98c9905949d2b42ab5
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9c6db6eaf17c1ae514f18a1ee50d78bcc2123ec658c7feefb33590c552db714f
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:bb75d0c8780ff06150e44b1db74a9beb7b17f2c2ea878023229602fb87decf59
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9d45c0f8fe8b493ed69d575468d617038e2a573cfd738d923779978ff855a37c
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:dedfa23710f987a3a7977438f583b58f5b7745e3579722d6b9f2474df4ef420e
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7603f83d690141db179c4a53aa5ef6e9833b03adc3395257507f102e511cd4e3
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9193bfc5514f070f1703be57eadfe0a3d16cee7297ce3c6d8e33f81e110be276
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:94d8cbba9f187ce25faf0ae21f9688a99e3be095a25ef0bdb22d5ab4dde43501
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b5777009e6794cbd0cdfd367015b17171c2b2557738e0b81622383080ee5722d
+  rule_id: RP1
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f6f3c54acb455ea529d043d48417bdd7147316f3be7118bfe24e153dc59e2f67
+  rule_id: RP1
+  file: references/devices.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:44d0055f3e95c65fa798421c5264bc9dcf1d5ff8eef81b8073d004ccf1c77237
+  rule_id: RP1
+  file: references/devices.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:50321e0c2b2d176703af67ba71181c1d31b0aa77d14d5fdd52c6a8d96f80c2ee
+  rule_id: RP1
+  file: references/devices.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f393055c5f0f177b095140524a55fdc797f2d0793cc041a41293b1abf7ccd864
+  rule_id: RP1
+  file: references/devices.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:944d67e172a3b597ed1e71d69fe4df1365f677c6c75bbd1585de99998164beff
+  rule_id: RP1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f553e78b9f6fc4eaff592ddd98cc1eecd7f8d86bc714854e620343ff10bd39a1
+  rule_id: RP1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:35672a9eada2ab064d4c367a227c908b9474c8ae2da84a544dc48eae6b553849
+  rule_id: RP1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:97b552428824f51ad0929dc99eeaa945c2af64b5009ff44ec31f4a2fa656f31c
+  rule_id: RP1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6bc31d2542aa89ec78fce95e3d348e350ff1c6163fd8e33a623640585ea81e97
+  rule_id: RP1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:921556e1c568c82226d6b53bb5c18bca3978284f0f1e79295b3fa93ce80cac59
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2a23a8a6dc9a4755b5d30f4c1c787a1e9d835cb048c9987c69b2b1db79bad360
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:482575928f906327e60030a91b310507004ab64c84ded82ac68e78d0911aa85f
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:09a74acfe909c9b9e9155eac4461dfe76cceaccfdd7befacd1ad0feb91e48854
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:00dc52ee9dbd68717ff30f910b7043499b41b43f5c31769f41b746520dcccb0d
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:73da03abd95963a70c0af1757505944f13113a7b52f546b221cc0b117385d0a0
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:bece08bdde53ee0231d74fa250b98fc7e0fce2da2b8d168b2b77723e71c4297a
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:dc5d147214f23d7f58e6a0277f9cca1fb32ada9a1abd1f138eb25151538d649f
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7f4a48c3966f29c2f4139270caaff0a4eefdbda5e73767263227690dd2389aa7
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6b2aa5700f2aa1ec6c2f4a523fbf5cd2cd36b264023d3ba3c8cf5b34a646e4b2
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6ab046daea39a96bb8e46f9f37bb1a14557e2aba0b7a36da6df3c60d003f00ec
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:68074abc626290d6ecfa1cfa9698bc440c7df26a6926a82d201790b3d8ded4a4
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2d31496ca74b36a47448ae1e12e797c79b27d4f34f5dfbb30b3a9a9ca7ec571a
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:aa7c5733a83f81169ace90cc8b2386ae337dc5e217298a7104a3ba9250227fed
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:fb4477ee98dd89ef0973fad4130ed2620bc9396e7aa9ac8f85900e8d24a698b9
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2fef0721d8a52cab73b5c5b799679ae622abf6231badb187353ec9cd48ff832e
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:0f13816f6e5d5ca242e06be997a732f1198b036a4d0a0517221c921daf3bc49c
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4050f06060b2a13ee1adf2dbb9ddccc737e8de9ff75f859bd8d0e29d37731e30
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:fce48e5f2b2bd5ace7578384ffe4a763f84251204202dd597f3d54be2bfb5f11
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:02440eaeab5ccb1df935acb3128bf723931ea4ab646b41100177251b29d8e101
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:67a0903143582b9ba1bdc5c0beda1cbde125b1b2cc8627f9fe0d6eb2de491c7b
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8e49c70aefbf9d466f3475c8477c470e8714b087cd11dc09ba20e6b95d9cbe26
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:01d1bb0763e49370cb4c0564396d4b974986b7dd0af81a2618d0fd71fab274e8
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:98725ed8ddf832c7f38edabe4c1ce089dc03e21c2bd2e60ab7d1e4228aed5515
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7728815950485aad2ef398826e3e4096ca89211a0ab967cffaef43cd6266f0dd
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8219cbc2535dc291aef1cd2322ef10c27c2e3a26900f0a700bc771aaabdbde5c
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:20a17784b72f14d84585377c797e58500dff2f4e41010776a70c869dc668b221
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6dac814be22741f492d0a8ea9d8362d7d9d798b78dccd49a9d2be90de14cba32
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9ea6096949ff000757b657fb9d6237cc03b588860e450ee861ac482cd339b435
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6314eb727b6dabf6278f8dd862c6fb26137469c42ba37f749c9219b4273b3797
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ff97fb180eba3ba7e3e6daa308dce60911edfdebc23dd33582d64662c0bece98
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:497825483624e266152a3d5620d7f8061659e628514f994b76d6b27b7de9870e
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:7313c31abafb9af3f66e751225464e01239efc2b310b4559aa86f55e30aa7903
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:051942055e7e4170747696f49c89e1d66e7948d8c74e067b830401b4752c561b
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:682f37a0007590d519e48090ea86f3f7dbe757e138f7865286b8021475689b36
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ca0b9e6e0af63548219aac29387081d50f838fd56e2d26ad0477e2e6fabf17d7
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ba40573567e8f031a5a4d0dc26fbbca3cab86ca51112b73202d84a40659d8e81
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5557621a6c1ac22af013bc44f198c5ed4d9cf0b7985b1ae690bc1b991a8e477d
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3b8a418a0835d3c63195ba5e7b21bd9f9281341ff8f05e4742d01675ea54f02e
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6298dcf2af04f1bed17fee428a12a5fa60c79f1199ccfbd5aaa21846f5ee486a
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9ffe8a7303c6191219d6514390dc322de44221eb615e743a692738c115ed17af
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:03d8c55eb60afc72aa830288377d9cf5405bf69d617dfed3335e366953643991
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:868c33afba28e719b0b6dff771a14ade3a41609583231826ee4169a5a75e21ca
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:876167ecf805fdb0d4662102ad5febc8a225d7846609602acbd59a94ac82b409
+  rule_id: RP1
+  file: references/run-your-app.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8cf570c92ba458ecc7c941d3f8040f24db9efef8a83b9e853cdba8611f1618df
+  rule_id: RP1
+  file: references/session-names.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8ec0d435eb36980a1e057a186400c727823dbfa8e9fad721619a4f7728bbab5e
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3bc647550869a4939c2b72998b04a39d26b611ea01ea540dec735efbcacf4512
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4a8870516d40b44470cdab641953477eb5dfb5263b9e93db38d79e9543aea54f
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:546dc30ba7a11a3ff9974ec6bd217a767a4cc813b7f08dfae39e5471b599b000
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6fa3b4f2509fd18774b813cedd239e37e76efb1aabd41ccfd10b8b4f31d36636
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:79dd9b093c204106f254e3da474f9390b340092db3d30e97bae889f7daf42baf
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:0e88eff1ff0c782a07ea0a30260d4a5f221f7f62a0b99f409a5e84c1dd1e7457
+  rule_id: RP1
+  file: references/simulator-actions.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:a820d2af573625686231ecd81e308bc3e41a092c18622eda0c269df62c082fc3
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:2333b1376aad3d1f84a3d11bd98082189be732b108596bf7bd94c2c9c1ec01e7
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:339c951b72ccd15ff96d56baa54685ff2293d53b7a53e6cf429ce2a0b93ead5a
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:e997fe796b93633f7f1f60f9bc2a6707866e984d2eb000384a1c980bcf3db94b
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:768e2aeba4f4a8a8798c13d9867095c15c42dcee752aac84fce801c0f2cfb427
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1df2310157960cd77d90021ab0da380571ed2577a5bd7d6db6b765e7a47561ad
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:088a350d9682749795c912d1b2e445bfd78fde26a22626924d41f69d16f66540
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1c50bf580c683450b520116c12a5c5b655fc3af326cbb5f4a620277f5782a32a
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:8d730c450b51a4a964411a7ef59615cae00ca0c7053ad0fde9b86e432aa602ef
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:baf92901b68485c974cd0238c711760e353f22fa8928fbace3d578323907a306
+  rule_id: RP1
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:429dfd09ac1e808296f4e7171d84c74cb63891f0599ee5ea4280a90d39e63831
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:a7fbdc3ea364b80598acc4611ef27a16db9e3cc5078bd0fdaef284135f9419b0
+  rule_id: AS2
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:615ab10a0ee7557076adede8e592d84bb9021dad99c97c7837b92ece4c12daf0
+  rule_id: AS2
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:34561325b0ee731394f360308f3b6534dce476c9f48bdd9ad64f6ee4ff0aac5f
+  rule_id: EA2
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ae8e735363dd6cd22a25c244208e894e52dfe313cabfa28f67c0bbaf81c6de03
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:09dff73e9d8e9aad3ac6044072be5254666d39c73c839d615ba70607afed16bd
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ceb5fe072172b17b4424c2fb07510d714e8ccac107aef265df95c5e5e1104acf
+  rule_id: PE3
+  file: references/troubleshooting.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6229c045761eb9172a12228914388dcb490030e45bd453948246fb3609913d38
+  rule_id: RA2
+  file: references/controllers.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:97cf0c3c958494eb4d7177682d7e5603d31a67a60a66c8300c736e748f877fda
+  rule_id: TM1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f42167997aa71af9f2eb20dfc290beadee7d3573703d3b4f0e39aed0e688967c
+  rule_id: TM1
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:48912d347823a21ba850f09266b5c437743f55f8157cf4fe5b91da3b9eeebe04
+  rule_id: TM2
+  file: references/logs-and-crashes.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:ba7abb9e67f7fd07e5f5102e3c1d5655f6296a873ea805f5b140e321c870a42d
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f6175a8119c48b083e2691ee0ec8a5dbea159353735f37bfcf6f0273a655335a
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:45bdf6ff6281aa7cbefc204cd4e6e7e8ef3a652967d80d9c91c2e966a746a73f
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: curl -K - passes the preview URL with its token on stdin so it stays out of ps; rm -f removes its own temp logs; MCP config lines tell where the session MCP file lives and to gitignore it; tokens are EAS session tokens; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

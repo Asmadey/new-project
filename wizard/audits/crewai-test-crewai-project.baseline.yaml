@@ -1,0 +1,30 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:16e29ec2714f08a31cfa8d0ef78dddbe8a0e89798593f573dd58322369ddf30f
+  rule_id: MP3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:85cc8f9fa01cace0d1062f98fd0eb19b688ae988d955cb8cdd305cbd072bcff2
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6956abce161db5a145885f8524a5b9d3190de93712cdf97dedffc8e129958a35
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f5e35bab2f64e9a718cc33e77b5daf0ebef17d0a764b71b56677f17f49b8442e
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:52cd797cb25b99be0371b7767b1c2ea8d25816f24daba7a8e1a894c99b2de959
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9c75182aee242ae917227516c89c3159e2d9cd3428a8ec5743d24055ed5b69ef
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''overwrite state'' describes testing flow state; stub_llm.py is a local fake LLM for tests; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

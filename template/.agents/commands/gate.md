@@ -1,0 +1,1 @@
+../skills/gate/SKILL.md

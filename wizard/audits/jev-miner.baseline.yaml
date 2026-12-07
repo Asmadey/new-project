@@ -1,0 +1,30 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:4db2e3e3287391aff034b3692bde86f5d187a3dab545dc8ab0987dcb47f07956
+  rule_id: TT3
+  file: scripts/mine.py
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'
+- hash: sha256:623f87e298934fcc8e25f94e280f9b0bb89e36b90edc338674be1191d7d615ec
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'
+- hash: sha256:539ce568bcfb919bd3480249f25fc8d472923c31da0f4592f0874cc78676638f
+  rule_id: PE3
+  file: scripts/mine.py
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'
+- hash: sha256:3b7437f8e45da4aeedf2ed06e73f81528fb713a4c1ceca3c053eaa386db4a322
+  rule_id: PE3
+  file: scripts/mine.py
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'
+- hash: sha256:1baa6a6147c69604cd59386a319401f3452d25d824d8ebb634dd7ef959610a7a
+  rule_id: PE3
+  file: scripts/mine.py
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'
+- hash: sha256:be2a09a9a8c572485853b6f658245848815f91765e13cd6de5674f906c73fcab
+  rule_id: PE3
+  file: scripts/mine.py
+  reason: 'Read 2026-11-27 (commit 073d407): the skill sends OPENROUTER_API_KEY only as the Authorization header to the fixed JEV_URL https://openrouter.ai/api/alpha/decisions (its purpose) and reads it from the environment or a local .env/.env.local next to the skill; check-key reports presence by name; the key is never printed or written. MEDIUM: no allowed-tools scope declared; the script uses env, file read/write and network as described above.'

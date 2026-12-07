@@ -1,0 +1,21 @@
+{
+  "_what_this_is": [
+    "Every command the gate runs. ONE definition of green: if CI or a workflow runs the",
+    "same checks, copy the commands from here or point both at this file.",
+    "Empty string = rung skipped LOUDLY (STATIC_SKIPPED etc). Fill in per project."
+  ],
+  "static": "",
+  "secrets": "",
+  "_secrets_note": "gitleaks over git history and the staged change, e.g. 'gitleaks git --redact --no-banner . && gitleaks git --redact --no-banner --staged .'. Empty = SECRETS_SKIPPED; gitleaks not installed = SECRETS_SKIPPED too.",
+  "design": "",
+  "_design_note": "UI projects only: a deterministic design detector (harness/stacks.json, preset \"design\"). Empty = DESIGN_SKIPPED, listed loudly.",
+  "unit": "",
+  "unit_count_pattern": "(\\d+) passed",
+  "_unit_note": "Group 1 must capture the number of tests run. pytest: '(\\d+) passed'. vitest/jest: 'Tests\\s+(\\d+) passed'.",
+  "deps": "",
+  "_deps_note": "Full gate only: osv-scanner over the lockfiles, e.g. 'osv-scanner scan source -r --allow-no-lockfiles .'. A deferred vulnerability goes to osv-scanner.toml ([[IgnoredVulns]] id, ignoreUntil, reason). Empty or not installed = DEPS_SKIPPED.",
+  "e2e": "",
+  "timeout_s": 300,
+  "e2e_timeout_s": 300,
+  "mutations_timeout_s": 900
+}

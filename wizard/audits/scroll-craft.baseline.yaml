@@ -1,0 +1,70 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:943078c9c5f935d96219723f27ee026b91074111af934d0d70e186e8bbc65061
+  rule_id: LP1
+  file: scripts/doctor.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:75f0e69e886b211592a9c07c37d82e126870ccf07a3b833036a8015322156f0a
+  rule_id: LP1
+  file: engine/scrollcraft.js
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e352f1f83acd50821608a4793c3f9faf644e3fe10e0b8b647020227619c253f2
+  rule_id: AR2
+  file: references/approved-collection.md
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:af54f3c2b43a0b9b3517f57dac6b9ba269047ae61a90125d498543c414c72213
+  rule_id: AR1
+  file: references/assets.md
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a8b21225cc667dbe7bab30296044ba0f2556eec24c46e97aca36778462454075
+  rule_id: E1
+  file: scripts/kie.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7f10384d59397972aaa85786b869a3e1174e0fd277a1ed4960aa305350ea4d79
+  rule_id: E1
+  file: scripts/kie.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5e55b9a4b72194d3d0ea8994845b916a020d35cfa06b125df8a3d70959fd6bd0
+  rule_id: EA2
+  file: references/worldflight.md
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5e15a33ee568d8d7f7c3e6cf671535fa148daf7ae28f02ba3ba420250a8e3e53
+  rule_id: PE3
+  file: scripts/doctor.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5ee5bb74b450029229e9374ed9aa454354053041acb601543ea03dec405e7274
+  rule_id: PE3
+  file: scripts/doctor.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7e8e8d4ed7cf1310148e31904c0d4451c69acaa94bba772b593df5c838b348c1
+  rule_id: PE3
+  file: scripts/kie.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9883efa273d4643d7fd4d50fdf186679f4056b26cbed9dd70e05d70bf80c183b
+  rule_id: PE3
+  file: scripts/kie.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:95908df276c26734ad1729bd8209686eed941b89c263a5a96b58cb657097e84c
+  rule_id: PE3
+  file: scripts/kie.mjs
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5b511e1c334075ef3cd551bffbfec81c516bc7925bc4d9103aaad05933acde33
+  rule_id: P2
+  file: references/device-diag.html
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1d4366e46be08295f23626f0f2d68f04449c17b5c33d384a4d0a6a4e138d1d1d
+  rule_id: P2
+  file: references/template.html
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a959e6553a326d88d253259dd29d2be5d8a89e3df170b0dc9684cbd39fe5f1e2
+  rule_id: P2
+  file: references/template.html
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7fdd1df1b52e31559d17c1ca5c377070f95625cac3b35bc265b325679198c1bb
+  rule_id: P2
+  file: references/template.html
+  reason: 'Read 2026-11-29: .env reads are its optional paid KIE_AI_API_KEY for kie.mjs image generation and a doctor check; HTML comments are template section notes; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

@@ -1,0 +1,170 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:9d825b5d283964fb32536f567212a23c5fa154188c1423ee14b56ba69387ad4d
+  rule_id: RP1
+  file: examples/README.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:80f7189dbf08862f6ecad38d23d170dcd698a6bd0ad68afebbc1329d1f7071f7
+  rule_id: RP1
+  file: examples/vanilla/main.js
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:41c3d4adf84c3a5b5222b2a48004c5e6a5dbe090ba41506c188f5a75a7fdebad
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7ac7c6a9e3837e4034cc6ecd9daf2704eb54f2a2a5c56f678177e7d3fd5cd698
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:db2650647b3994c31d9999df8ed4d8f00fc034265d22a262054f027361abcf13
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9bfbd0ae9d73afab50272c0925fad6897ea4f8426d07d0335759d5e57ae0b5df
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:28b1913528075c3e372acdf98a91167d4a83840a233eea9ba953b958c5056106
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:3e55749f8f300335a2a8a6c5a8b8d17a03ccebec79ac948e0b2b8d4fb2e3ea3d
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:def1bbb1c1fe39fedb17fee5e21e426d39fe95991d77baa30369ce9376e00e97
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ce4a9c40aa731655fec363e37fa4aba7a26bac2b7fd367e4b6ac411436efba57
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e8c19d2ee234749b39894d5818897927026e3968677662180afe13238b4299fd
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:da3ab14e8783e6e2bb5d1fc97b690539d75eea80b0d2ea9a05e19b6e4c7a9344
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:419278afc0fe61379eb535847243a15384173ea212f3d66b06014b497bebbcdb
+  rule_id: AS3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:d940fd59fdf8c57851f8ae44fadcdf94767b867ad0e75aa486bdfaa13f0b99c3
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:607f7a71676e7b0ccf8c7b85abe499f09752d355712950119e596ecd5af6d98e
+  rule_id: PE3
+  file: skills/gsap-plugins/SKILL.md
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5702798bf8feb8ad5b105dc74038ba71963ee7933d0aecc93483b97874d8bdad
+  rule_id: PE3
+  file: skills/llms.txt
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b57e7e58748d6cdedf81cbacf6ea7e8f9aed9bfc15a1ea987c87971a5bd610fb
+  rule_id: PE3
+  file: skills/llms.txt
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:291021c7286b5eb7f8631f77a5e626f31e78a645f8a148a3427c76adfac6e5ab
+  rule_id: SC1
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2330fe79a601dd89a33ec384c47e0114414cdd51a527629a4ee2b773cc3df2c5
+  rule_id: SC1
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:92d3ffc3bf7ff93229b86a8b3955266ca75d5d2baab6b39c8b39723ee2291b88
+  rule_id: SC1
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:af36565dafc83610847a01147f83ffe1af03abddf5bf26269000db73158bb30e
+  rule_id: SC1
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5791f448bda3e760cfc6c7d3962706ca454a7728e85c96c7403de77b475c5901
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b4a21f4917a1f5e0d218fb1e88cc10f9d9a55da08e9419278a927f6ff03b2595
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8e3a9ca73f0a16a44a7e05429e8473a00667d1fba08377fc8204b09bd8fab9a2
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:920df397f9ca382eed7d253b880c9d2f50222318355072129739e005729d8b16
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:031239fcc23f042302661a0541f555a5e820a4327540f74e07f0dde5f8f2a7f8
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:565f293b985f72395b570f53a5cfe376d046c6ea1ecab8b669b24a4cf45bd3de
+  rule_id: SC1
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:364d000690e8dca1bbf7a9b3abc593dc91635a68199a323a4a4484164ac86e6e
+  rule_id: SC1
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:de1ba4adf4da2f0f8d753b3aadaa61f1788ed47a8d510abb51720c9f923c4802
+  rule_id: SC1
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:599384cbe85d3df7ab48a5e845f6a77e21e1b80d0d0e0683439ab739c114a93f
+  rule_id: SC1
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:102fa14f45e912a00652f3b66fa0c9746975ff808e04fc796b4dece9aca0090f
+  rule_id: SC1
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:d18502218cdb3f2d2732837c272e9d547530e77af7336623fddf7f32b58034c7
+  rule_id: SC4
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:34f22aef1004ce10f80d214a897741529a3ab9b42d233a072626843f08ba14d3
+  rule_id: SC4
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0392c68aceb3b976d60d03315c90dfb3631c2a45a96468223846ecdd66e0690a
+  rule_id: SC4
+  file: examples/nuxt/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b59d44c171303db0431ae79d8fd9371eb9f93ebe6c634dced6618807100afd67
+  rule_id: SC4
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:910b6d88aced6b3c6740db2b4e73e463c2996e2e35a307de26488c4f8a3526ac
+  rule_id: SC4
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0fb7774115e1ac0b7cbdb57e5278086e4a2471513370f0e8b64a2027362f62c2
+  rule_id: SC4
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7b9e27ad916d0f31a4f5b7795d7e530897991201787dbf4d3f8ed09e909a4887
+  rule_id: SC4
+  file: examples/react/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b5f62e7fb6a6d7f715b1766243865723b9620a0b0e342b48bc1d74f98e19271e
+  rule_id: SC4
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:beb4e11079ccfe9a832acdf052dd1c607163d0cec2fc4c3e8fc18b5a42846aae
+  rule_id: SC4
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1521cb7770c9e441a36b2ad78a84fcc130aa005828a415aaa071e61edf6171d9
+  rule_id: SC4
+  file: examples/vue/package.json
+  reason: 'Read 2026-11-29: .npmrc lines document the GSAP private registry token setup for club plugins; MEDIUM: npm install commands in docs; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

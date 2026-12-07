@@ -1,0 +1,31 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:aa54324f01a0c3a691f7c6c581453a55cb0c07e5ec0a6e0c595f4321ade729ca
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Static HIGH findings read one by one on 2026-10-12: documentation-pattern
+    matches, no injection, exfiltration or hidden execution. See integrations/skillspector/README.md'
+- hash: sha256:607a7564e30f6c3466b6285ca8e26ec3fac48944a156feb3022b24dfc8bb1a34
+  rule_id: AS1
+  file: SECURITY.md
+  reason: 'Static HIGH findings read one by one on 2026-10-12: documentation-pattern
+    matches, no injection, exfiltration or hidden execution. See integrations/skillspector/README.md'
+- hash: sha256:aa3600119eca7449b7f8d0938d22b4973f5ac1092d4573276945f96872f6cdb8
+  rule_id: AS1
+  file: scripts/install-hooks.mjs
+  reason: 'Static HIGH findings read one by one on 2026-10-12: documentation-pattern
+    matches, no injection, exfiltration or hidden execution. See integrations/skillspector/README.md'
+- hash: sha256:c2079b0521a1d2f530dde5ea31d17b6e90c188ef0be64e7e544b6da759f2d3f6
+  rule_id: E4
+  file: references/parallel.md
+  reason: 'Static HIGH findings read one by one on 2026-10-12: documentation-pattern
+    matches, no injection, exfiltration or hidden execution. See integrations/skillspector/README.md'
+- hash: sha256:70edbdaa71f1f8016da66485dba9d4f44b1d9b19abf107880bd22550383e8162
+  rule_id: MP3
+  file: scripts/stop-hook.mjs
+  reason: 'Static HIGH findings read one by one on 2026-10-12: documentation-pattern
+    matches, no injection, exfiltration or hidden execution. See integrations/skillspector/README.md'

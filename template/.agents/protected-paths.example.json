@@ -1,0 +1,29 @@
+{
+  "_what_this_is": [
+    "Copy to .agents/protected-paths.json to activate pre_tool_use_protected.py.",
+    "Globs (fnmatch, `dir/**` = everything under dir) the agent may not edit. List what defines the",
+    "rules or the exam: governance, CI, security invariants, the ratchet, the mutation set.",
+    "Back it with CODEOWNERS / branch protection: the hook is a seatbelt, not a wall."
+  ],
+  "_two_stages": [
+    "`paths` is active from the end of /kickoff phase 5: files nothing in the build loop has to change.",
+    "`after_phase_6` is NOT read by the hook. When the human approves the backlog (end of phase 6) they",
+    "append these to `paths` in .agents/protected-paths.json. Before that, phase 6 and its tasks WRITE them:",
+    "`/qa write` fills qa/scenarios.json, harness/floor.json is set to the observed test count, and defects.json",
+    "may still grow. After that they are the exam and the ratchet: only the human changes them (new tests ->",
+    "raise floor.json in the same commit; scenarios for a later milestone -> write them, then protect again)."
+  ],
+  "paths": [
+    "MISSION.md",
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    ".github/**",
+    ".claude/settings.json",
+    ".agents/protected-paths.json"
+  ],
+  "after_phase_6": [
+    "harness/floor.json",
+    "harness/mutations/defects.json",
+    "qa/scenarios.json"
+  ]
+}

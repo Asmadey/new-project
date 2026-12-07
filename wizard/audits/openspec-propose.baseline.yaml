@@ -1,0 +1,24 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:949d744808c98280bb5265d0e85164897ccf0bb60ccce16ab8f48f35171894e1
+  rule_id: MP3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: SKILL.md:64 ''output rules'' is the phrase ''artifact
+    and output rules'' in a sentence that tells the agent project context cannot override
+    the workflow; SKILL.md:140 ''clear context'' is part of ''unclear context'' (ask
+    the user to clarify). Whole skill checked by hand for curl|sh, rm -rf, prompt-injection
+    phrases, hidden Unicode, base64/eval, ~/.ssh, external hosts - none; it only drives
+    the openspec CLI and writes openspec/changes/<name>/.'
+- hash: sha256:9c4b362e4aeef335c495ff5f35da92245393d407dcaab5c3ce50c58fe07e8e07
+  rule_id: P6
+  file: SKILL.md
+  reason: 'Read 2026-11-29: SKILL.md:64 ''output rules'' is the phrase ''artifact
+    and output rules'' in a sentence that tells the agent project context cannot override
+    the workflow; SKILL.md:140 ''clear context'' is part of ''unclear context'' (ask
+    the user to clarify). Whole skill checked by hand for curl|sh, rm -rf, prompt-injection
+    phrases, hidden Unicode, base64/eval, ~/.ssh, external hosts - none; it only drives
+    the openspec CLI and writes openspec/changes/<name>/.'

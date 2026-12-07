@@ -1,0 +1,82 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:b6a6ef9e6e5b4c1f1f5c6a745b9ba8ecadb111b1431d0f70cfe4f5a53c8dc284
+  rule_id: RP1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:eae34c30781e6350fb11f6187b4075146d3bc568713eab4053fba52f0c26419f
+  rule_id: RP1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:9961a57c7f4bac04d0777f2c238ea8826c70912786f07e166c71c66da636326e
+  rule_id: E1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:04d458f9b43ca37a70f5ee57570454e4209c52d0fe934365d6210051d32995d9
+  rule_id: E1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:df8a7cea9ec71134bf8c403b5ff02e9d51aa0cf12ffefc5ecb27f58298ee1d2a
+  rule_id: E1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:25f5f8bac049188662704502848392a2514d58acc42729a83fcc640b2fc3065b
+  rule_id: E1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:5fdd5cb731b971f364559db29f529ee8c9d5368b7bb9a8703b8944fca13e9f19
+  rule_id: E1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1b1cc964ddc9704df3bee66f07da86223433d598e2adc1a21b5c43379c89612a
+  rule_id: E1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:b067d9c6fa993d853b342576d8463d6898f4f890b2d60c99132b8f906f528af8
+  rule_id: E1
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:a3a32a291b445c7a686f7c9d07d216562335c642ead81e48a7e0654b33374ff4
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:58c415aeaae9063edce040ec4eb064fbed404636cd4d9eb2f2fec254707e4fe5
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:bb2ea139d01e07e92cc787ff8398fa738d63fa244e70eccc368faba81bb1f4a9
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:83b0066450f5754ab873d0abeb6e9eee250f11d06d28719ec5dfb552f1fc2143
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:244771fa274448c09a22d48cc34a905974acb6139cc0c95b1b9a489a40b4ce4e
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:1861cfd422ddad0d87709aeafe811f80ffbf358809a58b5e311b7fb05a447788
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:6dabc4b9b684eff7ecf085ea1a63cede85d68cf307da966c16e32770dc16ca19
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:4d696826652ccdb306dfa6660b61ff449972e5e55cd4b807c81f43103ed1d78d
+  rule_id: PE3
+  file: references/expo-router-loaders.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:f714293eabb37b406b4cf88be693f21fb8dfaee1cc584c219d61785f16137a9c
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:d1cd19df1809a9322342e5eac8f3fa023500d18dbc36d85b73101d642d8d57cd
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env/.env.production lines document Expo env-file conventions and server-only secrets in API routes; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

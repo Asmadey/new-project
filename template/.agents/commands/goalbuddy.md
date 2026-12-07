@@ -1,0 +1,1 @@
+../skills/goalbuddy/SKILL.md

@@ -1,0 +1,1 @@
+../skills/blast/SKILL.md

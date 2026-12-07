@@ -1,0 +1,246 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:6be43271a204d71aef24eeaf78c8ca96441080a368d042e112835f1dd6907c5f
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:aa8008d32c5b63a9b236f9c31ab10201164e87fc19210f67a6d49ffcd17925c3
+  rule_id: RP1
+  file: reference/doctor.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b33030a65031149172f500f7c9e4fd19bb2cd6856dcef622f8d7db30e20fb081
+  rule_id: RP1
+  file: reference/foundations.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0ca9f62374fb92f45463c62c745b28ad8f814fb884fb9321287afd5c0d1c96fa
+  rule_id: RP1
+  file: reference/hooks.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:bd282a5c607689c41b554fbdc7056f14634d640dadc934fb78c0b71ae1e1065f
+  rule_id: AS1
+  file: reference/hooks.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:33df07f62968e09eb7566b18fb89a8662973654e9d8e2b7a3bc4b0702b5b8063
+  rule_id: AS1
+  file: reference/hooks.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:38d1c59cd4ddddda560c6a556eef0d78a35d5f7532b051630fcae3e8168dd3d3
+  rule_id: AR2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f2d05c5359ca8be82efbbd270c4190b5d4ccd45973be66a3876e6cdb03084f35
+  rule_id: AR2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a4f41018020bb84dd0eff5951336ab3bbb2c2fd1d9c93638215610c33188573c
+  rule_id: AR2
+  file: reference/animate.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:91164d3a7ad9f929543a7be6d96bc6ae6d8aca159bba221974f3e317960896a0
+  rule_id: AR2
+  file: reference/critique.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:40b942331875df1bf61312a2105cbdbc615da66fef63046ade4dcfbb72909bff
+  rule_id: AR2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8c0094f6fd777933d303d724cbffc8eb2fb7b3625d26c1f0ea6b14a7b39ccf3c
+  rule_id: AR2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:bab5ccff7ea44e0c104de1dc4059320148ba4cdcfe90ab08e5c45536246f7ff5
+  rule_id: AR2
+  file: reference/new-work.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:502ae76ca3d685c3d23baf53546e7077a44cba9fde86aaf70fd88011c069cd36
+  rule_id: E1
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:89e8d9bb9d78b85e51928aecae889ad88d0cffcae528396405e67b821eefb79f
+  rule_id: E1
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:32fca7ca2cc393fa4841f129201d1ee014d0359ea75a3ea500d2744ddbf0c63f
+  rule_id: EA2
+  file: agents/impeccable_documenter.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:564e6c193f730cb7fdf0440a0224ece161cc9810d658d85543838bc565552a5c
+  rule_id: EA2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2d664223efd31c6523d38ff0e5c0ecacc346ffd37f09cff7ce0c142881f852dd
+  rule_id: EA2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8a08e1c715742c45c2921bdbffe14d58e5e2f80f2a503adb0313538c9d798efa
+  rule_id: EA2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b7147903c30e60e7530723310210e7674b5ce9bd9a292c6c3f733dc3c7eebbb8
+  rule_id: EA2
+  file: agents/impeccable_finish_reviewer.toml
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:acfcc6cac20e6a78b0a92f22a5cf08b9ff1cdb277d74906f445d30764dda2856
+  rule_id: EA2
+  file: reference/audit.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:39b0110daa0b06eedb73bc0e7da90119b28692ca77020daf9caf1bf70901d28c
+  rule_id: EA2
+  file: reference/audit.native.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f432fa9de35a998bad969ba09fac8ea09e15ad05cd83b4869fde76cc7a1990c4
+  rule_id: EA2
+  file: reference/critique-rubric.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:25f482425ccc47fa66c6709265237afaf097b2465d1f6d30cbc87602aed100e3
+  rule_id: EA2
+  file: reference/degraded/documenter.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8b3b0e834c3e735bbde17965bd158899f0929fec5574953aac02130760f87526
+  rule_id: EA2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:68a5c58c78014052c934b2faeb808801e78050a55faf893dd8d6a578ec5c758a
+  rule_id: EA2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:cde79e3384dde0ed5fbb8047ce9cc9599e751b693d8145842d795c2e4b11b035
+  rule_id: EA2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b18d4a09547c321b9f543cc8b792e91b636160af40a9c1834b003a55ff09bf85
+  rule_id: EA2
+  file: reference/degraded/finish-reviewer.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f66f1134d573251779056974421991c9f8f643707c3ccf07ed77f605dad4f015
+  rule_id: EA2
+  file: reference/delight.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:16d854e2df3f8495942a7042814e5da57893befffd6448923b61453dad7d696c
+  rule_id: EA2
+  file: reference/document.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f58ae4a3e6af190403c36dfb62e4fa8244bc5513d761af663cfb57b05589deaf
+  rule_id: EA2
+  file: reference/init.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ad3cadf785cc26bad36e73b2e005075644b06a2152fac56ef17d7525002e9e02
+  rule_id: EA2
+  file: reference/live.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:80fe909649f2cc1c410ce4879128547da235f8a22a5dc006a3981c2a4d1387a4
+  rule_id: EA2
+  file: reference/new-work-world.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f9c81105ed7d2b31e4010ad5f05f407923a117a226eeba44c41f62b304c80dd9
+  rule_id: EA2
+  file: reference/new-work.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:20b874e3c921a0720fe810848c008b46d9392d28ca82e40d6a2359fc7ae14992
+  rule_id: EA2
+  file: reference/visualize.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:412488fcde0671ef28d8a9ff1ab2c9cd19450855aa35f928a65d34595996c7c8
+  rule_id: EA2
+  file: reference/visualize.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5106e309418b591a3e95d7486980965153c0649aeb20dfe1d7d97d4f9a28fe5c
+  rule_id: MP3
+  file: reference/colorize.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:04becc82dc8e764883f3151d2c8b3f4a545687b20357c41be33023ee6c4050dd
+  rule_id: MP3
+  file: reference/mode-operate.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6c480a2f3ba327260e90d864d4124acd9f7e3300256a16456bd317c96d1ca15b
+  rule_id: MP1
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:06fbe4764bf1ee0e5224b7b5516bb55285f349e157ce877d42fb1e193dc7342c
+  rule_id: P2
+  file: reference/live.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:4a1e0f801441a44bd50ccc35429e009decc38458b49a5c8040954290b5b5cafb
+  rule_id: P2
+  file: reference/live.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6b2722ace2bca39323473d446c838fe4a1612c647b07a7e3b1462b0782964bb6
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:579436e1bb967b5e5498759ba34df561f4f63bc642a3d2451b1ee1265a497396
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:cd7163d4d66a25d8d7c592569bae80f13fe4f0d46b66b2d35f4d9d74c3bf49fa
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8b760d791405730008820d5eeb51acf758ce8ec9396b33b0c86021050af2553b
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:aca7a5a17e276f86f899bfceae8b94794bd23ed7e915c6acd93b598dbe610947
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:feeea34d8972580ef12bfe16fb4ea0aeda5ec152645943519a6180deb0c105f1
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:82fd2f826c05d87598234e84c1b8827327ddfc4b177d8319d3ae7472a1d9d120
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5a56e10bb4a9ad1d37605f3bd5bb67ae353f8b5e157e77734afe71b4ec5fe75a
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f1fa4561443b2c7d4ba5d86c45e9d9ea2cec234b28b744d0ddf8527f225ab721
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:afade423b6c56a54425398594f5e99d93d09c42f82dd4f4d321c4d4b645c04f0
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e7b8b3f2cb4bf3305aa7c85d322a225a30d4f9436d2e74998f83cefd33764a82
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6a5131fbbfa26490ad1f8649443b4fc97164028497bae4d366907c10c7e79036
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:715d7a92df9f34098b36ea2c814089ec895de4d798b2e233608ccdb5bcf57514
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:b4f0be33cf20af820bce740db7114f1b2dc9fd3d002484ea53f562c14fba5b6a
+  rule_id: SSRF2
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6ce3287f3cf6c2534a2dd31982f56439519145ab8d90c39056ffcca4e33f2560
+  rule_id: TM1
+  file: scripts/live-browser.js
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9717ae5977cb471f76f6724599dfb11cf4c339c490ad99962c2c2b25d0e763ca
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9ea135da01160b20536bd7dbfce19154aea4e70b647fabe5c7fddfa460601703
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:0bbf17fccafb0e4035d1a1aa431c8a0cb66906982f1f3054721a54ecd4d89931
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:6892765a73239f1b682dff4a098180fc4ef3242272b37fd27d7816ce2461cf9e
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: ~/.claude/settings.json is documentation of where ''impeccable hooks on'' writes when the human runs it (project install uses .claude/settings.local.json); the launcher downloads its engine and checks it against scripts/engine-checksums.txt (in the audited folder); HTML comments are live-mode markers; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

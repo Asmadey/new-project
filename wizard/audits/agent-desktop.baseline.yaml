@@ -1,0 +1,13 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:f7d0b5afbefb3a34bce1f77e9716aeb41761bf87676e3fd80c4f499c52cbf8d8
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: partial analysis of large references (commands-system.md,
+    commands-interaction.md): CLI docs for launch/--cdp loopback, clipboard, notifications,
+    sandboxes, permissions; checked by hand for curl|sh, rm -rf, prompt-injection
+    phrases, hidden Unicode, base64/eval, ~/.ssh, exfil hosts - none.'

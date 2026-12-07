@@ -1,0 +1,12 @@
+# DeepSeek Harness: run this project's Claude Code hooks through the dsh-hooks-claude-code bridge.
+# Launch DSH from the project root with this overlay: dsh tui --patch .dsh/cordis.patch.yml
+# (configPath resolves from the launch directory). The bridge package goes into the profile once:
+#   dsh plugin --profile <profile> add --ignore-scripts @deepseek-ai/dsh-hooks-claude-code@0.2.2-rc.5 @deepseek-ai/dsh-hook-protocol@0.2.2-rc.5
+# .dsh/hooks.json sends every event to .agents/hooks/adapters/claude_compat.py, which maps DSH's tool names to
+# Claude Code's, counts repeated Stop blocks (the bridge has no limit) and runs the hooks of .claude/settings.json.
+- insert:
+    - id: new-project-claude-hooks
+      name: '@deepseek-ai/dsh-hooks-claude-code'
+      config:
+        configPath: ./.dsh/hooks.json
+        projectDir: .

@@ -1,0 +1,34 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:0701a9c682df35f7be4e0d4d92aae5cdba46762ab7c8c70f32319613536c0f7a
+  rule_id: AE4
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:3bda097f298ef70d641955a921a42350828e2de83e784b594b36ade8e77376d5
+  rule_id: EA2
+  file: references/actions-and-reactive.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:cd2c53bd093ea40f18fe065c79aa824242b6d0cab564e3d9ad10507465e9f6e2
+  rule_id: EA2
+  file: references/components-2.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:22d22dbf8e221df5212346ea6a862c0808318c509b32311d2cc3ad346bfffd8e
+  rule_id: PE3
+  file: references/components-1.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:50e08f197d9aa20ca8dd59b629099c46d4f246b43d5a208e312e909c38222f50
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:cf7a73efa00a41058afb6ad0469d764d5fb02a145c8d77b5e5febb6a661b525f
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'
+- hash: sha256:353ee7b07252fd7c28cea81a1e27828de5bfa8ae6d60a75f3f9fc5e67361afb6
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''Access token'' is a component example in Prefab docs; partial analysis of large references: checked by hand for curl|sh, rm -rf /, prompt-injection phrases, base64/eval, ~/.ssh, exfil hosts - none.'

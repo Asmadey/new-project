@@ -1,0 +1,10 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:3c48ddc0210c7e972d726806b6004830c6100a7271be82c547090a7f944ea398
+  rule_id: P2
+  file: forms.md
+  reason: 'Read 2026-11-29: the hit is an HTML comment in a good/bad markup example; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

@@ -1,0 +1,30 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fc737acfd9999dab03e67dcd5d07201420d6ac387aa46bd46af7e3c67c65d603
+  rule_id: P2
+  file: SKILL.md
+  reason: 'Read 2026-11-29: SKILL.md:115 HIGH hidden instructions matched the zero-width
+    characters U+200B U+200C U+200D U+2060 U+FEFF inside the string literal of
+    ZERO_WIDTH = dict.fromkeys(map(ord, "..."), None), the table normalize() uses to
+    strip them from untrusted text before scanning. No other hidden Unicode in the
+    skill (checked every file for U+200B-U+200F, U+202A-U+202E, U+2060-U+2064, U+FEFF
+    and the tag block U+E0000-U+E007F).'
+- hash: sha256:b66e159f16734b8777674e0a5f2754422e2961fcec181863c36706bce524dce6
+  rule_id: YR4
+  file: SKILL.md
+  reason: 'Read 2026-11-29: YARA agent_skill_mcp_tool_poisoning_metadata combined the
+    "description:" key of the frontmatter (SKILL.md:3, plain ASCII text about
+    detecting injection) with the same zero-width table at SKILL.md:115. Defensive
+    detector, not poisoned metadata.'
+- hash: sha256:00969095dd26ce7e04a5e3a85dd11971263836767f5a1425d5117148398c9aa3
+  rule_id: YR4
+  file: scripts/agent.py
+  reason: 'Read 2026-11-29: scripts/agent.py:24 is the same ZERO_WIDTH strip table;
+    the YARA rule paired it with argparse "description=". agent.py read in full: reads
+    one local HTML/PDF/image/text input, normalizes, regex heuristics, optional
+    llm-guard and a Hugging Face classifier only with --use-llmguard/--use-model,
+    prints a JSON verdict; no subprocess, no network of its own, no eval.'

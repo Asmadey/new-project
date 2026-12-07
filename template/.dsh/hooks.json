@@ -1,0 +1,49 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.agents/hooks/adapters/claude_compat.py\" --event SessionStart --from dsh --io claude",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.agents/hooks/adapters/claude_compat.py\" --event UserPromptSubmit --from dsh --io claude",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.agents/hooks/adapters/claude_compat.py\" --event PreToolUse --from dsh --io claude",
+            "timeout": 60
+          }
+        ],
+        "matcher": "*"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.agents/hooks/adapters/claude_compat.py\" --event Stop --from dsh --io claude",
+            "timeout": 650
+          }
+        ]
+      }
+    ]
+  }
+}

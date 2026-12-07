@@ -1,0 +1,31 @@
+{
+  "_what": "Ready commands per stack for /kickoff phase 5: copy `static`, `unit`, `unit_count_pattern` (and `design` for a UI) into harness.config.json after the human approves the stack. `install` adds the tools as pinned devDependencies with a lockfile and install scripts off (.agents/rules/security-checklist.md). Versions come from /stack-check, not from memory. `files` (js-ts) are config files to write into the project root BEFORE the first gate run: the project folder also holds the base itself (.claude/, .agents/, harness/, docs/), and `oxlint .`, `prettier --check .` and `vitest run` would otherwise lint, format-check and run the base's own files and go red.",
+  "presets": {
+    "js-ts": {
+      "label": "JavaScript / TypeScript: Oxlint + Prettier + Vitest",
+      "install": "npm install --save-dev --ignore-scripts oxlint prettier vitest",
+      "static": "npx --no-install oxlint --deny-warnings . && npx --no-install prettier --check .",
+      "unit": "npx --no-install vitest run",
+      "unit_count_pattern": "Tests\\s+(\\d+) passed",
+      "sample_output": " Test Files  1 passed (1)\n      Tests  3 passed (3)",
+      "files": {
+        ".oxlintrc.json": "{\n  \"ignorePatterns\": [\".claude/**\", \".agents/**\", \".crew/**\", \"harness/**\", \"node_modules/**\", \"dist/**\"]\n}\n",
+        ".prettierignore": ".claude/\n.agents/\n.crew/\n.github/\nharness/\ndocs/\nqa/\nworkflows/\nlogs/\nnode_modules/\ndist/\n*.md\npackage-lock.json\nskills-lock.json\n.mcp.json\n",
+        "vitest.config.ts": "import { defineConfig } from \"vitest/config\";\n\nexport default defineConfig({\n  test: { include: [\"src/**/*.test.ts\", \"tests/**/*.test.ts\"] },\n});\n"
+      }
+    },
+    "python": {
+      "label": "Python: ruff + pytest",
+      "install": "uv add --dev ruff pytest",
+      "static": "ruff check . && ruff format --check .",
+      "unit": "pytest -q",
+      "unit_count_pattern": "(\\d+) passed",
+      "sample_output": "...                                 [100%]\n3 passed in 0.02s"
+    },
+    "design": {
+      "label": "UI, optional rung: impeccable detector (deterministic rules, no LLM, telemetry off)",
+      "install": "npm install --save-dev --ignore-scripts impeccable@4.7.1",
+      "design": "DO_NOT_TRACK=1 npx --no-install impeccable detect --json ."
+    }
+  }
+}

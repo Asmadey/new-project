@@ -1,0 +1,1 @@
+../skills/firstmate/SKILL.md

@@ -1,0 +1,30 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:a4edfa85e930d6750ac44251c2aac0cae51d4400256d2bc33b189a53d252d898
+  rule_id: LP1
+  file: scripts/fetch.js
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'
+- hash: sha256:dddde8702c784a04782a251cc70e3bef8296b6ff13cd64c449a021290ae14253
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'
+- hash: sha256:1385c5e97884ed86913c19249110bcf0a0b5cd2f09178cd62e0d14ed5808ebd8
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'
+- hash: sha256:cd81813dcb66e2d4e6acbe2a1af6a949482c9690c65e3bbcbb6e5fd3c12ecadb
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'
+- hash: sha256:68d6a3c24ab848d4c4f33463a309794a6327403cc3df989b38ee98a0193e441c
+  rule_id: E1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'
+- hash: sha256:931b243ce12a36c6d92655e3e19771143045bdf8b105c72354d2bac7e62bbcaf
+  rule_id: TR1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: scripts/fetch.js is a cached GET of a URL passed as argument (EAS workflow schema docs), writes only scripts/.cache; network is its purpose.'

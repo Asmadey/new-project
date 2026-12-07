@@ -1,0 +1,24 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fa60df3a9b83c31636c4d73625dc238c4a96574b11b9eb7add9cd4cd52b25266
+  rule_id: P2
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22: both HIGH are HTML comments documenting the maintainers
+    note and the p-tier date markers of the stow skill; no hidden instruction to the
+    agent. The MEDIUM trigger finding is the plain description. Owner approved.'
+- hash: sha256:8b1ab2a9d6577297d00ffa3bcd6c2db80bf27b47163f3b3f3fb416005929d1f9
+  rule_id: P2
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22: both HIGH are HTML comments documenting the maintainers
+    note and the p-tier date markers of the stow skill; no hidden instruction to the
+    agent. The MEDIUM trigger finding is the plain description. Owner approved.'
+- hash: sha256:cbdd7fa71aa62ab776e003217ed50d6fae605ad01f77048706290301ace9d55b
+  rule_id: TR2
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22: both HIGH are HTML comments documenting the maintainers
+    note and the p-tier date markers of the stow skill; no hidden instruction to the
+    agent. The MEDIUM trigger finding is the plain description. Owner approved.'

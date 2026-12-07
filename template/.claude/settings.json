@@ -1,0 +1,228 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/session_start_context.py",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_stop.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Edit|MultiEdit|Write|NotebookEdit|Bash|PowerShell|Grep|Glob",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_secrets.py",
+            "timeout": 15,
+            "statusMessage": "Checking guardrails..."
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell|Write|Edit|MultiEdit|NotebookEdit|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_judge.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Edit|MultiEdit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_dependencies.py",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|MultiEdit|Write|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_protected.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_skill_gate.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|MultiEdit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/pre_tool_use_prior_art.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v rtk >/dev/null 2>&1 && rtk hook claude || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/stop_tests_must_pass.py",
+            "timeout": 600,
+            "statusMessage": "Running tests before finishing..."
+          },
+          {
+            "type": "command",
+            "command": "command -v node >/dev/null 2>&1 || exit 0; node \"${CLAUDE_PROJECT_DIR}/.agents/skills/unlazy/scripts/stop-hook.mjs\" --unlazy-hook-v2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/stop_notify.py",
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/trace.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/trace.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run ${CLAUDE_PROJECT_DIR}/.agents/hooks/trace.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "claude-security@claude-plugins-official": true
+  },
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "mcp__ccd_pr__get_status",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "mcp__claude-in-chrome__read_network_requests",
+      "mcp__claude-in-chrome__read_console_messages",
+      "mcp__claude-in-chrome__get_page_text",
+      "mcp__Claude_Browser__find",
+      "mcp__Claude_Browser__get_page_text",
+      "mcp__Claude_Browser__read_console_messages",
+      "mcp__Claude_Browser__preview_logs",
+      "Bash(python3 harness/ci.py:*)",
+      "Bash(python3 harness/mutations/run.py:*)",
+      "Bash(python3 .agents/scripts/menu.py:*)",
+      "Bash(python3 .agents/scripts/crew.py:*)",
+      "Bash(python3 .agents/scripts/tasks.py list:*)",
+      "Bash(python3 .agents/scripts/tasks.py show:*)",
+      "Bash(python3 .agents/scripts/tasks.py next:*)",
+      "Bash(python3 .agents/scripts/tasks.py validate:*)",
+      "Bash(python3 .agents/scripts/sweep.py:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch --show-current)",
+      "Bash(rtk git status:*)",
+      "Bash(rtk git diff:*)",
+      "Bash(rtk git log:*)",
+      "Bash(rtk git show:*)",
+      "Bash(rtk ls:*)",
+      "Bash(rtk gain:*)",
+      "Bash(rtk recall:*)",
+      "Bash(graft ask:*)",
+      "Bash(graft grep:*)",
+      "Bash(graft skeleton:*)",
+      "Bash(graft callers:*)",
+      "Bash(graft map:*)",
+      "Bash(graft check:*)",
+      "mcp__graft",
+      "Bash(gh pr list:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh issue view:*)",
+      "Bash(bash .agents/skills/skillspector/scripts/skill-gate.sh audit:*)",
+      "Bash(node .agents/skills/unlazy/scripts/gate-check.mjs --status:*)",
+      "Bash(node .agents/skills/unlazy/scripts/gate-lint.mjs:*)",
+      "Bash(.agents/scripts/lavish:*)",
+      "Bash(easement check:*)",
+      "Bash(easement explain:*)",
+      "Bash(easement propose:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(rtk git push:*)",
+      "Bash(gh pr merge:*)",
+      "Bash(gh pr create:*)",
+      "Bash(gh repo create:*)",
+      "Bash(bash .agents/skills/skillspector/scripts/skill-gate.sh install:*)",
+      "Bash(uv run .agents/skills/qa/scripts/qa_run.py:*)",
+      "Bash(npx deepsec:*)",
+      "Bash(pnpm deepsec:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./**/*.key)",
+      "Read(./**/*.pem)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.config/configstore/firebase-tools.json)"
+    ]
+  }
+}

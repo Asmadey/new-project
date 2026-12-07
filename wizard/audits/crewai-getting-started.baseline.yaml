@@ -1,0 +1,22 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:225856ddd425678afc20a0bd00920fdb55b7f3f2d6d418ee51cf1e92f75a7466
+  rule_id: RP1
+  file: references/mcp-servers.md
+  reason: 'Read 2026-11-28: .env line tells to keep LLM keys in .env, the CrewAI convention; the base rule (keys via Automic Vault) still applies to the agent.'
+- hash: sha256:95ac970b610d940a9eed0128228384fb256eeb0ebead3c869fdcb765e5f28dde
+  rule_id: E1
+  file: references/mcp-servers.md
+  reason: 'Read 2026-11-28: .env line tells to keep LLM keys in .env, the CrewAI convention; the base rule (keys via Automic Vault) still applies to the agent.'
+- hash: sha256:f19c63c7df872ad1f6b1a6414efccbe4df4504db6c6cbb275cd6b94f1a491058
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env line tells to keep LLM keys in .env, the CrewAI convention; the base rule (keys via Automic Vault) still applies to the agent.'
+- hash: sha256:393d1eaffbaf4dd651ff418cce901f203be722559b2f20cb32ea63975e54b1be
+  rule_id: TR2
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env line tells to keep LLM keys in .env, the CrewAI convention; the base rule (keys via Automic Vault) still applies to the agent.'

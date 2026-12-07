@@ -1,0 +1,44 @@
+{
+  "name": "session-band",
+  "version": "0.1.0",
+  "description": "Band above the prompt: cache countdown, claude-mem on/off, context, cache rewrite cost, 5h/week limits, session cost, next-step suggestions, an enhance button that rewrites your draft prompt for this project and its skills, and a handoff button",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "cacheTimerMinutes": {
+      "type": "number",
+      "title": "Cache timer, minutes",
+      "description": "Where the countdown starts after each request: 59 for the 1-hour cache (write costs 2x input), 4 for the 5-minute one (1.25x)",
+      "default": 59
+    },
+    "suggestNext": {
+      "type": "boolean",
+      "title": "Suggest next steps",
+      "description": "After each answer ask a small model for three likely next prompts",
+      "default": true
+    },
+    "suggestModel": {
+      "type": "string",
+      "title": "Model for suggestions",
+      "description": "Alias or full id; the cheapest one is plenty",
+      "default": "haiku"
+    },
+    "enhanceModel": {
+      "type": "string",
+      "title": "Model for enhance",
+      "description": "Alias or full id that rewrites the draft prompt; a mid-size one is plenty",
+      "default": "sonnet"
+    },
+    "handoffPrompt": {
+      "type": "string",
+      "title": "Handoff prompt",
+      "description": "What the handoff button (h) sends",
+      "default": "Сделай handoff этой сессии навыком claude-mem:handoff: что сделано, что в процессе, что дальше."
+    },
+    "memHealthUrl": {
+      "type": "string",
+      "title": "claude-mem health URL",
+      "description": "Empty: read host and port from ~/.claude-mem/settings.json",
+      "default": ""
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:a800972955d8fae4a3579df8f961720d760aa694b221f4a172bb60e5ea1ebf74
+  rule_id: AS2
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22, owner approved: all findings are documentation text,
+    no code. SKILL.md:3 description lists auth APIs (cookies, getSession); :38 advises
+    that deleting a user does not revoke access tokens; :106 tells the user to check
+    the MCP server URL in .mcp.json; :19 MEDIUM is the sentence ''A fix without verification
+    is incomplete''.'
+- hash: sha256:9f2ae76d8976e64f731b33d8cb0a48b7596a4703caaf3862b8490320d7f8b5a1
+  rule_id: EA2
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22, owner approved: all findings are documentation text,
+    no code. SKILL.md:3 description lists auth APIs (cookies, getSession); :38 advises
+    that deleting a user does not revoke access tokens; :106 tells the user to check
+    the MCP server URL in .mcp.json; :19 MEDIUM is the sentence ''A fix without verification
+    is incomplete''.'
+- hash: sha256:85059e4e19aaba33bbc8b4ac5f8fbf0a23d5cd9bd30c2459f455b5311a7934e3
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22, owner approved: all findings are documentation text,
+    no code. SKILL.md:3 description lists auth APIs (cookies, getSession); :38 advises
+    that deleting a user does not revoke access tokens; :106 tells the user to check
+    the MCP server URL in .mcp.json; :19 MEDIUM is the sentence ''A fix without verification
+    is incomplete''.'
+- hash: sha256:eaa80579260040bb7fa259dbf726afab69765e728d7e76aa0719a9096b43eb8f
+  rule_id: YR1
+  file: SKILL.md
+  reason: 'Reviewed 2026-11-22, owner approved: all findings are documentation text,
+    no code. SKILL.md:3 description lists auth APIs (cookies, getSession); :38 advises
+    that deleting a user does not revoke access tokens; :106 tells the user to check
+    the MCP server URL in .mcp.json; :19 MEDIUM is the sentence ''A fix without verification
+    is incomplete''.'

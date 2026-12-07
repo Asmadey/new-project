@@ -1,0 +1,67 @@
+# Ворота проекта на GitHub: тот же `python3 harness/ci.py`, что агент гоняет у себя, команды лежат в
+# harness/harness.config.json (одно определение «зелёного»). Действия закреплены по полному хешу
+# коммита (в комментарии версия), права токена только на чтение.
+# Нужно ещё что-то для сборки (uv, Postgres, браузер для /qa)? Добавьте шаг перед «Ворота» и запишите его в TD.
+name: gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Каркас планирования (из .agents/planning.json)
+        id: planning
+        run: python3 -c 'import json,pathlib; p=pathlib.Path(".agents/planning.json"); f=json.loads(p.read_text()).get("framework","") if p.is_file() else ""; print("openspec=" + str(f == "openspec").lower())' >> "$GITHUB_OUTPUT"
+      - name: Node (только если в проекте есть package.json или каркас OpenSpec)
+        if: ${{ hashFiles('package.json') != '' || steps.planning.outputs.openspec == 'true' }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - name: Зависимости по lockfile, скрипты установки выключены
+        if: ${{ hashFiles('package-lock.json') != '' }}
+        run: npm ci --ignore-scripts
+      - name: Сканеры секретов и зависимостей (только если ступени secrets и deps заданы в harness.config.json)
+        # Точные версии, архив релиза сверяется с SHA-256, без `curl | sh`. Новая версия: хеш из checksums релиза.
+        run: |
+          set -euo pipefail
+          want() { python3 -c 'import json,sys; sys.exit(0 if str(json.load(open("harness/harness.config.json")).get(sys.argv[1],"")).strip() else 1)' "$1"; }
+          bin="$RUNNER_TEMP/scanners"; mkdir -p "$bin"
+          if want secrets; then
+            curl -fsSL -o "$bin/gitleaks.tar.gz" https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+            echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $bin/gitleaks.tar.gz" | sha256sum -c -
+            tar -xzf "$bin/gitleaks.tar.gz" -C "$bin" gitleaks
+          fi
+          if want deps; then
+            curl -fsSL -o "$bin/osv-scanner" https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_linux_amd64
+            echo "fb7dab19a8bd9bbe5c3189f09d4b7ee1820c9553a23bac202648a56efd2f6ee8  $bin/osv-scanner" | sha256sum -c -
+            chmod +x "$bin/osv-scanner"
+          fi
+          echo "$bin" >> "$GITHUB_PATH"
+      - name: OpenSpec CLI (только при каркасе openspec; ворота зовут `openspec validate`)
+        # Точная версия, скрипты установки выключены, телеметрия выключена: как в очереди установки.
+        if: ${{ steps.planning.outputs.openspec == 'true' }}
+        env:
+          OPENSPEC_TELEMETRY: "0"
+        run: |
+          set -euo pipefail
+          npm install -g --ignore-scripts @fission-ai/openspec@2.2.0
+          openspec --version | grep -Fq 2.2.0
+          openspec config set telemetry.enabled false
+          echo "OPENSPEC_TELEMETRY=0" >> "$GITHUB_ENV"
+      - name: Ворота
+        run: python3 harness/ci.py

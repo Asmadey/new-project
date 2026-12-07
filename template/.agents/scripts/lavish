@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Запуск lavish-axi для навыка /lavish: сначала копия, поставленная в проект при установке базы
+# (.agents/tools, см. install.sh, lavish_init), затем глобальная команда, затем npx.
+# Usage: .agents/scripts/lavish <аргументы lavish-axi>   (например: .agents/scripts/lavish page.html)
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+local_bin="$here/tools/node_modules/.bin/lavish-axi"
+if [ -x "$local_bin" ]; then exec "$local_bin" "$@"; fi
+if command -v lavish-axi >/dev/null 2>&1; then exec lavish-axi "$@"; fi
+if command -v npx >/dev/null 2>&1; then exec npx -y lavish-axi "$@"; fi
+echo "LAVISH_MISSING: нет ни копии в .agents/tools, ни команды lavish-axi, ни npx. Поставьте Node.js и повторите new-project" >&2
+exit 127

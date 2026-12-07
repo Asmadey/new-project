@@ -1,0 +1,146 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:a4a6cc3ea688f2d73542a288b633040006838f8dcf38a9a1b4e7333195e68d7a
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:366a47650722928c906bfd0c7526f5dd6e0cbb855250b6f058d51573187097a3
+  rule_id: AS1
+  file: references/flow.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ba7ebcc7c5e86c07049e1dcaae5ea86dc8d095886dfe5dee8be7cc2e9db81943
+  rule_id: E1
+  file: references/fonts.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:d1b3c80d813fd6a2e25727539d5e3da9add5398dadb20c872bffde20cac243ea
+  rule_id: E1
+  file: references/themes/atelier.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:7de9be5e42a70a3526052abd2a0d7f738e2bbd54672c1cd602191124f0fc543c
+  rule_id: E1
+  file: references/themes/bloom.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:20db567c8a235be8c1d179286e7d6c716237445d7e378ffef80490eaf3f18b4d
+  rule_id: E1
+  file: references/themes/bloom.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:3e1bc4487dd20d9b7651f5ebd23636452f08fba5f4304671037580d11beeabdf
+  rule_id: E1
+  file: references/themes/coral.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:ef58eaf93eabe29f1e574fb7cd0da9c71558a45772641c4478d0d41c3176c0bf
+  rule_id: E1
+  file: references/themes/hum.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:781870e331667bad1aec536a15b62e7a80ec1ffc8c1f396b1dd96c1ddb8c7ab4
+  rule_id: E1
+  file: references/themes/kiln.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5d78a8960732159e9445785deda63925000657d96667fbaf791643871724e00d
+  rule_id: E1
+  file: references/themes/rim.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:3d8c945686bc4062d8c22e853339dd35ea398885a3223651854ad5bba5ed5033
+  rule_id: E1
+  file: references/themes/riso.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2618fb46842a376273147376ca51d1c440ac6ff7a580e9ed762bf1c2a9dea627
+  rule_id: E1
+  file: scripts/fixtures/exemplars/modern-minimal.html
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:847c19d0fa7ed0d026c9417755b33f11e0ef30f82908c8cd7c55fbd4c0ebe15a
+  rule_id: E1
+  file: scripts/imagegen.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5afb8f9d004c972661656f4363d25bac48432c3a8e64709c056c715f44d898d3
+  rule_id: PE3
+  file: scripts/photos.json
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e0c857dd9c6d755ab6db48a211abec045ed9f80691accc330407630808493512
+  rule_id: PE3
+  file: scripts/photos.json
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:76722aeb7cdd7eb0e60ef143662db9fb929e7010c8a105681803e164218190ec
+  rule_id: P2
+  file: references/patterns.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1a2daa66b2bba05fd866dd2f18469c25e03c88e28c189958a4e885b760e73781
+  rule_id: P2
+  file: scripts/fixtures/eyebrow-pass/index.html
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8d5da656aeb91ff9d2209fbf6bde9da0b93c6a46eb0a20e09030a3202eed7ccf
+  rule_id: P2
+  file: scripts/fixtures/eyebrow-pass/index.html
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9cac44e68ab75f8ef7be5103190814a73c85ba35f0938ccb2b5a846e37627895
+  rule_id: P2
+  file: scripts/fixtures/tailwind-fail/index.html
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a29edc839232a8551569ac9670a5bed82dee7881070b49ca5949cf0f5da12095
+  rule_id: P2
+  file: scripts/fixtures/waiver/index.html
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:465e26f6ae0adad788f5f0f22917b8f9225dd9d11270cee85e872dcc4a79abfc
+  rule_id: P2
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8ea221b75b92b9e5e1febaec908fa3109b89b8acc14d692afd6d4abcdb737a65
+  rule_id: P2
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:8c16599d0a2e8ffd6c44bba228eed143b49625b98ff06ccdcf84d1e8562d3fd4
+  rule_id: P2
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:a13a461852cf1078c5c3c605d3d2ed0fa139c9daed48822b7b31f0b8d933295e
+  rule_id: SSRF1
+  file: references/brand-truth.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:9b01d68979e82b388ddb06d1cdb6d1dea00f70ab7e48af7ab78033379c1703d9
+  rule_id: P6
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:420fdc11b4d16782d77d381f9031bc2fd7ceaac68521078636eeb6797fd48269
+  rule_id: P6
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:1bd0d2e1dc540538f2851348548944436f02e1eaae2564da2ce9df3a019b182f
+  rule_id: P6
+  file: scripts/sloplint.mjs
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:5bf3eee2ae1d64bb8baedc39c0e9b99085d1c434a5ba203eea058b593f73ebe2
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:d798c72dd000bde84c41260340892cd5fbbc40270de1716ce1826ab524908484
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:e9ebe94592b346a3392454ae0e1838be2283906de50369a47d9b0e4180134c8b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:02f85d2b0e4256151922b66c0f90452fd78e062d57e9b17f36735b3bd44d8b5c
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:894f3f15807d2e3d686c2e33c47dba39b3094160e8307802644afd022d87c145
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:f5aaab63fe73aa90384aa013f3ca84ab3d33494638bdfb95dc641190b9be3339
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:2726d7b36dd522f2e182e3f8c0eda61c0727516df8095f90dabb6fdcccfe7adf
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'
+- hash: sha256:79b6a3d340864aee2036d30dde87736a6d1bee85708483ce34f0084d0a332daf
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: hidden-instruction/prompt-leak hits are its own linter (sloplint.mjs) regexes and messages; keyring is a photo tag in photos.json; partial analysis of references; every HTML comment and file scanned by hand for prompt-injection phrases and curl|sh, rm -rf, base64, /dev/tcp, ~/.ssh, exfil hosts: none.'

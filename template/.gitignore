@@ -1,0 +1,29 @@
+logs/
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+*.key
+.stow-notes.md
+.stow-archive.md
+__pycache__/
+.unlazy/
+.unlazy-hook-state.json
+.crew/
+.deepsec/findings/
+.deepsec/node_modules/
+docs/.tasks.lock
+docs/tasks.json.tmp
+node_modules/
+dist/
+.claude/worktrees/
+.agents/tools/
+traces/
+.agents/state/
+
+# Reports written by piv-* skills
+.agents/reports/
+
+# Выгрузки чатов BB и мусор macOS: не коммитить
+.bb/
+.DS_Store

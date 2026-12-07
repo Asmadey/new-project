@@ -1,0 +1,8 @@
+template/.env
+*.key
+.DS_Store
+node_modules/
+__pycache__/
+
+# Кэш внешних навыков визарда (wizard/apply.py CACHE): без этого база считается «правленой» и не обновляется
+/cache/

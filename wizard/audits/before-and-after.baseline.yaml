@@ -1,0 +1,72 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fa2a255ffbfae15fa709acf58d355aca10229fe049667a557ab611dddf499dac
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'
+- hash: sha256:4168cdb06f7acbda7151b376087787498ca23f2fba56da61cdc495d47f7bf455
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'
+- hash: sha256:c976f76af261ef5ca07801dad9095c8a9841584a42b1a6f67dca85a228e311d2
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'
+- hash: sha256:699c6d9b7e9bdb192e6081e9aa488c62d2b0cac0febed82241401c9a59959690
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'
+- hash: sha256:d4c1e443bd631e860193cc4929e799e882b7fef52a88d7f79845a6ea93a10da0
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'
+- hash: sha256:7b133da407fdb6cecf11e586fe29cdef3831f5af81d1314cab5b6d5001f8c5bd
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-11-29: six HIGH analysis-evasion findings are the scanner not
+    fully parsing scripts/format.mjs (partial). Read in full: node:fs/path/util only,
+    reads the given media paths (refuses paths outside the working directory and with
+    whitespace) and an optional --body-file, writes Markdown to stdout, accepts only
+    https://github.com/user-attachments/assets/ URLs for video tables; no network,
+    no child_process, no eval, no env. SKILL.md drives agent-browser for captures
+    and gh pr edit/comment --attach to publish, and warns not to publish captures
+    with OIDC tokens or bypass secrets.'

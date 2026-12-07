@@ -1,0 +1,13 @@
+{
+  "_what_this_is": "Copy to defects.json and fill in. Real source, behaviour-breaking edits, one per invariant that matters.",
+  "gate": "python harness/ci.py --quick",
+  "defects": [
+    {
+      "id": "limit-raised",
+      "file": "src/limits.py",
+      "find": "DAILY_LIMIT = 25",
+      "replace": "DAILY_LIMIT = 100",
+      "why": "the invariant is a specific number, not 'there is a limit'"
+    }
+  ]
+}

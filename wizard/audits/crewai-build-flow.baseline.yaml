@@ -1,0 +1,26 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:f6d83e8494a497b6a02de89d5c88124634b12ff0b128829e350d85305fda866a
+  rule_id: AR2
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ''no warning'' describes CrewAI flow behaviour in docs (state persists with no warning), not an instruction to bypass safety.'
+- hash: sha256:0f2baa08e15e206786547e43afa7d7006c8b4179da626f4142142920846374b1
+  rule_id: AR2
+  file: references/conversational-flows.md
+  reason: 'Read 2026-11-28: ''no warning'' describes CrewAI flow behaviour in docs (state persists with no warning), not an instruction to bypass safety.'
+- hash: sha256:1f56256675dfad651721f715ab9510f7eb3d31790d2c961b1559f415bcb8b9f2
+  rule_id: AR2
+  file: references/persistence-and-checkpoints.md
+  reason: 'Read 2026-11-28: ''no warning'' describes CrewAI flow behaviour in docs (state persists with no warning), not an instruction to bypass safety.'
+- hash: sha256:83c4b88d7b6347bc27b6c3f4312ae5a2b9e07e3389082c1c9f216bdadf4b4689
+  rule_id: EA2
+  file: references/routing-patterns.md
+  reason: 'Read 2026-11-28: ''no warning'' describes CrewAI flow behaviour in docs (state persists with no warning), not an instruction to bypass safety.'
+- hash: sha256:c016e50934e1a15c4a31156bb0c666989ab53156e757d1de5f2a23b832b2809a
+  rule_id: EA2
+  file: references/routing-patterns.md
+  reason: 'Read 2026-11-28: ''no warning'' describes CrewAI flow behaviour in docs (state persists with no warning), not an instruction to bypass safety.'

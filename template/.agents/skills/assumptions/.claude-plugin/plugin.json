@@ -1,0 +1,6 @@
+{
+  "name": "assumptions",
+  "version": "0.1.0",
+  "description": "Claude records each assumption it makes while working; a small button above the prompt opens a side panel to mark them right or wrong, add corrections and send the verdicts back",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,366 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:4cc47e5dafd9f7c07e6725b8a95216aed4b7855b6b929197465f728e8ccb53e9
+  rule_id: AST3
+  file: scripts/generate_palette.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:2144cd1fb190bbc84a4f7888b94230886c4114713468a0434971e8f643d081fe
+  rule_id: TT2
+  file: scripts/fetch_photos.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:7bb579f3767c0412797b41c08648d5a59257b7ee5591f6c8d1a4ea814cf1db52
+  rule_id: TT2
+  file: scripts/fetch_photos.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:f1cbe5673ff4eb60f7628d4119c27b663cad11957117663b30a334d63a104a25
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:132078a26c2f3ed6d07e70a04fce10570e3c84c63f89bc035a98d7eacd7561c0
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:b677a85d2ed26426b44c5e038971b733d97ba70d0fe7643628ffc20fdf0d45eb
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:445656a84a406db73ad645e2d289a771b4c750ba4f17490dd8be2346c7fd2cca
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:5194017a25f2973a35cef05582ba725df41dd57908999a33718f5136b65137d1
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:3f24baa094305823bb989ebe6adf9a4e1cf0444d9ff046e66c7b3f8090d478e4
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:4bcf8b2e019adc0f33f5d981962c7716445b1f54dd9e8c774a21faa2cfec0c07
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:cd8cfed22d4f1c76c8826c491aca0cc179589185c0d51c7767377988e8ff4d47
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:680e277b457efb557b5c6ebadbf0cab4db537afbce75ecde0579fbb961750e65
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:7abea253c21abc0327eeaeb8ae1590f40532cb88396124b938aab45453a8479e
+  rule_id: RP1
+  file: references/component-sourcing.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:cb701deb0869b931a77018528ccad304f76ebe35c29e136dc529b9d280ff247c
+  rule_id: RP1
+  file: references/library-selection.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:88dd61f9a9653a712d1650e307d3658b09ebc9b721f04c2b696eedf9b4f23c1b
+  rule_id: RP1
+  file: references/tech-stack-guides.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:542cb282b9aa38b48851bd32aa6871cbd4091368560d51ff8477b8d5a3441b5d
+  rule_id: RP1
+  file: references/tech-stack-guides.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:11aa4b0d66b55df7aee33204c518e6cb4123e535be8126811d205c8c1c7aaf2c
+  rule_id: E1
+  file: scripts/fetch_photos.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:7fcbf3ebb0ad9852398e6c3efc49ec3e5756f60ef532702bf0c7f782f903c4a5
+  rule_id: E1
+  file: scripts/test_security.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:d4fcb03af55f28c7db12e91adc442ea1051a51ecf0ac97d8335161076e9aab6f
+  rule_id: E1
+  file: scripts/test_security.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:a297cf9aee565a08d393021353ea60f2cf7c96977d23f7198b073a11bbfaab5f
+  rule_id: E1
+  file: scripts/test_security.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:4535737973c49095303170cee3bd4ccc2a19e4a6900ac8d54bf4605636fab9b8
+  rule_id: EA2
+  file: references/reference-intelligence.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:95360a5c831149eb5f6f616a15338ae96d5898d172fd100d15c40f898c55f9df
+  rule_id: EA2
+  file: references/style-lock-format.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:7bb871edf95f51fe8d37c8507a1819b2e7e4f57702eeb2ce14ee9d9fcc0e3d78
+  rule_id: EA2
+  file: references/style-tokens.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:145edd6c7da6942392d198a089a3f154038c100b15c9d34ab9afbf0f54c86c96
+  rule_id: EA2
+  file: references/verbs/study.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:a79ea7fbaa66b290be6cb36d9423612449be519e7fc87e0bdec56953d64d0518
+  rule_id: MP3
+  file: references/prototype-variants.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:c052baa41db3ebf24c446a376e3cfbdc5633e356c54cbc683b6084bb39824c10
+  rule_id: PE2
+  file: ideagram/scripts/export_png.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:b395ab6789471d5181ee79b8419a16787f967f9e4b4261ecf18f8e3323ed332e
+  rule_id: PE2
+  file: scripts/export_favicons.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:94a9156101e0d6d042d98eb969d1c178ec9bbd557ffab4f23f0fcc629bf28180
+  rule_id: PE3
+  file: scripts/test_security.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:a51b1c0cfb003b5c723accd3795075673f0a359cc428d18711e87b410edfdd5b
+  rule_id: PE3
+  file: scripts/test_security.py
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:97aabd0a67c41a86d851cc570872659b5fbf27fee43415d580e90bae0d8e34a9
+  rule_id: RA2
+  file: ideagram/README.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:66cec4a059b23051f1710fe1d458162b978c6c8091c24109de26d5d0bdc4caca
+  rule_id: RA2
+  file: references/taste-memory.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:40d1f547416d6dec46cf962fb78dda676efbd8602a5ef4a132a7755cf0ed7d99
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:15b050aca056240cbdca62b083fb26448d208163aede788cd7df8bfa48090e97
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:5946c5d741ab5a852d6d27da2a79f9161241f7a0e53da8f33a139eb75e500ff1
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:0098fb9e8d925d8ba33bfea5a7b06dd37bc0da4d8b4b1f82a7a0ab1845dda31e
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:4b4c1a49c83e97d6177c7bea027c41a44edf753de0b28fcc9125b1120328ea06
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:19c222827824e77e97980a9d9d365ce665b3796e1a48f3496e79f093010f1ad8
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:cea6935fd616ebce509810bba8e8933803d7e01050f146078500871b06c9c6dc
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:2461d0de78294e39ec0f3b3ce4cf307fd44e28cf309657f5f0eaffe85718c258
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'
+- hash: sha256:c1669ef91fc625b26a0d206334792a0cebe8dad9e5b6775a2d91a4dd6b0dc4d7
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving tastemaker to a wizard fetch at upstream b2f191f6612c
+    (the vendored copy was byte-identical to it apart from two upstream files; that
+    copy was approved by the owner 2026-10-12 with its own baseline). New HIGH: scripts/test_security.py:43-44
+    are the URL-guard test cases that must be BLOCKED (file:///etc/passwd, /etc/shadow);
+    the test reads nothing. Earlier HIGH/MEDIUM: Openverse/Iconify asset fetches documented
+    in SKILL.md, reviewed then.'

@@ -1,0 +1,30 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:c63c85d299b685953100bc53db7021522e0e453d51e3a7057f2743aee35cbc01
+  rule_id: AST10
+  file: scripts/validate_skill.py
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'
+- hash: sha256:fc28558c1f615d272fbdd850dcde905d4b27f878be6185eedde88d1728569c24
+  rule_id: LP3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'
+- hash: sha256:e3efb5a4f48e6a500c06312fda4aa8aa607d7a14216cb666ff8ee784fe7b8ccf
+  rule_id: RP1
+  file: README.md
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'
+- hash: sha256:76cfa8847927c3be95127909b58c07e303756a6123bcb4d283663a76825d616d
+  rule_id: RP1
+  file: README.md
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'
+- hash: sha256:5ad3f409278e814c5e94942176e23a9dd41b5d71352c5fcc865ee4b0c6cd526f
+  rule_id: EA2
+  file: examples/ab-comparisons.md
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'
+- hash: sha256:6c2faf22ee301c953acc9c03f8baaa1fb80624f72f82a9ba35ff0609a22e2cb2
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: the credentials.json line is in a list of files the skill must NOT read.'

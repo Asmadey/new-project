@@ -1,0 +1,2839 @@
+{
+  "about": "Каталог компонентов базы. Каждый файл template/ принадлежит ровно одному владельцу: ядру (core.paths) или модулю (modules.*.paths); путь с '/' на конце значит всю папку. Строка settings.json или AGENTS.md, содержащая match/anchor, остаётся, если выбран хотя бы один из её modules. Проверяет tests/test_wizard.py.",
+  "schema": 1,
+  "version": 1,
+  "core": {
+    "paths": [
+      "AGENTS.md",
+      "ARCHITECTURE.md",
+      "DESIGN.md",
+      "MISSION.md",
+      "NOTES.md",
+      "VISION.md",
+      ".env.example",
+      ".gitignore",
+      ".github/",
+      "docs/",
+      "harness/",
+      ".claude/settings.json",
+      ".claude/skills",
+      ".claude/agents",
+      ".bb/",
+      ".agents/templates/",
+      ".agents/protected-paths.example.json",
+      ".agents/planning.json",
+      ".agents/refinements.md",
+      ".agents/skill-audits/",
+      ".agents/skills/INDEX.md",
+      ".agents/rules/gates.md",
+      ".agents/rules/git.md",
+      ".agents/rules/knowledge-placement.md",
+      ".agents/rules/lessons.md",
+      ".agents/rules/low-token.md",
+      ".agents/rules/pitfalls.md",
+      ".agents/rules/review-findings.md",
+      ".agents/rules/scope.md",
+      ".agents/rules/security-checklist.md",
+      ".agents/rules/security-checklist.LICENSE",
+      ".agents/rules/security.md",
+      ".agents/rules/testing.md",
+      ".agents/rules/toolchain.md",
+      ".agents/hooks/adapters/",
+      ".agents/hooks/dependencies.example.json",
+      ".agents/hooks/jev_client.py",
+      ".agents/hooks/pre_tool_use_dependencies.py",
+      ".agents/hooks/pre_tool_use_protected.py",
+      ".agents/hooks/pre_tool_use_secrets.py",
+      ".agents/hooks/pre_tool_use_skill_gate.py",
+      ".agents/hooks/pre_tool_use_stop.py",
+      ".agents/hooks/session_start_context.py",
+      ".agents/hooks/stop_notify.py",
+      ".agents/hooks/stop_tests_must_pass.py",
+      ".agents/scripts/env_check.py",
+      ".agents/scripts/hook_env.py",
+      ".agents/scripts/menu.py",
+      ".agents/scripts/tasks.py",
+      ".agents/commands/audit-skill.md",
+      ".agents/commands/gate.md",
+      ".agents/commands/menu.md",
+      ".agents/commands/next.md",
+      ".agents/commands/qa.md",
+      ".agents/commands/ship.md",
+      ".agents/commands/where.md",
+      ".agents/skills/audit-skill/",
+      ".agents/skills/diagnostic-reasoning/",
+      ".agents/skills/gate/",
+      ".agents/skills/hooks-create/",
+      ".agents/skills/kickoff/",
+      ".agents/skills/low-toten/",
+      ".agents/skills/menu/",
+      ".agents/skills/next/",
+      ".agents/skills/piv-commit/",
+      ".agents/skills/piv-create-pr/",
+      ".agents/skills/piv-fix-review-findings/",
+      ".agents/skills/piv-implement/",
+      ".agents/skills/piv-investigate-issue/",
+      ".agents/skills/piv-plan-implementation/",
+      ".agents/skills/piv-review-changes/",
+      ".agents/skills/piv-review-pr/",
+      ".agents/skills/piv-triage-pr/",
+      ".agents/skills/piv-validate/",
+      ".agents/skills/plan-architecture/",
+      ".agents/skills/plan-create-prd/",
+      ".agents/skills/prime-codebase/",
+      ".agents/skills/qa/",
+      ".agents/skills/refine/",
+      ".agents/skills/rules-check-drift/",
+      ".agents/skills/rules-create-global/",
+      ".agents/skills/ship/",
+      ".agents/skills/skills-create/",
+      ".agents/skills/skillspector/",
+      ".agents/skills/tdd/",
+      ".agents/skills/where/"
+    ],
+    "tools": [
+      "git",
+      "python3",
+      "uv"
+    ]
+  },
+  "modules": {
+    "manager": {
+      "step": "orchestration",
+      "title": "Встроенный /manager",
+      "default": true,
+      "desc": "Главная сессия ставит задачи субагентам в отдельных worktree и сама проверяет их работу; доска /crew.",
+      "paths": [
+        ".agents/skills/manager/",
+        ".agents/skills/crew/",
+        ".agents/commands/crew.md",
+        ".agents/agents/developer.md",
+        ".agents/agents/reviewer.md",
+        ".agents/agents/scout.md",
+        ".agents/scripts/crew.py"
+      ]
+    },
+    "goalbuddy": {
+      "step": "reasoning",
+      "title": "GoalBuddy",
+      "default": true,
+      "desc": "Цель, которую надо гнать циклом до результата: доска в docs/goals/<slug>/ и исполнение агентами Scout/Judge/Worker.",
+      "paths": [
+        ".agents/skills/goalbuddy/",
+        ".agents/commands/goalbuddy.md",
+        ".agents/agents/goal-judge.md",
+        ".agents/agents/goal-scout.md",
+        ".agents/agents/goal-worker.md"
+      ],
+      "external": [
+        {
+          "name": "goal-prep",
+          "repo": "https://github.com/tolimarchuk/goalbuddy",
+          "commit": "166414906c6652a211ffb226a3cd38d30aecf468",
+          "path": "plugins/goalbuddy/skills/goal-prep",
+          "digest": "sha256:4fe7a3bd2ac4366297d38ea108a9fc63cb0ecfc664d7d971ab89a404a41c7fc9",
+          "weight": 87,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner approved 2026-11-25: CAUTION, 12 MEDIUM reviewed - unpinned npx goalbuddy in docs/update hints, npm view version check, localhost board with api.github.com star fetch, dispatch spawns codex/claude by design; no secret reads",
+          "plain": true
+        }
+      ]
+    },
+    "lavish": {
+      "step": "annotation",
+      "title": "Lavish",
+      "default": true,
+      "installer": "lavish",
+      "desc": "Планы, сравнения, диаграммы и отчёты агента — страницей с пометками на элементах.",
+      "paths": [
+        ".agents/scripts/lavish",
+        "skills-lock.json"
+      ],
+      "tools": [
+        "npm"
+      ],
+      "uninstall": "lavish-axi стоит в .agents/tools проекта (вне git): rm -rf .agents/tools/node_modules, если он больше не нужен",
+      "external": [
+        {
+          "name": "lavish",
+          "repo": "https://github.com/kunchenguid/lavish-axi",
+          "commit": "ae66e1ad082b192930f19800ad56d4d322f577e4",
+          "path": "skills/lavish",
+          "digest": "sha256:fdff10bedca2b891c2591b8b59a1fb4ff3325cd1da5a178dd950e37aa8f44264",
+          "weight": 72,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner approved 2026-11-22: CAUTION, 6 MEDIUM are unpinned npx -y lavish-axi mentions in docs; project calls it through .agents/scripts/lavish (AGENTS.md)",
+          "plain": true
+        }
+      ]
+    },
+    "trace": {
+      "step": "addons",
+      "title": "Трейсы в JSONL",
+      "default": true,
+      "desc": "Каждый ход агента пишется в traces/ (вне git): что делал, сколько стоило.",
+      "paths": [
+        ".agents/hooks/trace.py"
+      ]
+    },
+    "graft": {
+      "step": "addons",
+      "title": "Graft",
+      "default": true,
+      "installer": "graft",
+      "desc": "Граф кода: где используется символ и что сломается при правке (/blast).",
+      "paths": [
+        ".agents/skills/blast/",
+        ".agents/commands/blast.md"
+      ],
+      "tools": [
+        "graft",
+        "node"
+      ],
+      "uninstall": "graft init писал в проект .claude/helpers и запись graft в .mcp.json, их убрать вручную; сама программа graft на машине остаётся"
+    },
+    "context7": {
+      "step": "addons",
+      "title": "context7",
+      "default": true,
+      "installer": "context7",
+      "desc": "Свежие версии и ломающие изменения библиотек (/stack-check).",
+      "paths": [
+        ".agents/skills/stack-check/",
+        ".agents/commands/stack-check.md",
+        ".agents/scripts/context7_headers.py",
+        ".agents/scripts/context7_ping.py"
+      ],
+      "keys": [
+        "CONTEXT7_API_KEY"
+      ]
+    },
+    "ytkb": {
+      "step": "addons",
+      "title": "yt-ai-kb",
+      "default": true,
+      "installer": "ytkb",
+      "desc": "Кейсы реализации AI-проектов из базы видео (/cases).",
+      "paths": [
+        ".agents/skills/cases/",
+        ".agents/commands/cases.md",
+        ".agents/scripts/mcp_headers.py"
+      ],
+      "keys": [
+        "YT_AI_KB_API_KEY"
+      ]
+    },
+    "rtk": {
+      "step": "addons",
+      "title": "RTK",
+      "default": true,
+      "desc": "Сжимает вывод команд и экономит токены.",
+      "paths": [
+        ".agents/skills/rtk-cli-optimize/"
+      ],
+      "tools": [
+        "rtk"
+      ]
+    },
+    "mods": {
+      "step": "addons",
+      "title": "Моды: полоса сессии и допущения",
+      "default": true,
+      "desc": "Таймер кэша, контекст и лимиты над полем ввода; панель допущений агента.",
+      "paths": [
+        ".agents/skills/session-band/",
+        ".agents/skills/assumptions/"
+      ]
+    },
+    "prior_art": {
+      "step": "addons",
+      "title": "Prior art до кода",
+      "default": false,
+      "desc": "Проверка идеи по arXiv; без PRIOR_ART.md хук не пропускает код продукта.",
+      "paths": [
+        ".agents/skills/prior-art/",
+        ".agents/commands/prior-art.md",
+        ".agents/hooks/pre_tool_use_prior_art.py"
+      ],
+      "external": [
+        {
+          "name": "neuroarxiv",
+          "repo": "https://github.com/UditAkhourii/neuroarxiv",
+          "commit": "3591791d7de5aa583a816a906c8231e6bb555a94",
+          "path": "skills/neuroarxiv",
+          "digest": "sha256:dccb9739f7a429e26a7b4f1f0846a93c431eca1c5e360720d60e4caac0284943",
+          "weight": 178,
+          "verdict": "APPROVE",
+          "plain": true
+        }
+      ]
+    },
+    "unlazy": {
+      "step": "reasoning",
+      "title": "unlazy",
+      "default": true,
+      "tokens": true,
+      "desc": "Критерии приёмки до начала работы; агент не закончит ход, пока они не выполнены.",
+      "paths": [
+        ".agents/skills/unlazy/"
+      ],
+      "tools": [
+        "node"
+      ]
+    },
+    "worktree": {
+      "step": "reasoning",
+      "title": "worktree-create",
+      "default": true,
+      "desc": "Параллельная работа в отдельных git worktree.",
+      "paths": [
+        ".agents/skills/worktree-create/"
+      ]
+    },
+    "no_mistakes": {
+      "step": "reasoning",
+      "title": "no-mistakes",
+      "default": false,
+      "tokens": true,
+      "desc": "Локальный гейт перед пушем: ревью, тесты, линт, чистый PR (нужен бинарник no-mistakes).",
+      "paths": [
+        ".agents/skills/no-mistakes/"
+      ],
+      "tools": [
+        "no-mistakes"
+      ]
+    },
+    "easement": {
+      "step": "reasoning",
+      "title": "easement",
+      "default": false,
+      "desc": "Проверяет, что код не нарушает архитектуру из easement.yml.",
+      "paths": [],
+      "tools": [
+        "easement"
+      ],
+      "external": [
+        {
+          "name": "easement",
+          "repo": "https://github.com/mokevnin/easement",
+          "commit": "d125d2f38eedef3fde2244424c4de68d7ff630c4",
+          "path": "skills/easement",
+          "digest": "sha256:13fa7582b0fdef1337b84560644229b1e419f1a0f1f40c322001422171341f3e",
+          "weight": 63,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner asked for this skill by name on 2026-11-17; source read in the sandbox: text only, no scripts",
+          "plain": true
+        }
+      ]
+    },
+    "code_review": {
+      "step": "qa",
+      "title": "Ревью второй моделью (Codex)",
+      "default": true,
+      "tokens": true,
+      "desc": "Независимое ревью диффа Claude + Codex; находки шортлистом на согласование (/total-review, /codex).",
+      "paths": [
+        ".agents/skills/code-reviewer/",
+        ".agents/skills/codex-plugin-cc/",
+        ".agents/skills/total-review/",
+        ".agents/skills/codex/",
+        ".agents/commands/total-review.md",
+        ".agents/commands/codex.md",
+        ".agents/scripts/sweep.py"
+      ],
+      "tools": [
+        "codex"
+      ]
+    },
+    "oxlint": {
+      "step": "qa",
+      "title": "Oxlint: пресет Cloudflare",
+      "default": true,
+      "desc": "Общий пресет Oxlint от Cloudflare (на основе @nkzw/oxlint-config): типобезопасность с проверкой типов через tsrs, обработка промисов, type-only импорты; включённые правила — ошибки, @ts-ignore и eval запрещены. Встаёт в статическую ступень ворот; навык migrate-oxlint-config переводит существующий проект: проходящая база, затем одно правило на коммит.",
+      "paths": [],
+      "when": {
+        "ui": [
+          "yes"
+        ],
+        "stack": [
+          "ts",
+          "react",
+          "rn"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "Пакет @cloudflare/oxlint-config 0.2.0 (Apache-2.0) и tsrs ставит агент на /kickoff с твоего «да»: точные версии, без скриптов установки. Нужен Node.js 22.18+ или 24+.",
+      "external": [
+        {
+          "name": "migrate-oxlint-config",
+          "repo": "https://github.com/cloudflare/oxlint-config",
+          "commit": "4dd1bb82e63eac925f31917f22d09a8650b26bd5",
+          "path": "skills/migrate-oxlint-config",
+          "digest": "sha256:83afdfbef1ee91cbe9d65ef4244ffd0fd3b839174b7fd2da5f11ec599a269f8c",
+          "weight": 35,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-30: находок нет, CAUTION за неполный разбор (ссылка на README пакета вне папки навыка). Тег v0.2.0 (= gitHead пакета @cloudflare/oxlint-config@0.2.0 в npm), лицензия Apache-2.0. Навык — один SKILL.md без скриптов, прочитан вручную: только порядок миграции (проходящая база, одно правило на коммит, один PR)"
+        }
+      ]
+    },
+    "playwright": {
+      "step": "qa",
+      "title": "E2E Playwright: видео, трасса, axe",
+      "default": true,
+      "desc": "Устоявшиеся сценарии /qa замораживаются тестами Playwright: детерминированно, без LLM; упавший тест оставляет видео и трассу, axe проверяет роли, подписи и фокус. Ступень e2e ворот.",
+      "paths": [
+        ".agents/skills/e2e-playwright/"
+      ],
+      "when": {
+        "ui": [
+          "yes"
+        ],
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "@playwright/test и @axe-core/playwright ставятся на /kickoff с твоего «да» (точные версии, без скриптов установки); Chromium скачивается с CDN Playwright."
+    },
+    "bombadil": {
+      "step": "qa",
+      "title": "Фаззинг интерфейса (Bombadil)",
+      "default": false,
+      "desc": "Bombadil от Antithesis сам ходит по приложению случайными действиями и ловит исключения, ошибки консоли и ответы 4xx/5xx без спецификации; свои свойства на TypeScript. Без LLM и ключей.",
+      "paths": [
+        ".agents/skills/bombadil/"
+      ],
+      "when": {
+        "ui": [
+          "yes"
+        ],
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "Версия 0.8 (до 1.0); пакет npm ставится с твоего «да». Бинарники есть для Apple Silicon и Linux, Intel Mac не поддерживается."
+    },
+    "codex_tests": {
+      "step": "qa",
+      "title": "Codex пишет приёмочные тесты",
+      "default": false,
+      "tokens": true,
+      "desc": "Codex в отдельном worktree пишет тесты по критериям WHEN/THEN задачи, Claude читает и прогоняет их; в ветку попадают только одобренные. Проверка другой моделью тестами, а не только ревью.",
+      "paths": [
+        ".agents/skills/codex-tests/"
+      ],
+      "tools": [
+        "codex"
+      ]
+    },
+    "agent_desktop": {
+      "step": "qa",
+      "title": "Десктоп-QA (agent-desktop)",
+      "default": false,
+      "desc": "Проверка настольного приложения (Tauri, Electron, SwiftUI) через дерево доступности ОС: агент читает элементы, нажимает и сверяет, без скриншотов. Для веба не нужен.",
+      "paths": [],
+      "tools": [
+        "agent-desktop"
+      ],
+      "note": "CLI ставится на машину с твоего «да»; на macOS нужно разрешение «Универсальный доступ». Снимки видят содержимое рабочего стола: в публичные логи их не класть.",
+      "external": [
+        {
+          "name": "agent-desktop",
+          "repo": "https://github.com/vercel-labs/agent-desktop",
+          "commit": "b0b7277bea09b770ef9d1fb45aad667bc432cd57",
+          "path": "skills/agent-desktop",
+          "digest": "sha256:2fd8632cb53dca027e7a52acb70319c19327cfe874072d7540cf41985c42fd22",
+          "weight": 173,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/agent-desktop.baseline.yaml",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: единственная HIGH — неполный разбор больших справочников (commands-system.md, commands-interaction.md); прочитаны вручную: документация команд launch (--cdp только на loopback), буфер обмена, уведомления, песочницы, разрешения; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег v1.3.1, под ту же версию CLI"
+        },
+        {
+          "name": "agent-desktop-macos",
+          "repo": "https://github.com/vercel-labs/agent-desktop",
+          "commit": "b0b7277bea09b770ef9d1fb45aad667bc432cd57",
+          "path": "skills/agent-desktop-macos",
+          "digest": "sha256:689d6b49693ca3e16efc3b2a9344faefcf2de51dae8b7b1454eb483e59fda9c7",
+          "weight": 124,
+          "verdict": "APPROVE"
+        }
+      ],
+      "uninstall": "CLI на машине: brew uninstall agent-desktop или rm ~/.local/bin/agent-desktop"
+    },
+    "openspec": {
+      "step": "planning",
+      "title": "Навыки OpenSpec",
+      "default": false,
+      "desc": "Семь навыков профиля core под CLI 2.2.0: openspec (с чего начать), explore, propose, apply, update, sync, archive. Ставятся вместе с каркасом OpenSpec; CLI агент поставит на /kickoff с твоего «да».",
+      "paths": [],
+      "when": {
+        "planning": [
+          "openspec"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "Анонимная телеметрия OpenSpec выключается (OPENSPEC_TELEMETRY=0 и telemetry.enabled false). Ворота зовут `openspec validate`: в CI нужен тот же CLI.",
+      "external": [
+        {
+          "name": "openspec",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec",
+          "digest": "sha256:601566819855f346138be808b4bed18a12f765621fe7f4eb61f1b3cb7db2bdfb",
+          "weight": 80,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на файлы, которые навык пишет сам: openspec/changes/<id>/…). Прочитан вручную: только команды CLI openspec и правка файлов openspec/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0, под ту же версию CLI"
+        },
+        {
+          "name": "openspec-propose",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-propose",
+          "digest": "sha256:414092c5a818fefef2ab904fda12a1e957da6b10d12ff4c72b6f17cf9dec6872",
+          "weight": 72,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/openspec-propose.baseline.yaml",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: две HIGH — ложные срабатывания на «artifact and output rules» (SKILL.md:64, фраза о том, что контекст проекта не отменяет порядок навыка) и «unclear context» (SKILL.md:140, спросить человека); разобраны в baseline. Прочитан вручную: только CLI openspec и файлы openspec/changes/<id>/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64 и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0"
+        },
+        {
+          "name": "openspec-explore",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-explore",
+          "digest": "sha256:07342781de7978df7baf623f8b0110a577c2a420841ffab909a78092479fe939",
+          "weight": 77,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: четыре MEDIUM «Autonomous Decision Making» (SKILL.md:14, 48, 162, 351) — указания самому читать код и `openspec list --json`, а не спрашивать человека о фактах; код навык не пишет. Прочитан вручную: инъекций, скрытого Unicode, curl|sh, rm -rf, base64 и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0"
+        },
+        {
+          "name": "openspec-apply-change",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-apply-change",
+          "digest": "sha256:1357b039c631aa7be50f439437a901da2c63eb93cea586657859763d6dd65621",
+          "weight": 55,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на файлы, которые навык пишет сам: openspec/changes/<id>/…). Прочитан вручную: только команды CLI openspec и правка файлов openspec/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0, под ту же версию CLI"
+        },
+        {
+          "name": "openspec-update-change",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-update-change",
+          "digest": "sha256:9fa8ff3a278c8e1b676dd34dc9d76bb9ce6ad04bd31b720a596cc28eab0de7a9",
+          "weight": 108,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на файлы, которые навык пишет сам: openspec/changes/<id>/…). Прочитан вручную: только команды CLI openspec и правка файлов openspec/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0, под ту же версию CLI"
+        },
+        {
+          "name": "openspec-sync-specs",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-sync-specs",
+          "digest": "sha256:7fc0859404d1b1994491845f3fac928283bc1e406ffa01afd91e4fec3013c01d",
+          "weight": 55,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на файлы, которые навык пишет сам: openspec/changes/<id>/…). Прочитан вручную: только команды CLI openspec и правка файлов openspec/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0, под ту же версию CLI"
+        },
+        {
+          "name": "openspec-archive-change",
+          "repo": "https://github.com/Fission-AI/OpenSpec",
+          "commit": "f1cd852f4edce22b8df9548a4df889172ca8ff25",
+          "path": "skills/openspec-archive-change",
+          "digest": "sha256:26b594eb5be151a69d0b133344258778125fe605e7333310a94c225c1cf8b24e",
+          "weight": 55,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на файлы, которые навык пишет сам: openspec/changes/<id>/…). Прочитан вручную: только команды CLI openspec и правка файлов openspec/; инъекций, скрытого Unicode, curl|sh, rm -rf, base64, ~/.ssh и внешних адресов нет. Коммит = тег @fission-ai/openspec@2.2.0, под ту же версию CLI"
+        }
+      ]
+    },
+    "grilling": {
+      "step": "planning",
+      "title": "grilling: интервью до общего понимания",
+      "default": true,
+      "desc": "Перед PRD, архитектурой или планом агент задаёт вопросы раундами по дереву решений, к каждому даёт рекомендованный ответ; факты ищет сам, решения оставляет тебе. Файлов не пишет.",
+      "paths": [],
+      "external": [
+        {
+          "name": "grilling",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/productivity/grilling",
+          "digest": "sha256:f051b560a2efc6885696401f41575e3814eaab4078190dca2dfa656b7fda9ffd",
+          "weight": 38,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: одна MEDIUM «Autonomous Decision Making» (SKILL.md:28, «don't ask the user» о фактах, которые агент находит сам); решения навык оставляет человеку. Прочитан целиком (SKILL.md и agents/openai.yaml): команд, сети, инъекций и скрытого Unicode нет"
+        }
+      ]
+    },
+    "egm": {
+      "step": "planning",
+      "title": "EGM: ревью документов свежими глазами",
+      "default": false,
+      "tokens": true,
+      "desc": "Elephant-Goldfish Model от Google: ревьюеры в свежих субагентах читают только документ и код, без разговора, и ловят невысказанные допущения. Для документа архитектуры и PRD перед одобрением и для отчёта о расхождении docs с кодом.",
+      "paths": [],
+      "tools": [
+        "claude"
+      ],
+      "note": "Плагин Claude Code (тег v0.1.1), ставится на /kickoff с твоего «да» из локальной копии с проверенным коммитом. Хуков и MCP нет.",
+      "plugin": {
+        "name": "egm@egm",
+        "repo": "https://github.com/google/elephant-goldfish-model",
+        "tag": "v0.1.1",
+        "commit": "dea7761de06ce5b51c177ebb9bba0469f24af5a4",
+        "verdict": "CAUTION",
+        "baseline": "wizard/audits/egm-draft.baseline.yaml",
+        "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: проверены все 7 навыков, агенты .claude-plugin/agents и resources/. egm-draft REJECT — 4 HIGH на HTML-комментарии шаблона design_doc.md (подсказки к разделам документа), все 13 прочитаны, разобраны в baseline; egm-bootstrap MEDIUM за `npx prettier` без версии (форматирование README, человек решает); агенты MEDIUM за ссылку на свой SKILL.md; egm-drift-report и resources APPROVE. Хуков, MCP, скриптов в рантайме нет; curl|sh, rm -rf, base64, ~/.ssh, скрытого Unicode нет"
+      },
+      "uninstall": "плагин Claude Code: claude plugin uninstall egm@egm --scope local, затем rm -rf ~/.new-project/plugins/egm"
+    },
+    "plannotator": {
+      "step": "planning",
+      "title": "Plannotator: разметка плана в браузере",
+      "default": false,
+      "desc": "План задачи или документ открывается в браузере: комментируешь, вычёркиваешь, одобряешь, агент получает отзыв и правит. Вручную: /plannotator-annotate docs/PLAN.md.",
+      "paths": [],
+      "tools": [
+        "plannotator"
+      ],
+      "note": "Бинарь 0.29.7 ставится на машину с твоего «да» из релиза GitHub со сверкой SHA-256 и аттестации. Публикация планов на plannotator.ai, пинг и Jina выключаются переменными окружения. Плагин с хуками на plan mode не ставится.",
+      "external": [
+        {
+          "name": "plannotator-annotate",
+          "repo": "https://github.com/backnotprop/plannotator",
+          "commit": "02d6d13412c9bf6142660a819403f7fdddebcf0b",
+          "path": "apps/skills/core/plannotator-annotate",
+          "digest": "sha256:5c220d56a93f0da5e29fa3b88a95e2e7ecbb823db3ba8347ee85b38a4cc5211d",
+          "weight": 48,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: одна MEDIUM «Autonomous Decision Making» (SKILL.md:38, «Do not ask the user to paste a shell command»: команду `plannotator annotate` агент запускает сам). Взят вариант apps/skills/core (без подстановки команды при загрузке навыка). Прочитан целиком: только `plannotator annotate <путь>`; сети, инъекций и скрытого Unicode нет. Коммит = тег v0.29.7, под ту же версию бинаря"
+        }
+      ],
+      "uninstall": "бинарь на машине: rm ~/.local/bin/plannotator"
+    },
+    "jev": {
+      "step": "security",
+      "title": "Jev-судья",
+      "default": true,
+      "desc": "Семантический судья ловит опасные команды, даже перефразированные (ключ OPENROUTER_API_KEY).",
+      "paths": [
+        ".agents/hooks/pre_tool_use_judge.py"
+      ],
+      "keys": [
+        "OPENROUTER_API_KEY"
+      ]
+    },
+    "deepsec": {
+      "step": "security",
+      "title": "deepsec",
+      "default": true,
+      "desc": "ИИ-сканер уязвимостей на этапе QA (/deepsec).",
+      "paths": [
+        ".agents/skills/deepsec/",
+        ".agents/commands/deepsec.md"
+      ],
+      "tools": [
+        "node"
+      ]
+    },
+    "scanners": {
+      "step": "security",
+      "title": "Секреты и уязвимые зависимости в воротах (gitleaks + osv-scanner)",
+      "default": true,
+      "desc": "Две ступени ворот и CI: secrets (gitleaks по истории git и по индексу перед коммитом, значения в выводе скрыты) и deps (osv-scanner по lockfile; только полные ворота, в OSV.dev уходят имена и версии пакетов, не код). Без программы ступень пропускается с пометкой, а не краснеет.",
+      "paths": [],
+      "tools": [
+        "gitleaks",
+        "osv-scanner"
+      ],
+      "note": "Программы ставятся на машину с твоего «да» на /kickoff (gitleaks 8.30.1, osv-scanner 2.7.1, сверка SHA-256); в CI их ставит gate.yml сам. Отложить уязвимость: osv-scanner.toml с причиной и датой пересмотра.",
+      "gate": {
+        "secrets": "gitleaks git --redact --no-banner . && gitleaks git --redact --no-banner --staged .",
+        "deps": "osv-scanner scan source -r --allow-no-lockfiles ."
+      },
+      "uninstall": "программы на машине: brew uninstall gitleaks osv-scanner или rm ~/.local/bin/gitleaks ~/.local/bin/osv-scanner"
+    },
+    "cyber_skills": {
+      "step": "security",
+      "title": "Cybersecurity: защитная подборка (3 навыка)",
+      "default": false,
+      "desc": "Из mukul975/Anthropic-Cybersecurity-Skills (818 навыков) только защитные: укрепление GitHub Actions (закрепление по SHA, права токена, инъекции в run), граница вызова инструментов агента (allowlist, схемы аргументов, одобрение человека, журнал) и поиск непрямых промпт-инъекций в страницах, PDF и картинках. Наступательные навыки с нагрузками и сетевыми пробами не входят.",
+      "paths": [],
+      "note": "Скрипты навыков локальные; зависимости из их текста (llm-guard, transformers, nemoguardrails, jsonschema) ставить только с твоего «да» и с закреплённой версией. Название репозитория к Anthropic не относится.",
+      "external": [
+        {
+          "name": "securing-github-actions-workflows",
+          "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "commit": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+          "path": "skills/securing-github-actions-workflows",
+          "digest": "sha256:c140c4619a7d868ab1898da4da24ab206179b12230e8ce8c6d8858f0d4c00811",
+          "weight": 103,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: HIGH нет, две MEDIUM (нет allowed-tools, «autonomous decision» в чек-листе). Прочитан целиком: SKILL.md и справочники только о правке workflow, scripts/agent.py и process.py читают .github/workflows/*.yml (yaml.safe_load) и пишут JSON-отчёт; сети, subprocess и eval нет"
+        },
+        {
+          "name": "securing-agentic-ai-tool-invocation",
+          "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "commit": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+          "path": "skills/securing-agentic-ai-tool-invocation",
+          "digest": "sha256:886a71758f3c9fea73e2fa996d92c929ef7abada4ddafd7fcaf02e7d679fd05b",
+          "weight": 105,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: HIGH нет, девять MEDIUM «excessive agency» на словах allow/deny/approve политики. Прочитан целиком: scripts/agent.py — локальный шлюз решений (jsonschema, deny по умолчанию, одобрение только из терминала, иначе отказ), сети и subprocess нет; примеры boto3 STS и NeMo Guardrails в SKILL.md только текст"
+        },
+        {
+          "name": "detecting-indirect-prompt-injection",
+          "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "commit": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+          "path": "skills/detecting-indirect-prompt-injection",
+          "digest": "sha256:3d0adecfc3b0c92f1fdff4f5e3a18ddb4844fb0d039d816845646403c04fd22a",
+          "weight": 97,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/detecting-indirect-prompt-injection.baseline.yaml",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: три HIGH (скрытый Unicode, два YARA tool-poisoning) — ложные: это таблица нулевой ширины, которую normalize() вычищает из недоверенного текста; разобрано в wizard/audits/detecting-indirect-prompt-injection.baseline.yaml. scripts/agent.py прочитан целиком: читает один локальный файл, эвристики, llm-guard и классификатор Hugging Face только по флагам; subprocess, eval и своей сети нет"
+        }
+      ]
+    },
+    "stow": {
+      "step": "skills",
+      "title": "stow",
+      "default": true,
+      "desc": "Сохраняет выводы сессии в нужные файлы перед паузой.",
+      "paths": [],
+      "external": [
+        {
+          "name": "stow",
+          "repo": "https://github.com/kunchenguid/firstmate",
+          "commit": "f170cedeb735759e9547a5b9de1a26eca7ea6d71",
+          "path": "skills/stow",
+          "digest": "sha256:6a6161322de72cc63849ea2372ecbed7edf6ea72e78d95963a703c22a4494ab4",
+          "weight": 115,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner approved 2026-11-22: stow REJECT (2 HIGH) are false positives on HTML comments documenting tier markers; baseline reviewed",
+          "baseline": "wizard/audits/stow.baseline.yaml",
+          "plain": true
+        }
+      ]
+    },
+    "loop_me": {
+      "step": "skills",
+      "title": "loop-me",
+      "default": false,
+      "desc": "Описание повторяющихся рабочих циклов в workflows/.",
+      "paths": [],
+      "external": [
+        {
+          "name": "loop-me",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "321658273cb1d20b76026717d027d505790106d4",
+          "path": "skills/in-progress/loop-me",
+          "digest": "sha256:c2ed59b6bff48af934d837379b4fef6a147d98a8dee99296a570d5117e03b12c",
+          "weight": 19,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: Asmadey asked in chat on 2026-10-22 to add loop-me; reviewed: the single MEDIUM finding is the phrase 'without asking a single question' in a definition of done, not an action",
+          "plain": true
+        }
+      ]
+    },
+    "show_me": {
+      "step": "skills",
+      "title": "show-me",
+      "default": false,
+      "desc": "Объяснение темы схемой, деревом вызовов, диффом или HTML-страницей.",
+      "paths": [],
+      "external": [
+        {
+          "name": "show-me",
+          "repo": "https://github.com/humanlayer/skills",
+          "commit": "bba9d13ab34f0a87f1cc33df4dd196372393ddfc",
+          "path": "plugins/show-me/skills/show-me",
+          "digest": "sha256:e1873751ec3783379510896cd4eeb79c6530f6dc0689a5b86ecc8a6203bae8a2",
+          "weight": 30,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner asked for this skill by name on 2026-11-17; source read in the sandbox: text only, no scripts, no network",
+          "plain": true
+        }
+      ]
+    },
+    "reverse_engineer": {
+      "step": "skills",
+      "title": "reverse-engineer-anything",
+      "default": false,
+      "desc": "Разбор собранных программ, пакетов и прошивок (REA).",
+      "paths": [],
+      "external": [
+        {
+          "name": "reverse-engineer-anything",
+          "repo": "https://github.com/morluto/rea",
+          "commit": "98f4072f1f5e75a66e7e31c0f686b46a10dd02ce",
+          "path": ".agents/skills/reverse-engineer-anything",
+          "digest": "sha256:9469caa0b66e279f21ddf1b27082fe8e5cb542a66e82ec3b6e9553dc83a096ef",
+          "weight": 75,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: Asmadey asked in chat on 2026-10-20 to add REA locally; reviewed: 7 doc files, no scripts; MEDIUM findings are docs about plist/DMG and unpinned 'npx -y rea-agents' instructions, which require showing a plan and approval before any setup",
+          "plain": true
+        }
+      ]
+    },
+    "claude_handoff": {
+      "step": "skills",
+      "title": "claude-handoff",
+      "default": false,
+      "desc": "Передача работы фоновому агенту Claude Code.",
+      "paths": [
+        ".agents/skills/claude-handoff/"
+      ]
+    },
+    "domain_modeling": {
+      "step": "skills",
+      "title": "domain-modeling",
+      "default": false,
+      "desc": "Глоссарий предметной области и решения TD.",
+      "paths": [],
+      "external": [
+        {
+          "name": "domain-modeling",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
+          "path": "skills/engineering/domain-modeling",
+          "digest": "sha256:c25c0fbd89c5df79a01e7c820e2a7b2ae894f6c44206a50b0cb90e0db5613eb9",
+          "weight": 37,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: Asmadey asked in chat on 2026-10-22 to add domain-modeling; reviewed: 0 findings, 4 markdown files, CAUTION only because the scan is partial: the skill refers to files it writes at runtime (GLOSSARY.md, docs/adr/)",
+          "plain": true
+        }
+      ]
+    },
+    "deploy": {
+      "step": "skills",
+      "title": "/deploy",
+      "default": false,
+      "desc": "Выкатка по чек-листу с планом отката.",
+      "paths": [
+        ".agents/skills/deploy/",
+        ".agents/commands/deploy.md"
+      ]
+    },
+    "postgres": {
+      "step": "skills",
+      "title": "Supabase / Postgres",
+      "default": true,
+      "desc": "Правила Postgres и RLS, навыки Supabase.",
+      "paths": [
+        ".agents/rules/postgres.md"
+      ],
+      "external": [
+        {
+          "name": "supabase",
+          "repo": "https://github.com/supabase/agent-skills",
+          "commit": "8331f910845103c08d51f6ca1d86ebb7d1f745e3",
+          "path": "skills/supabase",
+          "digest": "sha256:c13d7063b98dbc0fb3273ab7c39635712414678061474fcc0c8a06cc39164a95",
+          "weight": 197,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner approved installing supabase on 2026-11-22 after reviewing the 3 HIGH findings (all false positives on documentation, see baseline); source read in the sandbox: text only, no scripts; may open a GitHub issue on supabase/agent-skills only after asking the user (references/skill-feedback.md)",
+          "baseline": "wizard/audits/supabase.baseline.yaml",
+          "plain": true
+        },
+        {
+          "name": "supabase-postgres-best-practices",
+          "repo": "https://github.com/supabase/agent-skills",
+          "commit": "1207767388a0ffb55f21fb4e6988fee96942431d",
+          "path": "skills/supabase-postgres-best-practices",
+          "digest": "sha256:3b406baac943593ad8526bc9b841c76b79e26cdc7e10b07fd30755350b59f9ff",
+          "weight": 208,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): копия в базе совпадала с этим коммитом байт в байт. Аудит вендорной копии: owner approved installing supabase-postgres-best-practices on 2026-11-22; audit had no findings; source read in the sandbox: SKILL.md and 30 reference files with SQL examples, no scripts, no network",
+          "plain": true
+        }
+      ]
+    },
+    "tastemaker": {
+      "step": "ui",
+      "title": "tastemaker",
+      "default": true,
+      "desc": "Дизайн без шаблонности: направления, палитра, типографика (/taste).",
+      "paths": [
+        ".agents/skills/taste/",
+        ".agents/commands/taste.md"
+      ],
+      "external": [
+        {
+          "name": "tastemaker",
+          "repo": "https://github.com/codeswithroh/tastemaker",
+          "commit": "b2f191f6612c686be21533d6ffcdf036ed8ddd12",
+          "path": "skills/tastemaker",
+          "digest": "sha256:820ed725f0dee89b8b4c95a9c91b15032e132ae1722ba11250c1d1a3937fc716",
+          "weight": 216,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): тело навыка совпадало с этим коммитом; отличия: upstream кладёт рядом ideagram/LICENSE и scripts/test_security.py. Аудит вендорной копии: owner named this skill in the request of 2026-10-12 (source: Asmadey/skills); static HIGH findings reviewed as false positives, baseline recorded. Explicitly approved by the owner in chat on 2026-10-12 after the findings were reported (\"my trusted skills\"); новые срабатывания разобраны в wizard/audits/tastemaker.baseline.yaml",
+          "baseline": "wizard/audits/tastemaker.baseline.yaml",
+          "plain": true
+        }
+      ]
+    },
+    "shadcn": {
+      "step": "ui",
+      "title": "shadcn/ui",
+      "default": false,
+      "desc": "Компоненты, темы и токены Tailwind (/ui).",
+      "paths": [
+        ".agents/skills/ui/",
+        ".agents/commands/ui.md"
+      ],
+      "when": {
+        "stack": [
+          "react"
+        ]
+      },
+      "external": [
+        {
+          "name": "shadcn",
+          "repo": "https://github.com/shadcn-ui/ui",
+          "commit": "6cd3f4c65c361ab6554e06a77e6a0af9cf8b6e37",
+          "path": "skills/shadcn",
+          "digest": "sha256:70af5ae5f3ba7f5177a1342a0161dc7093eaf168192cf85f132faa38614afbdf",
+          "weight": 54,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): тело навыка совпадало с этим коммитом; отличия: frontmatter upstream вместо русского описания из Asmadey/skills; рядом agents/openai.yml, assets/*.png, evals/evals.json. Аудит вендорной копии: owner named this skill in the request of 2026-10-12 (source: Asmadey/skills); static HIGH findings reviewed as false positives, baseline recorded. Explicitly approved by the owner in chat on 2026-10-12 after the findings were reported (\"my trusted skills\"); новые срабатывания разобраны в wizard/audits/shadcn.baseline.yaml",
+          "baseline": "wizard/audits/shadcn.baseline.yaml",
+          "plain": true
+        }
+      ]
+    },
+    "magicui": {
+      "step": "ui",
+      "title": "Magic UI",
+      "default": false,
+      "desc": "Анимированные секции лендинга (/magic).",
+      "paths": [
+        ".agents/skills/magic/",
+        ".agents/commands/magic.md"
+      ],
+      "when": {
+        "stack": [
+          "react"
+        ]
+      },
+      "external": [
+        {
+          "name": "magicui",
+          "repo": "https://github.com/magicuidesign/magicui",
+          "commit": "8f73f8518dc11d313384e408c6d70eed56688f76",
+          "path": "skills/magic-ui",
+          "digest": "sha256:3daaacff51e9dee5c6b6ae773cf14b9ce90e8e3f4fd1009a88632627a29a59ef",
+          "weight": 33,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): тело навыка совпадало с этим коммитом; отличия: frontmatter upstream вместо русского описания и триггеров из Asmadey/skills. Аудит вендорной копии: owner named this skill in the request of 2026-10-12 (source: Asmadey/skills); MEDIUM findings only (npx commands, trigger phrases). Explicitly approved by the owner in chat on 2026-10-12 after the findings were reported (\"my trusted skills\")",
+          "plain": true,
+          "frontmatter_name": "magic-ui"
+        }
+      ]
+    },
+    "react_native": {
+      "step": "ui",
+      "title": "React Native / Expo",
+      "default": false,
+      "desc": "Правила производительности React Native и Expo (/rn).",
+      "paths": [
+        ".agents/skills/rn/",
+        ".agents/commands/rn.md"
+      ],
+      "when": {
+        "stack": [
+          "rn"
+        ]
+      },
+      "external": [
+        {
+          "name": "react-native-skills",
+          "repo": "https://github.com/vercel-labs/agent-skills",
+          "commit": "485beb804924eb4d96ea99e88a44439039c1ab5e",
+          "path": "skills/react-native-skills",
+          "digest": "sha256:1528b93048795743007e909b8eb7feaaac3949b88d0992161fd40299ded65052",
+          "weight": 73,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, перенесено в загрузку визардом 2026-12-06 (раньше лежал в template/): тело навыка совпадало с этим коммитом; отличия: frontmatter upstream без дат из Asmadey/skills; рядом AGENTS.md (сборка rules/), README.md, metadata.json. Аудит вендорной копии: owner named this skill in the request of 2026-10-12 (source: Asmadey/skills); MEDIUM findings only (npx commands, trigger phrases). Explicitly approved by the owner in chat on 2026-10-12 after the findings were reported (\"my trusted skills\"); новые срабатывания разобраны в wizard/audits/react-native-skills.baseline.yaml",
+          "baseline": "wizard/audits/react-native-skills.baseline.yaml",
+          "plain": true,
+          "frontmatter_name": "vercel-react-native-skills"
+        }
+      ]
+    },
+    "awwwards": {
+      "step": "ui",
+      "title": "Awwwards: референсы с лучших сайтов",
+      "default": true,
+      "desc": "Поиск референсов на awwwards.com со скриншотами, «ДНК» дизайна, захват и разбор живых сайтов: 9 навыков awwwards-skills и MCP-сервер awwwards-mcp (без ключа).",
+      "note": "Захват и запись живых сайтов требуют Playwright (глобальная установка); поиск работает и без него.",
+      "paths": [],
+      "tools": [
+        "node"
+      ],
+      "external": [
+        {
+          "name": "awwwards-atlas",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-atlas",
+          "digest": "sha256:0c10e34b6c1051ea014a2c5647af5ae312d657aa2df4d5206bf9199eaba3a68e",
+          "weight": 89,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "awwwards-design-md",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-design-md",
+          "digest": "sha256:bb4679f345c721d6856fdfcfb07ff8d652aee6f1889920c3734237959a87c08d",
+          "weight": 91,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "awwwards-doctor",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-doctor",
+          "digest": "sha256:2f5b9e64df7ca1e9fe120511e1c9bfbe5deab6707e0efba999e248cda6f55fc1",
+          "weight": 97,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0); HIGH разобраны как ложные срабатывания",
+          "baseline": "wizard/audits/awwwards-doctor.baseline.yaml"
+        },
+        {
+          "name": "awwwards-inspiration",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-inspiration",
+          "digest": "sha256:8b90ae1af7f9dd73442fac7f9d454ae5699d7a644c86e09dc0cc960b35132ed2",
+          "weight": 91,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "awwwards-motion-study",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-motion-study",
+          "digest": "sha256:19bc1cb07f2757cffe523eab64f0a5164f3def702fe14cc4a28359f8bdd0e9fd",
+          "weight": 115,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "awwwards-section-loop",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-section-loop",
+          "digest": "sha256:b7bbaf2af4ecf3af84a208480bf26ad1020375e33ac01587fe510ae21574376a",
+          "weight": 148,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "awwwards-setup",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/awwwards-setup",
+          "digest": "sha256:be9cdc73ec29b231e638a4eff9be80b7d832441fec8122d0d747885ac295ff2f",
+          "weight": 116,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0); HIGH разобраны как ложные срабатывания",
+          "baseline": "wizard/audits/awwwards-setup.baseline.yaml"
+        },
+        {
+          "name": "motion-authoring",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/motion-authoring",
+          "digest": "sha256:f4bde60a786fb9b5891b26ea48b16ca185325ae850832b6e98c2761dacf71af9",
+          "weight": 105,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0)"
+        },
+        {
+          "name": "recreate",
+          "repo": "https://github.com/INSANE0777/awwwards-skills",
+          "commit": "d32273727c6d882b639ec46b669d1e04343ffcf1",
+          "path": "skills/recreate",
+          "digest": "sha256:8038b3f3a1408b49e11c6607d5ee64d0c3a2405a0817081c67d71f6faa6687d7",
+          "weight": 99,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-26 при добавлении в каталог: MEDIUM-находки — npx без версии в примерах документации (визард ставит awwwards-mcp@1.22.0); HIGH разобраны как ложные срабатывания",
+          "baseline": "wizard/audits/recreate.baseline.yaml"
+        }
+      ],
+      "mcp": {
+        "awwwards": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "awwwards-mcp@1.22.0"
+          ]
+        }
+      }
+    },
+    "jev_miner": {
+      "step": "addons",
+      "title": "jev-miner",
+      "default": false,
+      "desc": "Поиск кейсов в экспорте чата (Telegram JSON) через Jev: дешёвый бинарный фильтр, затем извлечение кейсов LLM и отчёт в Markdown. Ставится без ключа: при вызове проверяет OPENROUTER_API_KEY и просит добавить его в Automic Vault.",
+      "paths": [],
+      "tools": [
+        "python3"
+      ],
+      "keys": [
+        "OPENROUTER_API_KEY"
+      ],
+      "external": [
+        {
+          "name": "jev-miner",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/automation/jev-miner",
+          "digest": "sha256:5d65fd8f68cf302f8509e68bba9fcd1001eabdacdc788e5f184f54eccee0ee64",
+          "weight": 106,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-27: ключ OpenRouter уходит только на openrouter.ai, это назначение навыка; навык ставится без ключа и при вызове проверяет его по имени (check-key) и просит добавить в Automic Vault",
+          "baseline": "wizard/audits/jev-miner.baseline.yaml"
+        }
+      ]
+    },
+    "pi": {
+      "step": "harness",
+      "title": "Pi",
+      "default": false,
+      "tools": [
+        "pi",
+        "python3"
+      ],
+      "desc": "Конфиг для агента Pi: расширение с хуками базы (через claude_compat), команды проекта в .pi/prompts, MCP из .mcp.json.",
+      "note": "Pi грузит расширение и навыки проекта только после /trust в папке проекта.",
+      "paths": [
+        ".pi/"
+      ]
+    },
+    "opencode": {
+      "step": "harness",
+      "title": "OpenCode",
+      "default": false,
+      "tools": [
+        "opencode",
+        "python3"
+      ],
+      "desc": "Конфиг для агента OpenCode: плагин с хуками базы (через claude_compat), команды проекта, MCP из .mcp.json в opencode.jsonc, заглушка вместо встроенного /init.",
+      "note": "Ключи MCP OpenCode берёт из окружения (Automic Vault: bb vault run). Блок Stop в OpenCode мягкий: повторная просьба, а не запрет.",
+      "paths": [
+        ".opencode/"
+      ]
+    },
+    "dsh": {
+      "step": "harness",
+      "title": "DeepSeek Harness",
+      "default": false,
+      "tools": [
+        "dsh",
+        "python3"
+      ],
+      "desc": "Конфиг для DeepSeek Harness: хуки базы через его мост dsh-hooks-claude-code и claude_compat (.dsh/hooks.json, патч профиля .dsh/cordis.patch.yml). AGENTS.md и .agents/skills DSH читает сам.",
+      "note": "Мост ставится в профиль DSH один раз; DSH запускать из корня проекта с --patch .dsh/cordis.patch.yml. MCP-серверы DSH задаются в его профиле. Developer preview.",
+      "paths": [
+        ".dsh/"
+      ],
+      "uninstall": "мост хуков в профиле DSH: dsh plugin --profile <профиль> remove @deepseek-ai/dsh-hooks-claude-code"
+    },
+    "firstmate": {
+      "step": "orchestration",
+      "title": "firstmate",
+      "default": false,
+      "tools": [
+        "git",
+        "tmux"
+      ],
+      "desc": "Отдельный оркестратор «первый помощник»: экипаж агентов в tmux и своих worktree, работает часами, приносит PR. Ставится вне проекта; в проект — команда /firstmate, которая проверяет установку и даёт команду передачи.",
+      "note": "Проект должен быть на GitHub: firstmate клонирует его к себе в projects/.",
+      "paths": [
+        ".agents/skills/firstmate/",
+        ".agents/commands/firstmate.md"
+      ],
+      "harness": [
+        "claude",
+        "pi"
+      ],
+      "uninstall": "firstmate и его программы на машине остаются; удалить по его README"
+    },
+    "openrig": {
+      "step": "orchestration",
+      "title": "OpenRig",
+      "default": false,
+      "harness": [
+        "claude"
+      ],
+      "tools": [
+        "node",
+        "tmux"
+      ],
+      "desc": "Команды агентов (rigs) описываются в YAML: RigSpec — вся команда, AgentSpec — один агент; ими управляют демон и CLI rig. В проект — навык rigs; запуск и настройка — на /kickoff после твоего «да».",
+      "note": "После «да» меняет глобальные ~/.claude.json, ~/.codex/config.toml, ~/.tmux.conf; агенты ядра по умолчанию работают с широкими правами (Codex: danger-full-access).",
+      "paths": [],
+      "external": [
+        {
+          "name": "rigs",
+          "repo": "https://github.com/mvschwarz/openrig",
+          "commit": "87e370f8d365d9b01687073c163dddb00de0cd8a",
+          "path": "skills/rigs",
+          "digest": "sha256:b890e3ffbf5c56ba035df91e13a6790cd3057e4933ff3f6bbbbea939567c994b",
+          "weight": 143,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 (openrig v0.7.22): HIGH — текст предупреждения о глобальных правках и просьба передавать человеку запросы разрешений, разобраны как ложные срабатывания; сами глобальные правки делаются только после «да» человека (пункт очереди)",
+          "baseline": "wizard/audits/rigs.baseline.yaml"
+        }
+      ],
+      "uninstall": "CLI и глобальные настройки: npm uninstall -g @openrig/cli; правки rig setup в ~/.claude.json, ~/.codex/config.toml, ~/.tmux.conf откатить вручную"
+    },
+    "superagent": {
+      "step": "orchestration",
+      "title": "DeepSeek Superagent",
+      "default": false,
+      "harness": [
+        "dsh"
+      ],
+      "tools": [
+        "pnpm",
+        "tmux"
+      ],
+      "desc": "Надстройка над DeepSeek Harness: сервис на машину, который ведёт задачи одного GitHub-репозитория. В проект не ставится: визард записывает шаги настройки в очередь первой сессии.",
+      "note": "Прототип. Нужен отдельный GitHub-аккаунт агента; исполнители работают с полным доступом (danger-full-access).",
+      "paths": [],
+      "uninstall": "прототип на машине: dsh plugin --profile superagent remove и папка клона dsh-superagent-prototype"
+    },
+    "typescript": {
+      "step": "stack",
+      "title": "TypeScript: строгие правила типов",
+      "default": false,
+      "desc": "Строгие правила TypeScript из pstack: без as, unknown вместо any, branded types, проверка входа схемой; плюс два базовых принципа (дисциплина типов и границ).",
+      "paths": [],
+      "when": {
+        "stack": [
+          "ts",
+          "react",
+          "rn"
+        ]
+      },
+      "external": [
+        {
+          "name": "typescript-best-practices",
+          "repo": "https://github.com/cursor/plugins",
+          "commit": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+          "path": "harness/pstack/claude-code/skills/typescript-best-practices",
+          "digest": "sha256:484994c40a86d9fbf6eb238eb60060227ceb8cb812e77c31801ea93ddfebb5b4",
+          "weight": 19,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/typescript-best-practices.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/typescript-best-practices.baseline.yaml"
+        },
+        {
+          "name": "principle-type-system-discipline",
+          "repo": "https://github.com/cursor/plugins",
+          "commit": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+          "path": "harness/pstack/claude-code/skills/principle-type-system-discipline",
+          "digest": "sha256:1c39df8755a2eb65c834b9dc7a231daeca8b9fb9569e1db286ac95d28ea87ac8",
+          "weight": 65,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "principle-boundary-discipline",
+          "repo": "https://github.com/cursor/plugins",
+          "commit": "b7b93c36be9bcc36a74db438e0fd385d660bc559",
+          "path": "harness/pstack/claude-code/skills/principle-boundary-discipline",
+          "digest": "sha256:7c77b0ae8afba24611ad62d641d748ada2496175261e74878f22d474d43e2efa",
+          "weight": 52,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        }
+      ],
+      "tools": []
+    },
+    "react_web": {
+      "step": "stack",
+      "title": "React для веба (Vercel)",
+      "default": false,
+      "desc": "Правила производительности React и Next.js от Vercel: рендер, гидратация, загрузка данных, размер бандла.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "react"
+        ]
+      },
+      "external": [
+        {
+          "name": "react-best-practices",
+          "repo": "https://github.com/vercel-labs/agent-skills",
+          "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+          "path": "skills/react-best-practices",
+          "digest": "sha256:741c320ab924f3d033c763574c1a166e4318454937dce6e10015f0230830a6bf",
+          "weight": 82,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/react-best-practices.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/react-best-practices.baseline.yaml"
+        }
+      ],
+      "tools": []
+    },
+    "expo": {
+      "step": "stack",
+      "title": "Expo",
+      "default": false,
+      "desc": "Официальные навыки Expo: обзор, структура проекта, Expo Router, UI, загрузка данных, dev client, обновление SDK.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "rn"
+        ]
+      },
+      "external": [
+        {
+          "name": "expo-overview",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-overview",
+          "digest": "sha256:1cdaf503a5eb068ce26207640d72c6157c11ad985257ff1857f3fd374698effb",
+          "weight": 82,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "expo-project-structure",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-project-structure",
+          "digest": "sha256:96ffe23a7cda0a6707c66449ad732ab66918bfe51b2f40902d775cc9f55f4267",
+          "weight": 55,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "expo-router",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-router",
+          "digest": "sha256:70db7ab12ab0e1e287f9f169fd13786493cd6c80aa3c86f35a01fffdb5e6e79c",
+          "weight": 65,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "expo-ui",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-ui",
+          "digest": "sha256:78d3e69d63ebf733c09c9d3709177fce765dc10475affee19ba4a9976af5b5fc",
+          "weight": 203,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "expo-data-fetching",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-data-fetching",
+          "digest": "sha256:1553dcc74423d31a16fa5f6428fb8b5d16cb5016883d512eeae5e3e062ec58f3",
+          "weight": 54,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/expo-data-fetching.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/expo-data-fetching.baseline.yaml"
+        },
+        {
+          "name": "expo-dev-client",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-dev-client",
+          "digest": "sha256:4e6d8f412396b762f792ddde1e30d5dd44cbaaca1a4730851e34320496bc200d",
+          "weight": 45,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "expo-upgrade",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/expo-upgrade",
+          "digest": "sha256:ae6c94e736b93246ec94b22995c2c0738adb7ae5f6a6becb2cbcd7199657fc1f",
+          "weight": 17,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        }
+      ],
+      "tools": []
+    },
+    "eas": {
+      "step": "stack",
+      "title": "Публикация через EAS",
+      "default": false,
+      "desc": "Навыки EAS: сборки и сторы, обновления по воздуху, хостинг, наблюдение, симулятор, workflows.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "rn"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "external": [
+        {
+          "name": "eas-app-stores",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-app-stores",
+          "digest": "sha256:10a955804ee6336dda3ffd6aa2d9e2590b6de20c8ddd34937a24154f74b8f4d1",
+          "weight": 103,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/eas-app-stores.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/eas-app-stores.baseline.yaml"
+        },
+        {
+          "name": "eas-hosting",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-hosting",
+          "digest": "sha256:44e4f78eb6c3e7d071a8c8fd4b91a928e091b1a34b62495aaf3f9c776c454719",
+          "weight": 129,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "eas-observe",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-observe",
+          "digest": "sha256:0014b744621fc5967e21e36e0289732588b15d4ea39424d9c9694012d1bc4641",
+          "weight": 249,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/eas-observe.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/eas-observe.baseline.yaml"
+        },
+        {
+          "name": "eas-simulator",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-simulator",
+          "digest": "sha256:d760d34d83121abe3fb34ea674857cb94611b0d8236067214ee7d78333f7f2e6",
+          "weight": 253,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/eas-simulator.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/eas-simulator.baseline.yaml"
+        },
+        {
+          "name": "eas-update",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-update",
+          "digest": "sha256:eb5c15be6af58cac0496475d93da7ad416dc384249af6c1e417e6032a6fffca2",
+          "weight": 134,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "eas-update-insights",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-update-insights",
+          "digest": "sha256:77c7a94ac7c90e6c03d41aebb527bd324a72dba4179393b24f7f65e66580cbd8",
+          "weight": 83,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "eas-workflows",
+          "repo": "https://github.com/expo/skills",
+          "commit": "8f2b6c0c65533e695243aa401eaa1cb6f1fe86c2",
+          "path": "plugins/expo/skills/eas-workflows",
+          "digest": "sha256:e15b094731e5d73d1119b39af334953721ca9ca8da053e29c36465d096cd87f6",
+          "weight": 61,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/eas-workflows.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/eas-workflows.baseline.yaml"
+        }
+      ]
+    },
+    "mobile_ui": {
+      "step": "stack",
+      "title": "Мобильные UX-паттерны",
+      "default": false,
+      "desc": "Паттерны лучших мобильных приложений: зона большого пальца, сетка 8pt, онбординг, пустые состояния, навигация.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "rn"
+        ]
+      },
+      "external": [
+        {
+          "name": "mobile-app-ui-design",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/dev/mobile/mobile-app-ui-design",
+          "digest": "sha256:90e0a6f6794d698e77f41da66f3eb853a5c60c3e9aa370c5069b1ddae595b087",
+          "weight": 37,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        }
+      ],
+      "tools": []
+    },
+    "prefab": {
+      "step": "stack",
+      "title": "Prefab UI (Python)",
+      "default": false,
+      "desc": "Интерфейсы на Python без JS (prefab-ui от Prefect): дашборды, таблицы, формы, графики, MCP-приложения, FastAPI.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "prefab"
+        ]
+      },
+      "external": [
+        {
+          "name": "prefab-ui",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/dev/prefab-ui",
+          "digest": "sha256:12ab276bddb8ae8e93bcd0f71ea7b8f14139fdd1e87031575b3ffd57abbacee5",
+          "weight": 84,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/prefab-ui.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/prefab-ui.baseline.yaml"
+        }
+      ],
+      "tools": []
+    },
+    "advise": {
+      "step": "interface",
+      "title": "Помочь выбрать стек",
+      "default": false,
+      "desc": "advise-project-approach: подбор стека и архитектуры по аналогам; выбор делается на /kickoff, потом /start ещё раз добавит навыки стека.",
+      "paths": [],
+      "external": [
+        {
+          "name": "advise-project-approach",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/product/advise-project-approach",
+          "digest": "sha256:31058f93a81ac5455a441bd65ff9019707302b4e1e90b702bceab221b46480a4",
+          "weight": 158,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/advise-project-approach.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/advise-project-approach.baseline.yaml"
+        }
+      ],
+      "tools": []
+    },
+    "crewai": {
+      "step": "interface",
+      "title": "AI-агенты внутри продукта (CrewAI)",
+      "default": false,
+      "desc": "Python-фреймворк для продукта, в котором работают агенты: 10 официальных навыков CrewAI. Проект создаётся на /kickoff (crewai create).",
+      "paths": [],
+      "tools": [
+        "python3",
+        "uv"
+      ],
+      "note": "Нужен Python 3.10–3.13 и uv; ключ LLM-провайдера — через Automic Vault.",
+      "external": [
+        {
+          "name": "ask-docs",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/ask-docs",
+          "digest": "sha256:884d44a385616a8d5ff5821ea303cff78b6432a90383f9ba49e1150bd6e68426",
+          "weight": 93,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/crewai-ask-docs.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/crewai-ask-docs.baseline.yaml"
+        },
+        {
+          "name": "build-flow",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/build-flow",
+          "digest": "sha256:f50564c2819bbc715d261079bd9d239052c22ce1b03fd23a13ea07f57db7bd07",
+          "weight": 233,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/crewai-build-flow.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/crewai-build-flow.baseline.yaml"
+        },
+        {
+          "name": "call-deployed-crew",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/call-deployed-crew",
+          "digest": "sha256:ba614c6c58648db406ac15c871750eff9ff98d0e37c1964599d53ff08cfdecf3",
+          "weight": 215,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "check-crewai-api",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/check-crewai-api",
+          "digest": "sha256:3744cef4301516a6555b28bec0c3c029b0f4e2e3f25ab8082fc3ec69045584ea",
+          "weight": 228,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "connect-tools-and-mcp",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/connect-tools-and-mcp",
+          "digest": "sha256:a2d7354b561c2328ca3b9533c530c7f6d612401ac273fe9522f6634fa56ea29d",
+          "weight": 215,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "deploy-to-amp",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/deploy-to-amp",
+          "digest": "sha256:1eec1d52c9210aca3b6ddf4bc6898230810c94e9625a0f4391eb10874bcc045b",
+          "weight": 251,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/crewai-deploy-to-amp.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/crewai-deploy-to-amp.baseline.yaml"
+        },
+        {
+          "name": "design-agent",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/design-agent",
+          "digest": "sha256:eb49dd151fae1db9699b34ed2e35cc33ef846e47c4d69745e01f20c234feb9f1",
+          "weight": 80,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "design-task",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/design-task",
+          "digest": "sha256:47403545e007820cc60735eae74de3dc05b313076a58c8c2087dd420a4cc8452",
+          "weight": 95,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: находок HIGH нет, MEDIUM — команды CLI и сеть в документации"
+        },
+        {
+          "name": "getting-started",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/getting-started",
+          "digest": "sha256:d46ce31980e5baf3f556fa1517d41c9c920d31da0bacc12298329d58ab09b030",
+          "weight": 107,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/crewai-getting-started.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/crewai-getting-started.baseline.yaml"
+        },
+        {
+          "name": "test-crewai-project",
+          "repo": "https://github.com/crewaiinc/skills",
+          "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+          "path": "skills/test-crewai-project",
+          "digest": "sha256:81aa638bb8761b8cbbb15182c8fe9bfbc49e252e2f3ba2afee001b3a6d5c593a",
+          "weight": 191,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/crewai-test-crewai-project.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-28 при добавлении в каталог: HIGH разобраны по одной и записаны как ложные срабатывания в wizard/audits/crewai-test-crewai-project.baseline.yaml"
+        }
+      ],
+      "uninstall": "CLI на машине: uv tool uninstall crewai"
+    },
+    "hallmark": {
+      "step": "ui",
+      "title": "hallmark",
+      "default": false,
+      "desc": "Генерация нетривиальных UI и лендингов и аудит визуального стиля; лучше всех держится DESIGN.md как зафиксированной системы.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "Тяжёлый: около 7 МБ, использует puppeteer; ключ TOGETHER_API_KEY необязателен.",
+      "external": [
+        {
+          "name": "hallmark",
+          "repo": "https://github.com/Nutlope/hallmark",
+          "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+          "path": "skills/hallmark",
+          "digest": "sha256:68e1d359ce2a82abfa5f62dce841bdc08f9cf329184e9e2b133bdb590e573829",
+          "weight": 63,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/hallmark.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        }
+      ]
+    },
+    "taste": {
+      "step": "ui",
+      "title": "design-taste-frontend",
+      "default": false,
+      "desc": "Сайты уровня figma.com без шаблонности: один голос текста, одна система, реальные фото и UI продукта.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "tools": [
+        "node"
+      ],
+      "note": "Весит около 39 МБ; пока навык активен, его Stop-хук запускает headless Chrome (до 600 с) для проверки страницы.",
+      "external": [
+        {
+          "name": "design-taste-frontend",
+          "repo": "https://github.com/Leonxlnx/taste-skill",
+          "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+          "path": "skills/taste-skill",
+          "digest": "sha256:96f880c5c9d230be16a56f2cd07b5e5f1ad0b3cd31a129bb5297252aa04c6e80",
+          "weight": 226,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/design-taste-frontend.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        }
+      ]
+    },
+    "impeccable": {
+      "step": "ui",
+      "title": "impeccable",
+      "default": true,
+      "desc": "Аудит интерфейса и полировка от Пола Бакауса: иерархия, типографика, состояния; его детектор уже стоит в воротах дизайна.",
+      "paths": [],
+      "note": "Хук после правок ставится только командой impeccable hooks on; движок скачивается при первом запуске и сверяется с контрольными суммами.",
+      "external": [
+        {
+          "name": "impeccable",
+          "repo": "https://github.com/pbakaus/impeccable",
+          "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+          "path": ".agents/skills/impeccable",
+          "digest": "sha256:88e3fe9f8f0d5589bc239530f324f84a5ce84a3732cb9baa795f95572ac79a2b",
+          "weight": 147,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/impeccable.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания; движок impeccable скачивается при первом запуске и сверяется с scripts/engine-checksums.txt, хуки — только по impeccable hooks on"
+        }
+      ],
+      "tools": []
+    },
+    "better": {
+      "step": "ui",
+      "title": "better-interface",
+      "default": false,
+      "desc": "Аудит вёрстки, доступности (WCAG), типографики, цвета, движения и состояний: better-interface и семь навыков better-*.",
+      "paths": [],
+      "external": [
+        {
+          "name": "better-interface",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-interface",
+          "digest": "sha256:5b6c102e681442ace06180fdfecfe08d327b9b1295c8d98b4e2bfaa8c0b31ddb",
+          "weight": 38,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        },
+        {
+          "name": "better-accessibility",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-accessibility",
+          "digest": "sha256:d06df6b01a8022a29f9cf7dfd5593dae39edcff300ee27edf855eea96b4823aa",
+          "weight": 35,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/better-accessibility.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        },
+        {
+          "name": "better-colors",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-colors",
+          "digest": "sha256:7e447b067c809510132bb4d9160abc9746924b8d1ccb6d1821c50c73304ce0b5",
+          "weight": 32,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        },
+        {
+          "name": "better-layout",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-layout",
+          "digest": "sha256:7b0ef4993043d3d19331a748bc9673c27417e0b42a515f0cc136670cd1eac5c6",
+          "weight": 39,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/better-layout.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        },
+        {
+          "name": "better-motion",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-motion",
+          "digest": "sha256:fa6d278d12af614f927a6671bcdaa4279fff901d0ed745bf923bfbccca74b19a",
+          "weight": 44,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        },
+        {
+          "name": "better-typography",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-typography",
+          "digest": "sha256:e42490aae65f590a794358f073d8b112f121382b5ef0d2ca444bb135cbf956dd",
+          "weight": 30,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        },
+        {
+          "name": "better-ui",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-ui",
+          "digest": "sha256:d6452889071310a4e2c70d42b0352dc038523b3da94ab2680abe4138f42782a1",
+          "weight": 27,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        },
+        {
+          "name": "better-writing",
+          "repo": "https://github.com/jakubkrehel/skills",
+          "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+          "path": "skills/better-writing",
+          "digest": "sha256:71a112608bf6e185cb0987cd73b913cae0495e1beb04a88b0cf351e2807aef06",
+          "weight": 40,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: находок HIGH нет"
+        }
+      ],
+      "tools": []
+    },
+    "gsap": {
+      "step": "ui",
+      "title": "GSAP",
+      "default": false,
+      "desc": "Анимации 60 fps: ScrollTrigger, Flip, SplitText, MorphSVG, таймлайны; React (useGSAP), Vue, Svelte.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "external": [
+        {
+          "name": "gsap",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/design/GSAP",
+          "digest": "sha256:19cf5c94c28e623ff3c49fde40da93d47bbfaf0e119afe08749e38c0a5b1c800",
+          "weight": 106,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/gsap.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        }
+      ],
+      "tools": []
+    },
+    "stageshow": {
+      "step": "ui",
+      "title": "stageshow",
+      "default": false,
+      "desc": "Фальшивый «живой» интерфейс продукта для иллюстрации или демо с курсором.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "react"
+        ]
+      },
+      "external": [
+        {
+          "name": "stageshow",
+          "repo": "https://github.com/benjitaylor/skills",
+          "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+          "path": "stageshow",
+          "digest": "sha256:caefc311b137be20215bc316069c472630cb448af3e0b29bf838604e5398b02e",
+          "weight": 153,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/stageshow.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        }
+      ],
+      "tools": []
+    },
+    "scroll_craft": {
+      "step": "ui",
+      "title": "scroll-craft",
+      "default": false,
+      "desc": "Кинематографичные сайты со скролл-анимацией: 3D-глубина, покадровое движение, адаптивность.",
+      "paths": [],
+      "when": {
+        "stack": [
+          "html",
+          "ts",
+          "react"
+        ]
+      },
+      "tools": [
+        "ffmpeg"
+      ],
+      "note": "Нужны ffmpeg и Playwright; ключ KIE_AI_API_KEY (платная генерация картинок) необязателен.",
+      "external": [
+        {
+          "name": "scroll-craft",
+          "repo": "https://github.com/nateherkai/scroll-craft",
+          "commit": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+          "path": "plugins/nateherk-design/skills/scroll-craft",
+          "digest": "sha256:14f947d53f2db7605c7ed5225be2b9568c0b3ef283277f5a20b4a8e1453d18fc",
+          "weight": 214,
+          "verdict": "CAUTION",
+          "baseline": "wizard/audits/scroll-craft.baseline.yaml",
+          "approved": "CAUTION, одобрено владельцем 2026-11-29 при добавлении в каталог: HIGH разобраны по одной (HTML-комментарии примеров, документация, свои линтеры) и записаны как ложные срабатывания"
+        }
+      ]
+    },
+    "pr": {
+      "step": "skills",
+      "title": "pr: тело PR, которое быстро читать",
+      "default": true,
+      "desc": "Тело каждого PR по одному шаблону: схема изменения (псевдокод, дерево вызовов, Mermaid), доказательство «до/после» (скриншот или прогон теста) и «опасность слияния»: обратимо ли и какой радиус. piv-create-pr (и /ship через него) пишет тело по нему.",
+      "paths": [],
+      "external": [
+        {
+          "name": "pr",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/engineering/pr",
+          "digest": "sha256:f5d91d590a0f2c50a99d767e1050c58f8aa7d897efb77dcc010b4404a86fe15b",
+          "weight": 6,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: одна MEDIUM «Skill Enumeration» (SKILL.md:9) — ссылка на исходный навык show-me в метаданных credits. Прочитан целиком (SKILL.md, CREDITS.md, agents/openai.yaml): только шаблон текста, команд, сети и скрытого Unicode нет"
+        }
+      ]
+    },
+    "codebase_design": {
+      "step": "skills",
+      "title": "codebase-design: словарь проектирования модулей",
+      "default": false,
+      "desc": "Общие слова для проектирования: модуль, интерфейс, глубина, шов, адаптер, «тест удаления». Агент подтягивает его сам, когда проектирует интерфейс или решает, где поставить тестовую границу; варианты интерфейса — параллельными субагентами.",
+      "paths": [],
+      "external": [
+        {
+          "name": "codebase-design",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/engineering/codebase-design",
+          "digest": "sha256:66b6f0d1cbc584ae17931ee414f8812d11738de55c8097cb8673bc01cb29ca1a",
+          "weight": 66,
+          "verdict": "APPROVE"
+        }
+      ]
+    },
+    "improve_architecture": {
+      "step": "skills",
+      "title": "improve-codebase-architecture: разбор архитектуры",
+      "default": false,
+      "desc": "Только по /improve-codebase-architecture: по истории коммитов находит горячие места и «мелкие» модули, пишет HTML-отчёт во временную папку с карточками «было/стало», выбранный вариант разбирает с тобой вопросами. Сам добавит codebase-design, grilling и domain-modeling.",
+      "paths": [],
+      "requires": [
+        "codebase_design",
+        "grilling",
+        "domain_modeling"
+      ],
+      "note": "Отчёт подгружает Tailwind и Mermaid с CDN при открытии в браузере; в репозиторий он не пишется.",
+      "external": [
+        {
+          "name": "improve-codebase-architecture",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/engineering/improve-codebase-architecture",
+          "digest": "sha256:2bdbbc880293b3c87e2489b4ea116d1232578c7ce48edf6d82264e5359ebe34d",
+          "weight": 31,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на GLOSSARY.md, отчёт и навыки, которых нет в папке). Прочитан целиком (SKILL.md, HTML-REPORT.md): git log, отчёт в $TMPDIR, вызовы codebase-design, grilling и domain-modeling; сети, кроме CDN Tailwind и Mermaid в тексте отчёта, и скрытого Unicode нет"
+        }
+      ]
+    },
+    "retro": {
+      "step": "skills",
+      "title": "retro: ретроспектива сессии",
+      "default": false,
+      "desc": "Только по /retro: разбирает сессию, где агент буксовал, и предлагает улучшить окружение — линтер или проверку, указатель в AGENTS.md, правило ревьюеру. Список по важности, правки делаешь ты. Ставит с собой writing-for-agents (как писать документы для агентов).",
+      "paths": [],
+      "note": "Читает логи сессий агента на этой машине: секреты из переписки могут попасть в его выводы.",
+      "external": [
+        {
+          "name": "retro",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/engineering/retro",
+          "digest": "sha256:38a906d27ea2af642d0e15ba3a3a68228da1509e1c8dbd9011088fa75b96627d",
+          "weight": 11,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на AGENTS.md, STANDARDS.md и writing-for-agents вне папки). Прочитан целиком: только по вызову человека, читает логи сессии и файлы репозитория, предлагает правки, команд и сети нет"
+        },
+        {
+          "name": "writing-for-agents",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/productivity/writing-for-agents",
+          "digest": "sha256:78c41feba8e14079c320faa34e76395bcd0a74739580999e7cbad8988fefe533",
+          "weight": 25,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: находок нет, CAUTION за неполный разбор (ссылки на AGENTS.md и CLAUDE.md проекта). Прочитан целиком (SKILL.md, SKILL-MECHANICS.md): руководство по стилю, команд, сети и скрытого Unicode нет"
+        }
+      ]
+    },
+    "prototype": {
+      "step": "skills",
+      "title": "prototype: одноразовый прототип",
+      "default": false,
+      "desc": "Отвечает на вопрос дизайна прототипом: HTML-файл с кнопками, прогоняющий логику или машину состояний, либо несколько разных вариантов экрана на одном маршруте с переключателем. Прототип живёт в отдельной ветке, в main остаётся решение.",
+      "paths": [],
+      "external": [
+        {
+          "name": "prototype",
+          "repo": "https://github.com/mattpocock/skills",
+          "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+          "path": "skills/engineering/prototype",
+          "digest": "sha256:e86eb0efd570ab11acc4bfe064888e3a1ab56d956404edc27f19645b69b29a7e",
+          "weight": 44,
+          "verdict": "APPROVE"
+        }
+      ]
+    },
+    "handoff": {
+      "step": "skills",
+      "title": "handoff: документ передачи работы",
+      "default": false,
+      "desc": "Только по /handoff: сохраняет состояние работы в документ из 7 разделов (цель, что готово, решения и почему, тупики, файлы, открытые задачи) с промптом «перечитай файлы и проверь каждое утверждение». Файл во временной папке, открыть можно в любом агенте. В отличие от claude-handoff ничего не запускает.",
+      "paths": [],
+      "external": [
+        {
+          "name": "handoff",
+          "repo": "https://github.com/davidondrej/skills",
+          "commit": "0199ba918e835c0801db67ea4fc03039a5cc9974",
+          "path": "skills/handoff",
+          "digest": "sha256:44d33a0801083f205eaf350e171e4a1606a47ff5bde1acfae1c411258b789b02",
+          "weight": 36,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: одна HIGH «Context Leakage» (SKILL.md:10) — ложное срабатывание на строку назначения «Capture the context a fresh agent needs»; разобрано в wizard/audits/handoff.baseline.yaml. Прочитан целиком: пишет файл в $TMPDIR, велит вычищать ключи и персональные данные, команд и сети нет",
+          "baseline": "wizard/audits/handoff.baseline.yaml"
+        }
+      ]
+    },
+    "before_and_after": {
+      "step": "skills",
+      "title": "before-and-after: снимки «до/после» в PR",
+      "default": false,
+      "desc": "Прикладывает к PR скриншоты или видео «до/после» таблицей в своём помеченном блоке, не трогая остальной текст описания. Снимки делает agent-browser (CLI ставится на /kickoff с твоего «да»), загрузку — gh.",
+      "paths": [],
+      "tools": [
+        "agent-browser",
+        "gh",
+        "node"
+      ],
+      "note": "Лицензия PolyForm Shield 1.0.0: нельзя использовать в продукте, конкурирующем с лицензиаром. Снимки уходят в GitHub: страницы с токенами и личными данными не снимать.",
+      "external": [
+        {
+          "name": "before-and-after",
+          "repo": "https://github.com/Asmadey/skills",
+          "commit": "073d407044017545f75f395173b4f2a30a0eddbe",
+          "path": "skills/dev/before-and-after",
+          "digest": "sha256:4bd2f60fea362431d11a19f5a639ad1cae29950d4bc2f332096eb76647a29eb3",
+          "weight": 84,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: шесть HIGH «analysis-evasion» — сканер не разобрал scripts/format.mjs целиком; разобрано в wizard/audits/before-and-after.baseline.yaml. format.mjs прочитан целиком: только node:fs/path/util, пути медиа внутри рабочей папки, вывод в stdout, видео только с https://github.com/user-attachments/assets/; сети, дочерних процессов и eval нет",
+          "baseline": "wizard/audits/before-and-after.baseline.yaml"
+        }
+      ],
+      "uninstall": "CLI на машине: brew uninstall agent-browser или rm ~/.local/bin/agent-browser"
+    },
+    "risky_changes": {
+      "step": "skills",
+      "title": "risky-changes: проверка допущений перед рискованным изменением",
+      "default": false,
+      "desc": "Перед изменениями биллинга, цен, квот, публичного API, данных провайдера или значений по умолчанию: выписать допущения, проверить их до кода, измерить 10–20 реальных случаев до/после (отчёт в docs/evals/), согласовать с владельцем то, что видит или платит клиент, и перемерить после деплоя.",
+      "paths": [],
+      "external": [
+        {
+          "name": "risky-changes",
+          "repo": "https://github.com/davidondrej/skills",
+          "commit": "0199ba918e835c0801db67ea4fc03039a5cc9974",
+          "path": "skills/risky-changes",
+          "digest": "sha256:eb2e8d82d6a101d7e95f43994a9e8852d7a255fcf385bb5c149e4070ef04a42b",
+          "weight": 64,
+          "verdict": "APPROVE"
+        }
+      ]
+    },
+    "pr_review_canvas": {
+      "step": "skills",
+      "title": "pr-review-canvas: страница для ревью чужого PR",
+      "default": false,
+      "desc": "Превращает большой PR в интерактивную HTML-страницу для ревьюера: сначала ключевая логика, шаблонный код свёрнут, псевдокод для плотных мест, диффы с подсветкой перенесённого кода. Данные через gh api, страница на 127.0.0.1.",
+      "paths": [],
+      "tools": [
+        "gh"
+      ],
+      "note": "Вариант из cursor-team-kit (без Cursor Canvas SDK). Шрифты страницы грузятся с Google Fonts. Внимание: по тексту навыка сервер запускается как `cd /tmp && python3 -m http.server 8432 --bind 127.0.0.1` и отдаёт всю /tmp (чужие временные файлы, токены, выгрузки) любому процессу на этой машине, пока запущен. Параметра или переменной окружения для корня у навыка нет, файлы навыка не правим (сломается закреплённый хеш). Безопаснее: готовую `/tmp/pr-review-<номер>.html` скопировать в личную папку `d=$(mktemp -d)` (права 700) и отдавать только её: `python3 -m http.server 8432 --bind 127.0.0.1 --directory \"$d\"`, после ревью остановить сервер и удалить папку.",
+      "external": [
+        {
+          "name": "pr-review-canvas",
+          "repo": "https://github.com/cursor/plugins",
+          "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+          "path": "cursor-team-kit/skills/pr-review-canvas",
+          "digest": "sha256:6098735c3155b2bce90bec91feae0ce4a18be26dcba58541884a29e69b309aa8",
+          "weight": 82,
+          "verdict": "CAUTION",
+          "approved": "CAUTION, одобрено при добавлении в каталог 2026-11-29: одна LOW (SKILL.md:149, «добавляй свои script-блоки» в собственную страницу). Прочитан целиком (SKILL.md, renderer.js, styles.css, template.html): gh api только на чтение PR, диффы экранируются (esc) и встраиваются в JSON через \\u003c, сервер python3 -m http.server на 127.0.0.1; сети, кроме Google Fonts, и скрытого Unicode нет"
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "harness",
+      "title": "Harness",
+      "q": "Какой Harness установить в проект?",
+      "sub": "Основной агент, под которого настраиваются хуки, команды и MCP. AGENTS.md и навыки общие для всех агентов.",
+      "kind": "answer",
+      "answer": "harness",
+      "options": [
+        {
+          "id": "claude",
+          "title": "Claude Code",
+          "desc": "Все защитные хуки базы работают родным способом.",
+          "tags": [
+            "защита: полная"
+          ],
+          "default": true
+        },
+        {
+          "id": "opencode",
+          "title": "OpenCode",
+          "desc": "Открытый агент с плагинами; хуки базы работают через плагин claude-hooks, Stop — мягко.",
+          "modules": [
+            "opencode"
+          ],
+          "tags": [
+            "защита: через адаптер"
+          ]
+        },
+        {
+          "id": "pi",
+          "title": "Pi",
+          "desc": "Агент с расширениями на TypeScript; хуки базы работают через расширение claude-hooks.",
+          "modules": [
+            "pi"
+          ],
+          "tags": [
+            "защита: через адаптер"
+          ]
+        },
+        {
+          "id": "dsh",
+          "title": "DeepSeek Harness",
+          "desc": "Агент DeepSeek (developer preview); хуки базы работают через его мост и claude_compat.",
+          "modules": [
+            "dsh"
+          ],
+          "tags": [
+            "preview",
+            "защита: через адаптер"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "label": "Совместимость ещё с",
+          "modules": [
+            "pi",
+            "opencode",
+            "dsh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orchestration",
+      "title": "Оркестрация",
+      "q": "Нужен ли оркестратор агентов?",
+      "sub": "Кто раздаёт задачи и следит за агентами-исполнителями.",
+      "kind": "radio",
+      "none": "Без оркестратора",
+      "none_desc": "Работаешь с одним агентом напрямую.",
+      "modules": [
+        "manager",
+        "firstmate",
+        "openrig",
+        "superagent"
+      ]
+    },
+    {
+      "id": "vision",
+      "title": "Видение",
+      "q": "Описать видение проекта сейчас?",
+      "sub": "Ответы лягут в VISION.md твоими словами; агент их не переписывает.",
+      "kind": "vision",
+      "questions": [
+        {
+          "id": "idea",
+          "label": "Что строим — одним-двумя предложениями?",
+          "section": "## Идея (как есть)"
+        },
+        {
+          "id": "who",
+          "label": "Для кого и какую боль снимаем?",
+          "section": "## Для кого и какая у них боль"
+        },
+        {
+          "id": "success",
+          "label": "Как поймём, что получилось?",
+          "section": "## Как понять, что получилось"
+        },
+        {
+          "id": "never",
+          "label": "Чего точно не должно быть?",
+          "section": "## Чего точно не должно быть"
+        },
+        {
+          "id": "known",
+          "label": "Что уже решено или известно (стек, сроки, бюджет, ссылки)?",
+          "section": "## Что уже решено или известно (стек, сроки, бюджет, референсы, ссылки)"
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "Интерфейс",
+      "q": "Будет ли у проекта интерфейс?",
+      "sub": "От ответа зависят шаги «Стек» и «UI-библиотеки».",
+      "kind": "answer",
+      "answer": "ui",
+      "options": [
+        {
+          "id": "yes",
+          "title": "Да, с интерфейсом",
+          "desc": "Сайт, веб-приложение, мобильное или дашборд.",
+          "default": true
+        },
+        {
+          "id": "no",
+          "title": "Нет",
+          "desc": "CLI, бэкенд, библиотека, агент без экрана."
+        }
+      ],
+      "groups": [
+        {
+          "label": "Дополнительно",
+          "modules": [
+            "crewai",
+            "advise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "title": "Стек",
+      "when": "ui",
+      "q": "На чём строим интерфейс?",
+      "sub": "Версии библиотек сверит /stack-check; выбор попадёт в ответы для /kickoff.",
+      "kind": "answer",
+      "answer": "stack",
+      "options": [
+        {
+          "id": "html",
+          "title": "HTML + CSS + JS",
+          "desc": "Максимально просто, без сборки.",
+          "modules": []
+        },
+        {
+          "id": "ts",
+          "title": "TypeScript",
+          "desc": "Без фреймворка.",
+          "modules": [
+            "typescript"
+          ]
+        },
+        {
+          "id": "react",
+          "title": "React для веба",
+          "desc": "Vite или Next.js, TypeScript.",
+          "default": true,
+          "modules": [
+            "shadcn",
+            "react_web",
+            "typescript"
+          ]
+        },
+        {
+          "id": "rn",
+          "title": "React Native / Expo",
+          "desc": "Мобильное приложение.",
+          "modules": [
+            "react_native",
+            "expo",
+            "mobile_ui",
+            "typescript"
+          ]
+        },
+        {
+          "id": "prefab",
+          "title": "Prefab (Python)",
+          "desc": "Дашборды, формы и таблицы на Python, без JS.",
+          "modules": [
+            "prefab"
+          ]
+        },
+        {
+          "id": "help",
+          "title": "Помоги выбрать",
+          "desc": "Стек подберём на /kickoff; потом запусти /start ещё раз, чтобы добавить навыки стека.",
+          "modules": [
+            "advise"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "label": "Навыки стека",
+          "modules": [
+            "typescript",
+            "react_web",
+            "expo",
+            "eas",
+            "mobile_ui",
+            "prefab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "annotation",
+      "title": "Аннотация",
+      "q": "Нужен ли инструмент аннотирования?",
+      "sub": "Агент показывает планы, отчёты и макеты страницей; ты оставляешь пометки прямо на элементах.",
+      "kind": "check",
+      "modules": [
+        "lavish"
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI-библиотеки",
+      "when": "ui",
+      "q": "Какие библиотеки и навыки для UI нужны?",
+      "sub": "Генератор дизайна — один на проект, иначе они спорят; полировка — тоже одна.",
+      "kind": "check",
+      "groups": [
+        {
+          "label": "Генератор дизайна",
+          "kind": "radio",
+          "none": "Не нужно",
+          "modules": [
+            "tastemaker",
+            "hallmark",
+            "taste"
+          ]
+        },
+        {
+          "label": "Аудит и полировка",
+          "kind": "radio",
+          "none": "Не нужно",
+          "modules": [
+            "impeccable",
+            "better"
+          ]
+        },
+        {
+          "label": "Библиотеки",
+          "modules": [
+            "shadcn",
+            "magicui",
+            "react_native",
+            "gsap",
+            "stageshow",
+            "scroll_craft"
+          ]
+        },
+        {
+          "label": "Референсы",
+          "modules": [
+            "awwwards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addons",
+      "title": "Добавки",
+      "q": "Что добавить в проект?",
+      "sub": "Сервисы вокруг работы агента.",
+      "kind": "check",
+      "modules": [
+        "trace",
+        "graft",
+        "context7",
+        "ytkb",
+        "rtk",
+        "mods",
+        "prior_art",
+        "jev_miner"
+      ]
+    },
+    {
+      "id": "reasoning",
+      "title": "Рассуждения",
+      "q": "Усилить рассуждения агента?",
+      "sub": "Меньше недоделок, но больше расход токенов.",
+      "kind": "check",
+      "modules": [
+        "unlazy",
+        "worktree",
+        "goalbuddy",
+        "no_mistakes",
+        "easement"
+      ]
+    },
+    {
+      "id": "qa",
+      "title": "QA",
+      "q": "Как проверяем, что агент всё сделал правильно?",
+      "sub": "Ворота и сценарии в браузере (/qa) уже в ядре. Правила кода и e2e подбираются под стек; установки пакетов агент сделает на /kickoff с твоего «да».",
+      "kind": "check",
+      "groups": [
+        {
+          "label": "Код",
+          "modules": [
+            "oxlint"
+          ]
+        },
+        {
+          "label": "Браузер",
+          "modules": [
+            "playwright",
+            "bombadil"
+          ]
+        },
+        {
+          "label": "Вторая модель",
+          "modules": [
+            "code_review",
+            "codex_tests"
+          ]
+        },
+        {
+          "label": "Настольное приложение",
+          "modules": [
+            "agent_desktop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "Планирование",
+      "q": "Какой каркас планирования?",
+      "sub": "Каркас владеет спецификацией, бэклогом и планами; /kickoff, /next, /ship и ворота работают по его контракту (.agents/planning.json). Дополнения встают поверх любого каркаса.",
+      "kind": "answer",
+      "answer": "planning",
+      "options": [
+        {
+          "id": "builtin",
+          "title": "Встроенный",
+          "desc": "SPEC, ROADMAP, PLAN и бэклог docs/tasks.json через tasks.py; критерии WHEN/THEN, ворота проверяют бэклог.",
+          "default": true
+        },
+        {
+          "id": "openspec",
+          "title": "OpenSpec",
+          "desc": "Живая спецификация в openspec/specs, задача = изменение openspec/changes/<id> (proposal, design, tasks). Заменяет SPEC.md, PLAN.md и tasks.json.",
+          "modules": [
+            "openspec"
+          ],
+          "contract": {
+            "framework": "openspec",
+            "spec": "openspec/specs/",
+            "roadmap": "docs/ROADMAP.md",
+            "plans": "openspec/changes/<id>/",
+            "progress": "docs/PROGRESS.md",
+            "backlog": "openspec/changes/",
+            "add": "OPENSPEC_TELEMETRY=0 openspec new change <id>",
+            "next": "OPENSPEC_TELEMETRY=0 openspec list --json",
+            "start": "OPENSPEC_TELEMETRY=0 openspec instructions apply --change <id> --json",
+            "review": "",
+            "done": "OPENSPEC_TELEMETRY=0 openspec archive <id> --yes",
+            "validate": "OPENSPEC_TELEMETRY=0 openspec validate --all --strict --no-interactive",
+            "rules": [
+              "Задача это изменение `openspec/changes/<id>/` (`proposal.md`, `design.md`, `tasks.md`, `specs/`): заводит его skill `openspec-propose` (фаза 6 `/kickoff`: один срез вехи = одно изменение = один PR), делает `openspec-apply-change` (отмечает `tasks.md`), после влития `openspec-archive-change` сливает дельты требований в `openspec/specs/`. Следующая задача: первое изменение из `openspec list --json`, у которого `completedTasks` меньше `totalTasks`.",
+              "`docs/SPEC.md`, `docs/PLAN.md` и `docs/tasks.json` при этом каркасе не ведутся: две правды о задачах расходятся. Вехи остаются в `docs/ROADMAP.md`, журнал в `docs/PROGRESS.md`, решения TD в `docs/DECISIONS.md`.",
+              "Критерии приёмки это сценарии `#### Scenario` с WHEN/THEN в `specs/` изменения: по ним тесты, `/qa write` и ревью. В PR ссылка на изменение (`openspec/changes/<id>`).",
+              "Телеметрию OpenSpec не включаю: команды с `OPENSPEC_TELEMETRY=0`, на машине `openspec config set telemetry.enabled false`."
+            ]
+          }
+        },
+        {
+          "id": "none",
+          "title": "Без каркаса",
+          "desc": "Бэклога и планов нет: задачу ставишь в чате или issue GitHub. /next не работает, ворота бэклог не проверяют.",
+          "contract": {
+            "framework": "none",
+            "spec": "docs/SPEC.md",
+            "roadmap": "",
+            "plans": "",
+            "progress": "docs/PROGRESS.md",
+            "backlog": "",
+            "add": "",
+            "next": "",
+            "start": "",
+            "review": "",
+            "done": "",
+            "validate": "",
+            "rules": [
+              "Каркаса планирования нет: задачу ставлю я в чате или issue GitHub (`Fixes #N` в PR), её критерии WHEN/THEN пишутся в описании PR. `/next` и фаза 6 `/kickoff` не используются; `docs/ROADMAP.md`, `docs/PLAN.md` и `docs/tasks.json` не ведутся."
+            ]
+          }
+        }
+      ],
+      "groups": [
+        {
+          "label": "Навыки каркаса",
+          "modules": [
+            "openspec"
+          ]
+        },
+        {
+          "label": "Дополнения",
+          "modules": [
+            "grilling",
+            "egm",
+            "plannotator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Скиллы",
+      "q": "Какие навыки поставить?",
+      "sub": "Навыки вызываются по имени; ненужные не занимают контекст.",
+      "kind": "check",
+      "groups": [
+        {
+          "label": "Из базы",
+          "modules": [
+            "stow",
+            "postgres",
+            "deploy",
+            "domain_modeling",
+            "loop_me",
+            "show_me",
+            "claude_handoff",
+            "reverse_engineer"
+          ]
+        },
+        {
+          "label": "Pull request",
+          "modules": [
+            "pr",
+            "before_and_after",
+            "pr_review_canvas"
+          ]
+        },
+        {
+          "label": "Архитектура и дизайн",
+          "modules": [
+            "codebase_design",
+            "improve_architecture",
+            "prototype",
+            "risky_changes"
+          ]
+        },
+        {
+          "label": "Сессия",
+          "modules": [
+            "handoff",
+            "retro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Безопасность",
+      "q": "Какие инструменты безопасности нужны?",
+      "sub": "Шлюз навыков SkillSpector (закреплён на 2.12.0) и защитные хуки входят в ядро и не выключаются: через шлюз проходит каждый внешний навык с шагов выше.",
+      "kind": "check",
+      "modules": [
+        "scanners",
+        "jev",
+        "deepsec",
+        "cyber_skills"
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "Сводка",
+      "q": "Проверь и установи",
+      "sub": "Что встанет в проект и чего не хватает на машине.",
+      "kind": "summary"
+    }
+  ],
+  "settings": [
+    {
+      "match": "crew.py",
+      "modules": [
+        "manager"
+      ]
+    },
+    {
+      "match": "sweep.py",
+      "modules": [
+        "code_review"
+      ]
+    },
+    {
+      "match": "trace.py",
+      "modules": [
+        "trace"
+      ]
+    },
+    {
+      "match": "pre_tool_use_judge.py",
+      "modules": [
+        "jev"
+      ]
+    },
+    {
+      "match": "pre_tool_use_prior_art.py",
+      "modules": [
+        "prior_art"
+      ]
+    },
+    {
+      "match": "rtk",
+      "modules": [
+        "rtk"
+      ]
+    },
+    {
+      "match": "graft",
+      "modules": [
+        "graft"
+      ]
+    },
+    {
+      "match": "context7",
+      "modules": [
+        "context7"
+      ]
+    },
+    {
+      "match": "unlazy",
+      "modules": [
+        "unlazy"
+      ]
+    },
+    {
+      "match": ".agents/scripts/lavish",
+      "modules": [
+        "lavish"
+      ]
+    },
+    {
+      "match": "easement",
+      "modules": [
+        "easement"
+      ]
+    },
+    {
+      "match": "deepsec",
+      "modules": [
+        "deepsec"
+      ]
+    }
+  ],
+  "agents_md": [
+    {
+      "anchor": "Перед первой строкой кода продукта проверяю prior art",
+      "modules": [
+        "prior_art"
+      ]
+    },
+    {
+      "anchor": "спрашиваю у графа: skill `graft`",
+      "modules": [
+        "graft"
+      ]
+    },
+    {
+      "anchor": "Проверки дублирует другая модель: Codex через CLI",
+      "modules": [
+        "code_review"
+      ]
+    },
+    {
+      "anchor": "skill `unlazy` (критерии приёмки",
+      "modules": [
+        "unlazy"
+      ]
+    },
+    {
+      "anchor": "Стек выбран: перед каркасом `/stack-check`",
+      "modules": [
+        "context7"
+      ]
+    },
+    {
+      "anchor": "навык `goal-prep` (GoalBuddy)",
+      "modules": [
+        "goalbuddy"
+      ]
+    },
+    {
+      "anchor": "`/manager <цель>`",
+      "modules": [
+        "manager"
+      ]
+    },
+    {
+      "anchor": "`traces/` пишет хук",
+      "modules": [
+        "trace"
+      ]
+    },
+    {
+      "anchor": "- `loop-me`: спецификации циклов",
+      "modules": [
+        "loop_me"
+      ]
+    },
+    {
+      "anchor": "- `domain-modeling`: глоссарий",
+      "modules": [
+        "domain_modeling"
+      ]
+    },
+    {
+      "anchor": "- `lavish`: запускай через",
+      "modules": [
+        "lavish"
+      ]
+    },
+    {
+      "anchor": "- Дизайн (`tastemaker`, `shadcn`, `magicui`, `react-native-skills`",
+      "modules": [
+        "tastemaker",
+        "shadcn",
+        "magicui",
+        "react_native"
+      ]
+    },
+    {
+      "anchor": "- Вызов Codex (`/total-review`",
+      "modules": [
+        "code_review"
+      ]
+    },
+    {
+      "anchor": "- Если установлен `no-mistakes`",
+      "modules": [
+        "no_mistakes"
+      ]
+    },
+    {
+      "anchor": "- Перед паузой или сменой сессии предлагаю `stow`",
+      "modules": [
+        "stow"
+      ]
+    },
+    {
+      "anchor": "- Для плана, диаграммы или сравнения, которые яснее страницы",
+      "modules": [
+        "lavish"
+      ]
+    },
+    {
+      "anchor": "@.agents/rules/postgres.md",
+      "modules": [
+        "postgres"
+      ]
+    },
+    {
+      "anchor": "Проект без Postgres: уберите строку с postgres.md",
+      "modules": [
+        "postgres"
+      ]
+    },
+    {
+      "anchor": "навык `grilling` (вопросы раундами",
+      "modules": [
+        "grilling"
+      ]
+    },
+    {
+      "anchor": "`/egm:egm-review <файл>`",
+      "modules": [
+        "egm"
+      ]
+    },
+    {
+      "anchor": "`plannotator-annotate`: запускай",
+      "modules": [
+        "plannotator"
+      ]
+    }
+  ],
+  "retired": {
+    "_what": "Модули, которых больше нет в каталоге. Профиль с таким модулем получает преемника (replaced_by), а его внешние навыки и пункт очереди снимаются как у снятого модуля (если навык не правлен вручную).",
+    "anti_slop": {
+      "replaced_by": "oxlint",
+      "title": "anti-slop: строгие правила Oxlint",
+      "why": "автор dmmulroy/anti-slop советует вместо него cloudflare/oxlint-config",
+      "external": [
+        {
+          "name": "install-anti-slop",
+          "digest": "sha256:e21cf094a0739f3a676d0f877da2303867e7d7b9cccc642dbd8b06c4d3429f40"
+        }
+      ],
+      "queue": "anti-slop: в фазе 5 `/kickoff`, когда пресет js-ts поставил Oxlint, сказать человеку, что автор советует вместо него `cloudflare/oxlint-config`; с его «да» по навыку `install-anti-slop`: `node .agents/skills/install-anti-slop/scripts/install.mjs`, `npm install --save-dev --save-exact --ignore-scripts @oxlint/plugins@<та же версия, что у oxlint в lockfile>`, правила в `.oxlintrc.json`, `tools/oxlint/anti-slop/` в игнор Oxlint и в `.prettierignore`. Статическая ступень ворот подхватит правила сама."
+    }
+  }
+}

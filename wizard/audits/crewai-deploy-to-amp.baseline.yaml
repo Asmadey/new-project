@@ -1,0 +1,38 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:fd30396686453272755fc009253da1f5bf7d0785c27c428d8a667c7649d95897
+  rule_id: EA2
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:18f318a958838426597a3dc4c2e9a851e25f4e8952cff15ac88840893d77ade1
+  rule_id: EA2
+  file: references/what-gets-uploaded.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:02584247c400b4126110676e612851ca54dd9b9023cbbf949f15cb743e5adc5f
+  rule_id: EA2
+  file: references/what-gets-uploaded.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:002208a1fb9aedb02ff8683256581438bc877c66ef71045f6144a292d524c058
+  rule_id: EA2
+  file: references/what-gets-uploaded.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:0385255ad8b3e0b81189cc0f87f7a1cbdd665d3bc85d0fa9ce9023b7830e1268
+  rule_id: PE3
+  file: SKILL.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:0efc5188ef637ea3f4788fdbf93cf7c379d5ea4dd4d70ec4575490255e5192dc
+  rule_id: PE3
+  file: references/validate-checks.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:c497d629571bad207b2d11c4f6de43c5ec4c099146a9e48bb2afa050fd7ccb16
+  rule_id: PE3
+  file: references/what-gets-uploaded.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'
+- hash: sha256:1bf0cba8fa512dfeacdd524d34c8781a1a320a877a89b84292359dec8abe02d2
+  rule_id: PE3
+  file: references/what-gets-uploaded.md
+  reason: 'Read 2026-11-28: .env lines document which files are excluded from or required for a CrewAI AMP upload.'

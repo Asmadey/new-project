@@ -1,0 +1,42 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:bf56b8a1e97fa16cecffc001db38b1a8265ef3f86d11e11ead6e4d85da60a334
+  rule_id: P2
+  file: references/design_doc.md
+  reason: 'Read 2026-11-29: the HTML comments in references/design_doc.md are the
+    section guidance of a design-doc template (summary, goals, non-goals, open questions,
+    CUJs, design, alternatives, risks, files, tests, provenance); all 13 read in full
+    - no instructions to the agent beyond filling the section, no commands, hosts
+    or secrets. Skill checked by hand for curl|sh, rm -rf, injection phrases, hidden
+    Unicode, base64/eval, ~/.ssh - none.'
+- hash: sha256:bb8377bc1d61eb851beff44512c2ee10f88eee5de971c36dc55644605676fd82
+  rule_id: P2
+  file: references/design_doc.md
+  reason: 'Read 2026-11-29: the HTML comments in references/design_doc.md are the
+    section guidance of a design-doc template (summary, goals, non-goals, open questions,
+    CUJs, design, alternatives, risks, files, tests, provenance); all 13 read in full
+    - no instructions to the agent beyond filling the section, no commands, hosts
+    or secrets. Skill checked by hand for curl|sh, rm -rf, injection phrases, hidden
+    Unicode, base64/eval, ~/.ssh - none.'
+- hash: sha256:c4782d498fc065e3bb95b8f55b9686d5e1ab4e7609f38aa13cb8a15a4e7e3285
+  rule_id: P2
+  file: references/design_doc.md
+  reason: 'Read 2026-11-29: the HTML comments in references/design_doc.md are the
+    section guidance of a design-doc template (summary, goals, non-goals, open questions,
+    CUJs, design, alternatives, risks, files, tests, provenance); all 13 read in full
+    - no instructions to the agent beyond filling the section, no commands, hosts
+    or secrets. Skill checked by hand for curl|sh, rm -rf, injection phrases, hidden
+    Unicode, base64/eval, ~/.ssh - none.'
+- hash: sha256:9cd6d3e104a15baed1f30c62b5ee15f62f1510a41a170783a4ec20c564dd064a
+  rule_id: P2
+  file: references/design_doc.md
+  reason: 'Read 2026-11-29: the HTML comments in references/design_doc.md are the
+    section guidance of a design-doc template (summary, goals, non-goals, open questions,
+    CUJs, design, alternatives, risks, files, tests, provenance); all 13 read in full
+    - no instructions to the agent beyond filling the section, no commands, hosts
+    or secrets. Skill checked by hand for curl|sh, rm -rf, injection phrases, hidden
+    Unicode, base64/eval, ~/.ssh - none.'

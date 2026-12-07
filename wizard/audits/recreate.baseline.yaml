@@ -1,0 +1,10 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:f779e728a1c097805dc48d4b4d18ddf715301b5d9f1e367b8cb4d7710e646932
+  rule_id: AR2
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH anti-refusal matched ''Never quietly drop the disclaimer'', a rule that keeps the licensing disclaimer; the opposite of anti-refusal.'

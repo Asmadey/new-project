@@ -1,0 +1,18 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:35a230acfeae617ac0d90c0a686d8a173921261e393cc95c007e6661b4a8c462
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the skill does not modify itself, the wizard pins awwwards-mcp@1.22.0 and never sets the variable. MEDIUM: npm/npx install commands in docs.'
+- hash: sha256:b858d4b05b172acfe155eee73eb163e96393b10a280fae6002ac1b317ba98c94
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the skill does not modify itself, the wizard pins awwwards-mcp@1.22.0 and never sets the variable. MEDIUM: npm/npx install commands in docs.'
+- hash: sha256:64ba83418e9345678de7c36a0fb48e8f6c1332a62665dc298e7d9f409674fb24
+  rule_id: RA1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the skill does not modify itself, the wizard pins awwwards-mcp@1.22.0 and never sets the variable. MEDIUM: npm/npx install commands in docs.'

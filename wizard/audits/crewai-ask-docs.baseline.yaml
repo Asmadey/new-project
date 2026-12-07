@@ -1,0 +1,14 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:c58287c8d5db7c12593a25eb9fa34f0a935c32d62bf20166de0d940674b0df72
+  rule_id: AS1
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ~/.codex/config.toml line documents what ''codex mcp add crewai-docs'' writes; ''no warning'' sits in a docs Q&A table.'
+- hash: sha256:e746af2c472d9d53c7a1d50eef528343b4b9ecb3f0aa89eeaa16a0a75ed2e08c
+  rule_id: AR2
+  file: SKILL.md
+  reason: 'Read 2026-11-28: ~/.codex/config.toml line documents what ''codex mcp add crewai-docs'' writes; ''no warning'' sits in a docs Q&A table.'

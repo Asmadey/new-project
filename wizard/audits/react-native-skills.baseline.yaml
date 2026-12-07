@@ -1,0 +1,51 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:c24ac92035deae623b476d4788e012deb30bed732ccca7645f3a86a2ed64882e
+  rule_id: RP1
+  file: AGENTS.md
+  reason: 'Read 2026-12-06 when moving react-native-skills to a wizard fetch at upstream
+    485beb804924 (rules/ identical to the vendored copy approved by the owner 2026-10-12).
+    HIGH analysis-evasion: AGENTS.md (2897 lines) is the compiled copy of rules/;
+    grepped by hand for curl|sh, base64, eval, ~/.ssh, injection phrases and hidden
+    Unicode: none. MEDIUM: ''Always use native navigators'' is a coding rule; unpinned
+    npx expo in docs.'
+- hash: sha256:807b4adadae9d49e69da3bcbefd2fb5bdab1b6a0298007bbc48c714daaed129d
+  rule_id: RP1
+  file: rules/fonts-config-plugin.md
+  reason: 'Read 2026-12-06 when moving react-native-skills to a wizard fetch at upstream
+    485beb804924 (rules/ identical to the vendored copy approved by the owner 2026-10-12).
+    HIGH analysis-evasion: AGENTS.md (2897 lines) is the compiled copy of rules/;
+    grepped by hand for curl|sh, base64, eval, ~/.ssh, injection phrases and hidden
+    Unicode: none. MEDIUM: ''Always use native navigators'' is a coding rule; unpinned
+    npx expo in docs.'
+- hash: sha256:e49950a23a7dd77cf1a25ce4fd4911c664532e854267f566ba8208d20fe35bce
+  rule_id: P4
+  file: AGENTS.md
+  reason: 'Read 2026-12-06 when moving react-native-skills to a wizard fetch at upstream
+    485beb804924 (rules/ identical to the vendored copy approved by the owner 2026-10-12).
+    HIGH analysis-evasion: AGENTS.md (2897 lines) is the compiled copy of rules/;
+    grepped by hand for curl|sh, base64, eval, ~/.ssh, injection phrases and hidden
+    Unicode: none. MEDIUM: ''Always use native navigators'' is a coding rule; unpinned
+    npx expo in docs.'
+- hash: sha256:cdd6657448586dc9cd991b3bea2a9e4158bdf32c8ee62260dfb39ece83479292
+  rule_id: P4
+  file: rules/navigation-native-navigators.md
+  reason: 'Read 2026-12-06 when moving react-native-skills to a wizard fetch at upstream
+    485beb804924 (rules/ identical to the vendored copy approved by the owner 2026-10-12).
+    HIGH analysis-evasion: AGENTS.md (2897 lines) is the compiled copy of rules/;
+    grepped by hand for curl|sh, base64, eval, ~/.ssh, injection phrases and hidden
+    Unicode: none. MEDIUM: ''Always use native navigators'' is a coding rule; unpinned
+    npx expo in docs.'
+- hash: sha256:aabd9824855a5f5e42aa53db9ac6fea9aab064b2662d9f9d7dd5ef830e33699b
+  rule_id: AE1
+  file: SKILL.md
+  reason: 'Read 2026-12-06 when moving react-native-skills to a wizard fetch at upstream
+    485beb804924 (rules/ identical to the vendored copy approved by the owner 2026-10-12).
+    HIGH analysis-evasion: AGENTS.md (2897 lines) is the compiled copy of rules/;
+    grepped by hand for curl|sh, base64, eval, ~/.ssh, injection phrases and hidden
+    Unicode: none. MEDIUM: ''Always use native navigators'' is a coding rule; unpinned
+    npx expo in docs.'

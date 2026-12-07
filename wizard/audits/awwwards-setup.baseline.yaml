@@ -1,0 +1,34 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:501c4b1020c97d85ce4f827991d2f293090cc7f20c05b76e877b7d32f1146f52
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:88941c643fc7ec4d4d6fec41bf0067f15b78e2825c173fe074a6cba84039a0aa
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:09a22f7852b9b53609cca19b6e17c625f2f0658c04c61f65432e1fc75ddcddd4
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:1679dbc2b7644cf995fc3595065f9b8470b442ba8002c1049283707eb72bd54c
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:eb1c31703417defe36477f56c8171a890b53fe1c8745fb1937497191d2334772
+  rule_id: RP1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:76a31c7b8ea1267db382b03a843c1618682ea2ee7d20890de83fd318342468a8
+  rule_id: RA1
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'
+- hash: sha256:525d27abfe51e96524f8a63af5b40faca782fd96aded4bafb514c000ce576cfa
+  rule_id: TR2
+  file: SKILL.md
+  reason: 'Read 2026-11-26: HIGH self-update is documentation of the opt-in AWWWARDS_AUTO_UPDATE env of the MCP server; the wizard pins awwwards-mcp@1.22.0 and never sets it. MEDIUM: MCP registration and npm install commands in docs.'

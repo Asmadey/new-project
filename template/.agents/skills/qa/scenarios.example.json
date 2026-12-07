@@ -1,0 +1,20 @@
+{
+  "base_url": "http://localhost:3000",
+  "scenarios": [
+    {
+      "name": "home-opens",
+      "path": "/",
+      "goals": ["If a cookie banner is shown, accept it.", "Stop when the main page content is visible."],
+      "expect": {"title_contains": ["<app name>"], "text_absent": ["Application error", "404"]}
+    },
+    {
+      "name": "signup",
+      "path": "/",
+      "goals": [
+        "Open the sign-up form.",
+        "Create an account with email qa+signup@example.test and password Test-pass-123, then submit."
+      ],
+      "expect": {"url_path": "/dashboard", "text_contains": ["Welcome"], "text_absent": ["Something went wrong"]}
+    }
+  ]
+}
