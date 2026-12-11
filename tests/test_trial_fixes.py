@@ -103,8 +103,9 @@ class Js_ts_files(unittest.TestCase):
         # apply.py keeps fetched skills in <base>/cache; update() skips when `git status` is not empty.
         import subprocess
         root = TPL.parent
-        r = subprocess.run(["git", "-C", str(root), "check-ignore", "-q", "cache/skills/x/SKILL.md"])
-        self.assertEqual(r.returncode, 0, "cache/ must be ignored, otherwise new-project never updates the base")
+        for path in ("cache/skills/x/SKILL.md", "plugins/tokeneconomizer/x", "plugins/egm/x"):
+            r = subprocess.run(["git", "-C", str(root), "check-ignore", "-q", path])
+            self.assertEqual(r.returncode, 0, "%s must be ignored, otherwise new-project never updates the base" % path)
 
     def test_kickoff_tells_the_agent_to_write_the_files_before_the_first_gate_run(self):
         s = phase_5()
