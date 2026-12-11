@@ -54,6 +54,7 @@
   .tg { font-size: 10.5px; padding: 1px 7px; border-radius: 9999px; background: var(--field); color: var(--f60); font-weight: 400; white-space: nowrap; }
   .tg.rec { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
   .tg.tok { background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--warn); }
+  .tg.exp { border: 1px dashed var(--warn); color: var(--warn); }
   textarea { width: 100%; font: inherit; color: var(--fg); background: var(--field); border: 0; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--f10); padding: 8px 10px; resize: vertical; min-height: 38px; }
   textarea:focus { outline: none; box-shadow: inset 0 0 0 2px var(--accent); }
   .vq { margin-top: 10px; } .vq label { display: block; font-weight: 500; margin-bottom: 4px; }

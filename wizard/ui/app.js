@@ -120,6 +120,7 @@ function moduleCard(id, kind) {
   const tags = [];
   if (m.default && !S.installed) tags.push(tag("рекомендуем", "rec"));
   if (m.tokens) tags.push(tag("+токены", "tok"));
+  if (m.experimental) tags.push(tag("эксп.", "exp"));
   if (isInst) tags.push(tag("установлен"));
   const note = m.note ? `<div class="warn">${esc(m.note)}</div>` : "";
   return optCard({ kind, on: chosen.has(id), title: m.title, desc: m.desc, tags, extra: needsLine(m) + note,

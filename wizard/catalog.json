@@ -1115,6 +1115,34 @@
         }
       ]
     },
+    "tokeneconomizer": {
+      "step": "addons",
+      "title": "TokenEconomizer",
+      "default": false,
+      "experimental": true,
+      "tokens": true,
+      "desc": "Плагин Microsoft к агенту: запоминает факты о репозитории (micro-skills), убирает инструменты, которые проект не использует (tool pruning), и сбивает ход, зациклившийся на одних ошибках (loop guard). Экспериментальный: судья и предлагатель — вызовы haiku через твой CLI, списываются с твоей подписки. Пересекается со Stop-хуком unlazy (loop guard) и навыком refine (micro-skills).",
+      "paths": [],
+      "tools": [
+        "git",
+        "python3"
+      ],
+      "harness": [
+        "claude",
+        "pi"
+      ],
+      "note": "Ставится на машину, не в проект: на /kickoff с твоего «да» клон на проверенном коммите в ~/.new-project/plugins/tokeneconomizer (клон должен остаться), затем плагин Claude Code или пакет Pi. Состояние — ~/.tokeneconomizer, в проекте пишет только .claude/settings.local.json.",
+      "plugin": {
+        "name": "tokeneconomizer@tokeneconomizer",
+        "repo": "https://github.com/microsoft/TokenEconomizer",
+        "tag": "main@2026-12-01 (версия пакета 0.1.0; релиз v0.1.0 не знает Claude Code новее 2.1.310)",
+        "commit": "7993da53b42288263e2837c96707a2fc30f90066",
+        "verdict": "CAUTION",
+        "baseline": "wizard/audits/tokeneconomizer.baseline.yaml",
+        "approved": "CAUTION, разобрано при добавлении в каталог 2026-12-11: проверены plugin/ и lib/tokeneconomizer (по ссылке), 41 HIGH прочитаны: rm -rf ~/.tokeneconomizer в README — инструкция удаления; копии os.environ уходят только в CLI агента самого человека (claude -p без инструментов, --max-turns 1, во временной папке) или в свой bootstrap; keyring/.env.local/sudo — регулярки, распознающие команды в loop guard; ~/.claude/settings.json читается только для поиска хука rtk. Сетевых библиотек нет (только заглушка на 127.0.0.1 для пробы Copilot), curl|sh, base64/eval, ~/.ssh нет. Модель вызывается через CLI агента и списывается с подписки"
+      },
+      "uninstall": "плагин на машине: в каждом репозитории /tokeneconomizer:toolprune restore, затем claude plugin uninstall tokeneconomizer@tokeneconomizer и claude plugin marketplace remove tokeneconomizer (Pi: pi remove ~/.new-project/plugins/tokeneconomizer), rm -rf ~/.new-project/plugins/tokeneconomizer; выученное — rm -rf ~/.tokeneconomizer, если плагин не стоит в другом агенте"
+    },
     "pi": {
       "step": "harness",
       "title": "Pi",
@@ -2415,7 +2443,8 @@
         "rtk",
         "mods",
         "prior_art",
-        "jev_miner"
+        "jev_miner",
+        "tokeneconomizer"
       ]
     },
     {

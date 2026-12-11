@@ -594,6 +594,63 @@ class Orchestration(unittest.TestCase):
         self.assertEqual(run_apply("doctor", d)[0], 0)
 
 
+class TokenEconomizer(unittest.TestCase):
+    """microsoft/TokenEconomizer: an experimental machine-wide plugin, off by default, installed on /kickoff after a yes."""
+    MOD = CATALOG["modules"]["tokeneconomizer"]
+
+    def queue(self, harness):
+        d = tmp() / "p"
+        prof = d.parent / "te.json"
+        prof.write_text(json.dumps({"modules": ["tokeneconomizer"], "answers": {"harness": harness}}))
+        code, out = run_apply("copy", d, "--profile", prof)
+        self.assertEqual(code, 0, out)
+        self.assertEqual(run_apply("doctor", d)[0], 0)
+        return d, (d / wizard.QUEUE).read_text()
+
+    def test_catalog_card(self):
+        addons = next(s for s in CATALOG["steps"] if s["id"] == "addons")
+        self.assertIn("tokeneconomizer", addons["modules"])
+        m = self.MOD
+        self.assertFalse(m["default"])
+        self.assertTrue(m["experimental"] and m["tokens"])
+        self.assertEqual(m["paths"], [])  # nothing lands in the project from the base
+        self.assertEqual(m["harness"], ["claude", "pi"])  # the upstream-supported harnesses the wizard offers
+        self.assertEqual(m["plugin"]["repo"], "https://github.com/microsoft/TokenEconomizer")
+        for word in ("haiku", "подписк", "unlazy", "refine"):
+            self.assertIn(word, m["desc"])
+        self.assertIn("tokeneconomizer", m["uninstall"])
+        self.assertIn('tag("эксп.", "exp")', (ROOT / "wizard/ui/app.js").read_text())
+        self.assertIn('"experimental"', (ROOT / "wizard/serve.py").read_text())  # the server passes the flag to the UI
+
+    def test_claude_queue_pins_the_commit_and_installs_the_plugin(self):
+        d, queue = self.queue("claude")
+        line = next(l for l in queue.splitlines() if "TokenEconomizer" in l)
+        commit = self.MOD["plugin"]["commit"]
+        for needle in ("«да»", "checkout --detach " + commit, "rev-parse HEAD", "~/.new-project/plugins/tokeneconomizer",
+                       "claude plugin marketplace add", "claude plugin install tokeneconomizer@tokeneconomizer", "Codex", "envfacts"):
+            self.assertIn(needle, line)
+        self.assertNotIn("pi install", line)
+        self.assertNotIn("curl", line)
+        self.assertFalse((d / ".claude/settings.local.json").exists())
+
+    def test_pi_queue_uses_pi_install_from_the_pinned_clone(self):
+        _, queue = self.queue("pi")
+        line = next(l for l in queue.splitlines() if "TokenEconomizer" in l)
+        self.assertIn("pi install ~/.new-project/plugins/tokeneconomizer", line)
+        self.assertIn(self.MOD["plugin"]["commit"], line)
+        self.assertNotIn("claude plugin", line)
+
+    def test_removal_keeps_the_plugin_on_the_machine_with_a_hint(self):
+        d, _ = self.queue("claude")
+        prof = d.parent / "none.json"
+        prof.write_text(json.dumps({"modules": [], "answers": {"harness": "claude"}}))
+        code, out = run_apply("copy", d, "--profile", prof)
+        self.assertEqual(code, 0, out)
+        self.assertIn("MACHINE_KEPT TokenEconomizer", out)
+        self.assertIn("claude plugin uninstall tokeneconomizer@tokeneconomizer", out)
+        self.assertNotIn("TokenEconomizer", (d / wizard.QUEUE).read_text())
+
+
 class StackModules(unittest.TestCase):
     def test_stack_options_bring_modules_that_fit_them(self):
         stack = next(s for s in CATALOG["steps"] if s["id"] == "stack")

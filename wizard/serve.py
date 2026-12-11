@@ -58,7 +58,7 @@ class Wizard:
         for mid, mod in cat["modules"].items():
             tools |= set(mod.get("tools", []))
             keys |= set(mod.get("keys", []))
-            modules[mid] = {k: mod.get(k) for k in ("title", "desc", "default", "tokens", "tools", "keys", "step", "note", "harness", "when")}
+            modules[mid] = {k: mod.get(k) for k in ("title", "desc", "default", "experimental", "tokens", "tools", "keys", "step", "note", "harness", "when")}
             modules[mid]["weight"] = wizard.module_weight(mod)
         have_keys = env_keys(self.project / ".env") | env_keys(wizard.TEMPLATE / ".env")
         return {

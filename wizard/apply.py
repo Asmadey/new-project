@@ -559,6 +559,19 @@ def queue_items(answers, catalog, vision_written, mods=()):
         todo.append("OpenSpec: каркас записан в `.agents/planning.json` и раздел «Каркас планирования» `AGENTS.md`, навыки `openspec-*` уже в `.agents/skills`. `node --version` (нужен ≥ 22.20); с «да» человека `npm install -g --ignore-scripts @fission-ai/openspec@2.2.0`, `openspec --version` = 2.2.0, `openspec config set telemetry.enabled false`, затем в корне проекта `OPENSPEC_TELEMETRY=0 openspec init --tools none` (создаёт `openspec/specs`, `openspec/changes`, `openspec/config.yaml`; навыки не пишет, они уже стоят). Ворота проверяют бэклог `openspec validate`: в CI поставить тот же CLI той же версии. Фазу 6 `/kickoff` вести по разделу каркаса в `AGENTS.md`.")
     if "egm" in mods:
         todo.append("EGM (плагин Claude Code, тег v0.1.1, коммит dea7761de06ce5b51c177ebb9bba0469f24af5a4): с «да» человека `git clone --depth 1 --branch v0.1.1 https://github.com/google/elephant-goldfish-model ~/.new-project/plugins/egm`, `git -C ~/.new-project/plugins/egm rev-parse HEAD` должен дать этот коммит (иначе удалить папку и не ставить), затем `claude plugin marketplace add ~/.new-project/plugins/egm --scope local` и `claude plugin install egm@egm --scope local`, перезапуск сессии. Скрипты и тесты репозитория не запускать.")
+    if "tokeneconomizer" in mods:
+        te, commit = "~/.new-project/plugins/tokeneconomizer", catalog["modules"]["tokeneconomizer"]["plugin"]["commit"]
+        item = ("TokenEconomizer (эксп., плагин на машину, коммит %s): с «да» человека `git clone https://github.com/microsoft/TokenEconomizer %s`, "
+                "`git -C %s checkout --detach %s`, `git -C %s rev-parse HEAD` должен дать этот коммит (иначе удалить папку и не ставить); клон не удалять, плагин работает из него. " % (commit, te, te, commit, te))
+        if answers.get("harness") == "pi":
+            item += "Pi (`pi --version`, проверен 1.2.0–1.5.2): `pi install %s`, в новой сессии `/te status`. " % te
+        else:
+            item += ("Claude Code (`claude --version`, проверен 2.1.300–2.1.329): `claude plugin marketplace add %s` и `claude plugin install tokeneconomizer@tokeneconomizer`, "
+                     "перезапуск сессии, `/tokeneconomizer:status`, один раз `/tokeneconomizer:toolprune refresh-catalog`. " % te)
+        item += ("Состояние в `~/.tokeneconomizer` общее для всех агентов: если плагин уже стоит в другом агенте (Codex), его не трогать. Скрипты и тесты репозитория не запускать. "
+                 "Сказать человеку: экспериментальный; судья и предлагатель вызывают haiku через его CLI и тратят подписку; micro-skills оставить в `envfacts` (без платных вызовов); "
+                 "loop guard пересекается со Stop-хуком `unlazy`, micro-skills — с навыком `refine`.")
+        todo.append(item)
     if "plannotator" in mods:
         todo.append("Plannotator: бинарь ставится на машину, не в проект; навык `plannotator-annotate` написан под 0.29.7. `plannotator --version`; нет: с «да» человека `gh release download v0.29.7 -R backnotprop/plannotator -p 'plannotator-<darwin|linux>-<arm64|x64>' -p 'plannotator-<darwin|linux>-<arm64|x64>.sha256'`, `shasum -a 256` бинаря совпадает с первым словом `.sha256`, `gh attestation verify plannotator-<платформа> -R backnotprop/plannotator`, затем `install -m 755 plannotator-<платформа> ~/.local/bin/plannotator`. Установщик с сайта и плагин с хуками на plan mode не ставить. В окружение агента `PLANNOTATOR_SHARE=disabled NO_ANON_PING=1 PLANNOTATOR_JINA=0`: планы не уходят на plannotator.ai, без пинга и Jina.")
     if "crewai" in mods:

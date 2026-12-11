@@ -56,6 +56,7 @@
 | `integrations/jev-compaction/types/claude-code.d.ts` | — | сгенерирован Claude Code командой `/plugin-types` | условия распространения не заявлены | **в публичную выгрузку не входит** (`scripts/release-public.sh`); пересоздать: `/plugin-types` |
 | `template/.agents/rules/scope.md`, `template/harness/ci.py`, навык `kickoff` | c | идеи [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) (лицензии нет); текст и код свои, ничего не скопировано | — | своё, источник идей указан в файлах |
 | `template/.agents/rules/pitfalls.md`, `testing.md`, `scope.md`, `template/.agents/scripts/sweep.py`, навык `refine` | c | идеи [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent), пересказаны своими словами | — | своё, источник идей указан в файлах |
+| плагин TokenEconomizer (модуль визарда `tokeneconomizer`, эксп.) | — | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) @ `7993da53b422` | MIT, © 2026 Microsoft | можно; в базе не хранится и визард его не копирует: на `/kickoff` с «да» человека клонируется на машину в `~/.new-project/plugins/tokeneconomizer` на этом коммите (лицензия в клоне), разбор сканера: `wizard/audits/tokeneconomizer.baseline.yaml` |
 | навык `manager` | c | облегчённая идея [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) на примитивах Claude Code; текст свой | — | своё |
 
 ## Навыки, которые визард скачивает сам

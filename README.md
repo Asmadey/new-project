@@ -77,7 +77,7 @@ curl -fsSL https://raw.githubusercontent.com/Asmadey/new-project/main/install.sh
 | Стек | выбор: HTML + CSS + JS, TypeScript, **React для веба**, React Native / Expo, Prefab (Python), Помоги выбрать; модули: TypeScript, React для веба (Vercel), Expo, Публикация через EAS, Мобильные UX-паттерны, Prefab UI (Python) |
 | Аннотация | **Lavish** |
 | UI-библиотеки | **tastemaker**, hallmark, design-taste-frontend, **impeccable**, better-interface, shadcn/ui, Magic UI, React Native / Expo, GSAP, stageshow, scroll-craft, **Awwwards** |
-| Добавки | **Трейсы в JSONL**, **Graft**, **context7**, **yt-ai-kb**, **RTK**, **Моды**, Prior art до кода, jev-miner |
+| Добавки | **Трейсы в JSONL**, **Graft**, **context7**, **yt-ai-kb**, **RTK**, **Моды**, Prior art до кода, jev-miner, TokenEconomizer (эксп.) |
 | Рассуждения | **unlazy**, **worktree-create**, **GoalBuddy**, no-mistakes, easement |
 | QA | **Oxlint**, **E2E Playwright**, Фаззинг интерфейса (Bombadil), **Ревью второй моделью (Codex)**, Codex пишет приёмочные тесты, Десктоп-QA (agent-desktop) |
 | Планирование | выбор: **Встроенный**, OpenSpec, Без каркаса; модули: Навыки OpenSpec, **grilling**, EGM, Plannotator |

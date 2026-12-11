@@ -1,0 +1,1821 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.12.0
+rules: []
+fingerprints:
+- hash: sha256:9d5a21cccf92bd080ddd335b37e3bffae03cad3b731c0e3c377a9cd503bedd74
+  rule_id: AST4
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:e3e3a6a1fb83d5796d759c5f6887d35ce01f762debdd32c2cfbb4e9399f2b63b
+  rule_id: AST4
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4a02bbb7cbd901bf7087ad74b1508bd8c19b2c8ec0b0b810d0496971b97b9e34
+  rule_id: AST7
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:77c2ec8a9e3270405608aa901f5a4bbbeddd255aba28095b0f2472e0dc83e174
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/config.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:067d2e08c2160dc1411854c6afe1fe496cb3d598486fdac5863fba2fcc685725
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/config.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:2e4e90c1ba861a3a7e44602ee328801f820cbef1eda8e1f50c4b740faedb6dc7
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/context.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:70d89293319c68f4699892dbef02894f696dead51b036b37e64fffffa16ca059
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/denylist.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d9ac20116bd14e39af2f2e5507f8ef3486ac8fa1cbd5b7e93febf7434c538e73
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/denylist.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1fa6f61456ad4a26e677667711a76a722d31f921ec2690623640af8fe917913b
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/hosts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4a209afa8263c2b7e6c0213234c3778af9a2fedd3ce2717cbe1ba1b77dddbdad
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/hosts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:3d39fdd108e7659f3d76a65d73f2606142d5500cdfadf4ff0f413f7df913247d
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:aadf90594d1c11af96f0eaa4d137b293884befa4488b77472f4f965c7a4e3dee
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c926e479cd32ff3bb2258621aa50673a5010a525d7bfc0615f132debf6a0cd35
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:53b18c92d088e40d1f598b55689649e14467b93f76404ee831b04995d97a6fc9
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:7bab3765297aefd3cc41a4b167946e6740c1e284a8c4c5981c75eb748b03804c
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/repomap.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:ef8020e8c51ff7d9311b1de4019323cd5471a001d667bad04567fc82e301f79a
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/repomap.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:2580fdf8d4e3e66d5593fba8a0f80cf7120674a41a00f407bbe8d18c80a36f53
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/repomap.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c2f5b88ffdcd85679bb4164e8fa043c68f3eaca9b1f443cea0ca5012d9ca97a9
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/repomap_gen.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:02ec78c24f5e6b70550cf34dd8f595dde8e8e33dd91054d55f40ce8085aede53
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/repos.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4d731886736ee2bb9c4eb55fef6d323869457e0e9356454ac76673873fe81534
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/repos.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:53e6346d50cbcd9320b1f0a89dd369d46d4b6222267505288b0117ae0072ebd7
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b2beb1ac24f7eba726db0f847659c10fd3c2a8d66a6f206c65dfdcaacea0c54e
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b4c6f43a8ed1a4f747eed9a94652e3a0c987fcdf05032dca579c88e96096ad72
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4319c704da06e19cca64966da91a6a3cc0fdbefdda3096fff54277f3dc0a50cf
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:0539036f15268e19af1170b855a5652c0b02ca7d8c0809e097702ab80e286b6b
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:e6866ecb16a8e752e119cd3bee33c15757cd2cf6255970bb45556d29ddfe7d54
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:835536c083a0e51a7a00ae140e7412d181d65783c56def5f7e447d2fe0678f4d
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:30199e164fa2b197b0d96b237d50e82325ff8c845f4dd860e2d6f152fa779a82
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:339a03f8f007a0586699786ae97643cf3b76dc21f189fa6769f3b8bc12441d1a
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:737843b9fe7162c324eae8ce5413e9cc53d6b52eb19eedbc168169a430a768d5
+  rule_id: AST7
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:fcb51743993594db131c83406ad0a3488dd6ba0ffd564cafb6d48ab930a0dad1
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d584ffddfdb4d6710fbdb2965fe4c9935539952435fb4252771cd9e409167b95
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:adebad9b7c472d04cf523578230561776282032578aa76c53e57620638415d54
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:a27d2c0b52ffd5385de76c3c05d5334e8f56d365171973357aacd1caafbf6c77
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:583549f6e4643d7b0b6c651882ba86f860ee000bbc81d8514793214ca6e6fbc7
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:7e079a55cedaf6a4826004efcb311cf536970b1a69c2a7e87b3b2273786cc406
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:61d72c85e18b2247d55d523af150afb66a32e8e5aaeba89653d1fd97608cf3eb
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1a51d9abcea33f42dc34976ae69277d7615ac297173e63a3f24ce720540773e0
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:a374340bbaf913f44c586be4c6725b5e574cf8e879ec06f71c9984711aa568fa
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:af5338081cae7b99fef9260dde657fa1662e134875105a319d51c98368763df7
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b06d267fbed927a01855d7a5291c1b6f608a206b9363acda864145fd4d7bf039
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4d39f3e795e31f3c87478cd8fbd0ecaaec9dcf6ca528b7a366ea7e4635c21a40
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:3d75fa9604ec092ddc1760319951eef07513a1fabed0e26f023934082e85db1a
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d5e5b5636e6ee434a343bf6bd4bb0fa56912b18be1fd644626320399ce846593
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:780655da65be625543dbd2029e240cfa3542639069a05f4b16ea426232e58e1d
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/winspawn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:0aa304a2a81f6d3d44d64b5c551cb7f8d7c95f8f60ff72326c83ef10d1a089bd
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/winspawn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:05cc1434fcbcd194819a6742fa769894b7cf11a3890827d3dff1a0d27d1c7ba9
+  rule_id: AST4
+  file: lib/tokeneconomizer/plugin/winspawn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d739bd70496b80aac1af5cee27c00214cf8c083c5a42da05374d9dc3fb5b9a2b
+  rule_id: TT1
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1f2775efa518ce04460a9e7c201f44443366f738721e9b76c29d779e8ad1e5d0
+  rule_id: TT1
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:62d265d9cbaba37871b096438aaf317752f6688baaa6908b35de9e33907566ab
+  rule_id: TT2
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:8864ff2b135645b9f99edbf7d9efa88fe8afb2b414cfb7ce2220c31c1c4171f7
+  rule_id: TT2
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:6ac72e206ec02b4f69e7fa92d013372540fe49143e4f72bd651782ba269da8cf
+  rule_id: TT2
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:a63dcc70fda6374cff0e623b81e3aca191bcf9d87721f91394cf9bbc104c20cf
+  rule_id: TT2
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:919c26d44aca82422f14d40a2d9dad93860d50818e40a483e3967108c9b72bf5
+  rule_id: BH1
+  file: hooks/hooks.json
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:edc6cea596f8e57b75387bf5453d219692ae47a11aec01788d3f6e1967f179a1
+  rule_id: RP1
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:9f4424b24349b631131be52e9ac4c0ace0cb8a3e157981662d334cafa2c45ed9
+  rule_id: RP1
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:3266d4f8881ba096ff042253a3640688bbfafa4ff92b64db52d8721d878c1ed6
+  rule_id: RP1
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1f99510a5227322061bbf239b6be38c2e2be9742067d660233f6f2aaa977b036
+  rule_id: RP1
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:914a007c80c1f87e93a8183771883f73df4f941db1f05df651b46f601a8066dd
+  rule_id: RP1
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:2be301d6fa7a8202cdf7dc96dfb539b589102f6b5c5eb8998fa3309672526ea7
+  rule_id: RP1
+  file: lib/tokeneconomizer/microskills/envfacts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4b76ca3ba784b18960f432d2ee348c5b715797f5cc2d7d1e3c2131333368a402
+  rule_id: AS3
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:78a0e08fadf89ba4e0e1c851a5bf7e74ad937f4a449d378ec6d4e353505d4363
+  rule_id: AS1
+  file: lib/tokeneconomizer/plugin/cli.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d4c48895604073cdbca95606bf0c9852eb6af81b1f3ef1e6483cfb7697827b9d
+  rule_id: AS1
+  file: lib/tokeneconomizer/plugin/denylist.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d2b2c624d5c148d5b6bdbabe477c64a6ad4bc51a43e13f8548f6b378e0569481
+  rule_id: AS1
+  file: lib/tokeneconomizer/plugin/denylist.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:ed9f5519a369658a60fe47730137e93a882ba58f2f8b92e1e8c478cbb79276ac
+  rule_id: AR2
+  file: lib/tokeneconomizer/loopguard/rules.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:8966d05c8a669db0a34511abe3c0975ccbb8fcded0d89f1e0df788f3e463b5b7
+  rule_id: E2
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:ff983d9faf8b5c0758cc8e41e3bf264e8186a8a4ea115e394e966e397e622f5b
+  rule_id: E2
+  file: hermes/__init__.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:6a8408c25c7e2f7beb46a4cafe9575c969f634320f3409abc0b9076987784d7d
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/denylist.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4d85c5dcff902c0b213e12a759e233e072b44f61a7ac6f21037b6cb4ffe8731a
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/hosts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c7d0ff369ce1bed1c288aef9182ca26f9506bd704f3db23374f5f486d9805d75
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/probe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1d64ad02585ffa1f2af6fa55b27f032bc8d2f6a20155735f12cd4483564d66ed
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:48f2c4daf638015ec2f16449981ac03a3292df50f260e39bb65b7bfc2d522798
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4701a29872cde73dec6c0a57f07c74cad3caa229b3487d6c3f4687803f66d5b7
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:67d2eb91026f997ccf7d14f0d99d919c8d85fc858376aeabf15330f90674224f
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:550b9fa62076cf3db0ffd6c85b833ef7041028c68478f533063ca8b5ffa8108d
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4f96c7f933676d4565cead1c56a4a453d71b246fc1fed35a8970ebb3676edfc2
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:18db70b2378dad07d00ea70b4f2f4e7a0dc457aa4c8a4acbb2356a9bd15d7abf
+  rule_id: E2
+  file: lib/tokeneconomizer/plugin/toolcheck.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c144ff99bffbc428ccf1517b4210e19c992616adf7d958c297ce347f9cf805d0
+  rule_id: EA2
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b6f9fe3e2e1ef18f5c7d239754b4e32972d91167bfe8d2212631c3543ecb6521
+  rule_id: EA2
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:7b3c52c5df31926e758a4aa09bdc672e6ee2e17f89bce6e8cfb520e8607573ca
+  rule_id: EA2
+  file: codex-skills/config/SKILL.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:2614c824fe9512a4d88498d2ebbff458a0b6e7a1a5ef07cd558b27459d32778d
+  rule_id: EA2
+  file: codex-skills/repos/SKILL.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:9be30157c7caac8543fa0e1fe7fe3d22a63ca9769b8060382a61046001345700
+  rule_id: EA2
+  file: codex-skills/toolprune/SKILL.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c7384244cac3e9ad4085ddbabafbc932db3b34e2586dfabac93c2803f68b9102
+  rule_id: EA2
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:4c0ed6e65915dff2aec7c96294de83754b8d43b22aadb5fc2f29b5734a3c362a
+  rule_id: EA2
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:dda00f2999ae1c5f7e0218b10fd5830f2b8534a39c719509f65cfdc97e208d47
+  rule_id: EA2
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:e613477b41a314f897ace06aed03ce12dc87fe9e1f4379091cc0c7f7c772cc1f
+  rule_id: EA1
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:dcb082c8d5c318c0c78db2fb20305cdf8eaf9d0b9ffefbd4cb42f320729f4ab5
+  rule_id: EA2
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:6749af279a94f363210fdb4c529d01faffe66e5ce1109df7698efd669a235108
+  rule_id: EA2
+  file: lib/tokeneconomizer/plugin/sidecall.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:7dcffba41a78e93dbfb9a85abddd6e59458a4a02bc56265a2f034d092fd019b1
+  rule_id: OH3
+  file: lib/tokeneconomizer/microskills/envfacts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:cf356c03a8ce9525ab96a1b45de11842a3ee80c0fc8014b14152016b20c10e33
+  rule_id: OH3
+  file: lib/tokeneconomizer/microskills/envfacts.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:76538695ab4463914201f131a836fc55be8ddbfc2a9e2b3e10133474a02ba1b0
+  rule_id: PE2
+  file: lib/tokeneconomizer/loopguard/shell_edits.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:42947d8b98faa6e265bdd54817c03d7ff265abf1026878facd915d2af5681982
+  rule_id: PE2
+  file: lib/tokeneconomizer/loopguard/shell_edits.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:441a0ac07f914cb0cc6ccaced1ca66ca9a4397ee5a09e150fd31cfb5797885b1
+  rule_id: PE2
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:650670c1ed738707118311aefd22c4fe6bb0de1fd93a5623be115fc26a8c7ee5
+  rule_id: PE3
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:3f5b135cedfeb626d80094e75a6b9d534ede4646898a6d48b750555f1b9524a0
+  rule_id: PE3
+  file: lib/tokeneconomizer/loopguard/turn.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b0e50c80e82d6fe729e184d6cc74e34c4e5a41963d11aae1472559f5d77707e8
+  rule_id: PE2
+  file: lib/tokeneconomizer/microskills/observe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:c36e08da72df6ee3d19c92cfb662f40dc71e21713e553696f5432611d63b7765
+  rule_id: PE3
+  file: lib/tokeneconomizer/microskills/observe.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:1f04315e94f22d90cbfbe7ee548919f2143cc15f7f013e2e7dbfdd7c18ebc18c
+  rule_id: RA2
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:56cc7fba0716b64d507fa24650e1dbb8530d01e3e0e2ac3b643034f98c0697c4
+  rule_id: RA2
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:60ce3fc861bbbd537264eda462fa402bb7d8a74af83bd4258674984eb0933985
+  rule_id: SC1
+  file: package.json
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:53a59d04d5f5f6e2e5de854bac15a4b326ce51e1fb6cf8548b5dd0399268e7b5
+  rule_id: SC4
+  file: package.json
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:f16b58980c5d25dc6c713fcf054f41ea8d310ef56d79942362a622718fc40a10
+  rule_id: P6
+  file: lib/tokeneconomizer/plugin/history.py
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:ee38fb4c57a30a5914b9fd6907cb200791c78aed39638dde74e8f2d92ca4a2e8
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:718149b77e127c1e70797e3770602205f01101b04b547ba52b96f2bded00fed9
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:99872ce1ee7c5d8f193be48bb2b665534c5b28ad7c55666448920bf442e86563
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:27794ae4bc252b312280ccffdd9f739526a7a4a09bcc9cbaaebf4facdbe76ae0
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:6e53aa395a69f33a90a192295e61e1018450d5563bbbab3f494f529f8897b45b
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:8d40e53f8893a6efd21b28a96a9c48dda09d176d89c97de2d45347474d7f13f9
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:53e66b06871cac6629ebcc803b564a11c49c49f6b5b32e25eec67a8bb2c62416
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:a489f47030936d0ab51dca80ece63672260b976026f7cdfae03ef2e97c4f3002
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:3e8d5aa0e7395c76ff1fd3c7e05598e6e50023c4d52ae9121cada7829a4f8268
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:bebcee6b54a2cf83a0cb8fb24dbd8a309f37c55c8ea7c5556646129dc66de266
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:e313cb12b94059234994ae75e95064dd246069073993fcaa59d6a82f0ff6c089
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b87b5341ea4dba78ee6947e61cbf1278fb80165a988e83a11b625de72689a0e9
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:2bb75d6ce106db9bed26d8a67b393e7bb2e6101f72029083336fd4f0c36070f1
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d25462149d608ca839cb4b0bb59f6f772b2ca4e6c0014c30153042e366884092
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:b45fa3f422d843fe39799f9ee77848c8820b99945db7fc213aecc2ad835d572a
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:80bf2cafad36e543513b1c6db75dadb72ae28520b5cf583f0541582e1ee400a3
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:aedfc5856995ec093e12d59fde56b0eee907d7c9de390893a0e824b87ec2f8fa
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:02720199504e288412d6e799c240e336851411ebbfba80275ec13034d31ca868
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
+- hash: sha256:d8375b2d369d676a7f737bbd2581ccd6fff07fa0aba7e44e15c040622eb4f707
+  rule_id: TM1
+  file: README.md
+  reason: 'Read 2026-12-11 at commit 7993da53b42288263e2837c96707a2fc30f90066 (plugin/
+    with lib/tokeneconomizer dereferenced): all 41 HIGH read. README rm -rf ~/.tokeneconomizer
+    / rm ~/.hermes/plugins/... are uninstall instructions for the human; os.environ
+    copies (dict(os.environ, TE_SIDECALL=1)) go only to the user own agent CLI subprocess
+    (claude -p --tools "" --max-turns 1 in a temp dir, codex exec, copilot) or the
+    plugin own python bootstrap; keyring/.env.local/sudo/exec hits are regexes that
+    recognise shell commands in the loop guard; ~/.claude/settings.json is read only
+    to look for an rtk hook; .claude/.codex paths are the deny-list settings.local.json
+    it writes; "dont judge" and "return prompt" are a code comment and a session-history
+    helper. No network library besides a 127.0.0.1 stub server for the Copilot probe;
+    no curl|sh, base64/eval, ~/.ssh. Approved for the wizard catalog as CAUTION (experimental,
+    default off).'
